@@ -1,6 +1,6 @@
 # Claude
 
-The files for the free Claude course at [automationsquad.ai/learn/claude/](https://automationsquad.ai/learn/claude/). 19 lessons, 33 prompts.
+The files for the free Claude course at [automationsquad.ai/learn/claude/](https://automationsquad.ai/learn/claude/). 20 lessons, 35 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
@@ -19,10 +19,11 @@ The files for the free Claude course at [automationsquad.ai/learn/claude/](https
 | 13 | [Claude projects that message each other](13-projects-that-message/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/projects-that-message/) |
 | 14 | [Design a real object with Claude 3D Builds](14-claude-3d-builds/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-3d-builds/) |
 | 15 | [Make Canva designs from Claude](15-canva-designs/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/canva-designs/) |
-| 16 | [Privacy, signing in and deleting](16-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/privacy-and-deleting/) |
-| 17 | [Claude isn't working](17-not-working/README.md) | 3 | [page](https://automationsquad.ai/learn/claude/not-working/) |
-| 18 | [Let Claude use a website for you](18-claude-in-chrome/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-in-chrome/) |
-| 19 | [Cancel, refund, gifts and Claude bills](19-cancel-subscription/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/cancel-subscription/) |
+| 16 | [Plan your social posts with Claude](16-plan-social-posts/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/plan-social-posts/) |
+| 17 | [Privacy, signing in and deleting](17-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/privacy-and-deleting/) |
+| 18 | [Claude isn't working](18-not-working/README.md) | 3 | [page](https://automationsquad.ai/learn/claude/not-working/) |
+| 19 | [Let Claude use a website for you](19-claude-in-chrome/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-in-chrome/) |
+| 20 | [Cancel, refund, gifts and Claude bills](20-cancel-subscription/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/cancel-subscription/) |
 
 ## Every prompt in one place
 

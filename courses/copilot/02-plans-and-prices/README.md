@@ -60,12 +60,12 @@ On a Family plan and your partner has no Copilot in Word? That's how it works. M
 
 ### How much does Copilot cost for a business?
 
-Prices are per person, per month, paid yearly, in the US.
+Prices are per person, per month, paid yearly, in the US. We read them on Microsoft's own pages on January 1, 2027.
 
 | Option | Price | Know this |
 | --- | --- | --- |
 | Copilot Chat | $0 with an eligible work account | Doesn't search your work data by itself |
-| Copilot Business, added to your plan | $21 | $18 for the first year if bought by December 31, 2026 |
+| Copilot Business, added to your plan | $21 | The $18 first-year offer was due to end December 31, 2026. Microsoft's page still showed it on January 1, 2027, so look before you buy |
 | Business Standard with Copilot | $23.50 | Includes the Office apps |
 | Business Premium with Copilot | $32 | Adds more security tools |
 | Microsoft 365 Copilot, larger companies | $30 | Added to a company plan |

@@ -1,0 +1,16 @@
+Put 1 for yes and 0 for no. Leave a call empty if you didn't listen to it.,,,,,,
+What good looks like,Points,Call 1,Call 2,Call 3,Call 4,Call 5
+Said who they were and asked how to help,5,,,,,
+"Checked it was the right person, the way our rule says",15,,,,,
+Let the caller finish,10,,,,,
+Said the problem back in their own words,10,,,,,
+"Gave the right answer, and it matches the policy",25,,,,,
+Promised only what we can do,15,,,,,
+"Said what happens next, and when",10,,,,,
+Wrote a note the next person can use,10,,,,,
+Score out of 100,=SUM(B3:B10),"=IF(COUNT(C3:C10)<8,"""",IF(OR(C4=0,C7=0,C8=0),""Talk today"",SUMPRODUCT($B$3:$B$10,C3:C10)))","=IF(COUNT(D3:D10)<8,"""",IF(OR(D4=0,D7=0,D8=0),""Talk today"",SUMPRODUCT($B$3:$B$10,D3:D10)))","=IF(COUNT(E3:E10)<8,"""",IF(OR(E4=0,E7=0,E8=0),""Talk today"",SUMPRODUCT($B$3:$B$10,E3:E10)))","=IF(COUNT(F3:F10)<8,"""",IF(OR(F4=0,F7=0,F8=0),""Talk today"",SUMPRODUCT($B$3:$B$10,F3:F10)))","=IF(COUNT(G3:G10)<8,"""",IF(OR(G4=0,G7=0,G8=0),""Talk today"",SUMPRODUCT($B$3:$B$10,G3:G10)))"
+Words from the call that show it,,,,,,
+One thing to keep doing,,,,,,
+One thing to try next time,,,,,,
+"""Talk today"" means a wrong person check, a wrong answer or a promise you can't keep. Those matter more than the score.",,,,,,
+From the free course at https://automationsquad.ai/learn/ai-for-call-centers/,,,,,,

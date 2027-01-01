@@ -338,6 +338,35 @@ Then list the links in order and tell me about any text that didn't fit.
 
 ----------
 
+What worked last month?
+From the lesson "Plan your social posts with Claude"
+
+Use Metricool. Look at my posts from the last 30 days on [Instagram].
+Read only. Don't create, edit or schedule anything.
+
+1. Make a table of my five best and five weakest posts: date, first words, format, reach, saves or comments.
+2. Say what the best ones share, and how sure you are. With fewer than 10 posts, say that it's too early to tell.
+3. Give me the two best times to post, from Metricool, not from general advice.
+4. Suggest three ideas for next week. For each, name the post that gave you the idea.
+
+If a number is missing, write "not available". Don't guess.
+
+----------
+
+How do I get drafts and put them on the calendar?
+From the lesson "Plan your social posts with Claude"
+
+Write three posts for [Instagram] from these ideas: [paste the ideas].
+Here are two posts that sound like me: [paste them].
+Use only facts I give you. No invented results, customers or prices.
+Show me all three with a suggested day and time. Then stop and wait.
+
+When I say which ones are good, schedule only those in Metricool.
+Afterwards list what you scheduled: account, day, time and time zone, first words.
+Never publish right away and never delete a post.
+
+----------
+
 Ask Claude to find what you shouldn't keep
 From the lesson "Privacy, signing in and deleting"
 

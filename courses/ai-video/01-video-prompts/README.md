@@ -9,7 +9,7 @@
 
 You will be able to describe one shot so a video model makes what you had in mind.
 
-**Have ready:** any AI video app. Google Flow gives free users 50 credits a day, and we [compare the others here](https://automationsquad.ai/ai-video/).
+**Have ready:** any AI video app. Google Flow gives free users 50 credits a day, though free videos may be off from about 9 AM to noon Eastern. We [compare the others here](https://automationsquad.ai/ai-video/).
 
 ## The six parts of a prompt
 

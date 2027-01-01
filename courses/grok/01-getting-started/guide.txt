@@ -103,7 +103,7 @@ Since October 12, 2026, one plan covers Grok and X together. Pay $8 for the X ch
 
 ### Which plan do I already have?
 
-"Premium" now means three different things. Find the name on your bill. Old prices are from Fello AI, which sells its own AI app. Switching can't be undone, so compare first.
+"Premium" now means three different things. Find the name on your bill. Old prices for the X plans are from X's help page. The SuperGrok ones are from Fello AI, which sells its own AI app. Switching can't be undone, so compare first.
 
 | Name on your bill | Old price | What it was | Closest plan today |
 | --- | --- | --- | --- |
@@ -174,6 +174,7 @@ In a Stanford test from February 2026, Grok 4 did well on same-day news. All of 
 - Grok website and apps: FAQ: https://docs.grok.com/grok/faq
 - Automations in Grok: https://grok.com/news/grok-automations
 - SpaceXSI consumer FAQs: https://spacexsi.com/legal/faq
+- X Help: about X Premium, with the older prices: https://help.x.com/en/using-x/x-premium
 - X Help: About Grok: https://help.x.com/en/using-x/about-grok
 - X Help: advanced muting: https://help.x.com/en/using-x/advanced-x-mute-options
 - PCMag on blocking Grok edits: https://www.pcmag.com/news/x-adds-button-to-block-grok-from-editing-images-but-its-hard-to-find

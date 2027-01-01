@@ -333,21 +333,33 @@
     },
     {
      "n": 16,
+     "slug": "plan-social-posts",
+     "title": "Plan your social posts with Claude",
+     "url": "https://automationsquad.ai/learn/claude/plan-social-posts/",
+     "folder": "16-plan-social-posts",
+     "goal": "You will be able to see what worked last month and get next week's posts on the calendar.",
+     "prompts": [
+      "What worked last month?",
+      "How do I get drafts and put them on the calendar?"
+     ]
+    },
+    {
+     "n": 17,
      "slug": "privacy-and-deleting",
      "title": "Privacy, signing in and deleting",
      "url": "https://automationsquad.ai/learn/claude/privacy-and-deleting/",
-     "folder": "16-privacy-and-deleting",
+     "folder": "17-privacy-and-deleting",
      "goal": "You will be able to stop Claude training on your chats, lock your account, and delete a chat or everything.",
      "prompts": [
       "Ask Claude to find what you shouldn't keep"
      ]
     },
     {
-     "n": 17,
+     "n": 18,
      "slug": "not-working",
      "title": "Claude isn't working",
      "url": "https://automationsquad.ai/learn/claude/not-working/",
-     "folder": "17-not-working",
+     "folder": "18-not-working",
      "goal": "You will be able to read Claude's error message, and know whether to wait, fix something or start over.",
      "prompts": [
       "Move a stuck chat to a fresh one",
@@ -356,11 +368,11 @@
      ]
     },
     {
-     "n": 18,
+     "n": 19,
      "slug": "claude-in-chrome",
      "title": "Let Claude use a website for you",
      "url": "https://automationsquad.ai/learn/claude/claude-in-chrome/",
-     "folder": "18-claude-in-chrome",
+     "folder": "19-claude-in-chrome",
      "goal": "You will be able to have Claude read, click and fill in a web page while you watch, and keep the risky clicks yourself.",
      "prompts": [
       "Copy a messy page into a table",
@@ -368,11 +380,11 @@
      ]
     },
     {
-     "n": 19,
+     "n": 20,
      "slug": "cancel-subscription",
      "title": "Cancel, refund, gifts and Claude bills",
      "url": "https://automationsquad.ai/learn/claude/cancel-subscription/",
-     "folder": "19-cancel-subscription",
+     "folder": "20-cancel-subscription",
      "goal": "You will be able to cancel Claude in the right place, ask for a refund, use a gift and understand your bill.",
      "prompts": [
       "Decide if you should cancel or move down"
@@ -706,21 +718,92 @@
     },
     {
      "n": 11,
+     "slug": "check-a-message-for-scams",
+     "title": "Is this message a scam?",
+     "url": "https://automationsquad.ai/learn/ai-basics/check-a-message-for-scams/",
+     "folder": "11-check-a-message-for-scams",
+     "goal": "You will be able to check a strange text, email or call before you tap anything.",
+     "prompts": [
+      "Check this message for me",
+      "Can I set this up for my parents?"
+     ]
+    },
+    {
+     "n": 12,
+     "slug": "resume-and-job-search",
+     "title": "Resume and job search with AI",
+     "url": "https://automationsquad.ai/learn/ai-basics/resume-and-job-search/",
+     "folder": "12-resume-and-job-search",
+     "goal": "You will be able to fit your resume to one job without inventing anything.",
+     "prompts": [
+      "Match my resume to this job",
+      "Can it practice the interview with me?",
+      "How do I explain a gap?"
+     ]
+    },
+    {
+     "n": 13,
+     "slug": "practice-a-language",
+     "title": "Practice a language out loud with AI",
+     "url": "https://automationsquad.ai/learn/ai-basics/practice-a-language/",
+     "folder": "13-practice-a-language",
+     "goal": "You will be able to have a real conversation in a new language, and get corrected kindly.",
+     "prompts": [
+      "Be my patient conversation partner",
+      "I'd like a two-week plan"
+     ]
+    },
+    {
+     "n": 14,
+     "slug": "fix-slow-wifi",
+     "title": "Fix slow Wi-Fi with AI",
+     "url": "https://automationsquad.ai/learn/ai-basics/fix-slow-wifi/",
+     "folder": "14-fix-slow-wifi",
+     "goal": "You will be able to find out why one room is slow, and try the free fixes first.",
+     "prompts": [
+      "Find the cause from my numbers",
+      "What do I say to my provider?"
+     ]
+    },
+    {
+     "n": 15,
+     "slug": "ai-on-your-own-computer",
+     "title": "Run AI on your own computer",
+     "url": "https://automationsquad.ai/learn/ai-basics/ai-on-your-own-computer/",
+     "folder": "15-ai-on-your-own-computer",
+     "goal": "You will be able to chat with an AI that works offline and keeps your words at home.",
+     "prompts": [
+      "A first job for a small model"
+     ]
+    },
+    {
+     "n": 16,
+     "slug": "do-ai-detectors-work",
+     "title": "Do AI detectors work?",
+     "url": "https://automationsquad.ai/learn/ai-basics/do-ai-detectors-work/",
+     "folder": "16-do-ai-detectors-work",
+     "goal": "You will be able to read an AI detector's score for what it is, and show how you wrote something.",
+     "prompts": [
+      "Show how I wrote this"
+     ]
+    },
+    {
+     "n": 17,
      "slug": "water-and-energy",
      "title": "How much water and energy AI uses",
      "url": "https://automationsquad.ai/learn/ai-basics/water-and-energy/",
-     "folder": "11-water-and-energy",
+     "folder": "17-water-and-energy",
      "goal": "You will be able to explain what one AI question uses, with numbers you can trace, and what those numbers leave out.",
      "prompts": [
       "Check a claim about AI and water"
      ]
     },
     {
-     "n": 12,
+     "n": 18,
      "slug": "choose-an-image-generator",
      "title": "Choose an AI image generator",
      "url": "https://automationsquad.ai/learn/ai-basics/choose-an-image-generator/",
-     "folder": "12-choose-an-image-generator",
+     "folder": "18-choose-an-image-generator",
      "goal": "You will be able to pick an AI image generator for your job, and start with a free one.",
      "prompts": [
       "One request to compare them",
@@ -728,11 +811,11 @@
      ]
     },
     {
-     "n": 13,
+     "n": 19,
      "slug": "free-ai-courses",
      "title": "Free courses from the AI makers",
      "url": "https://automationsquad.ai/learn/ai-basics/free-ai-courses/",
-     "folder": "13-free-ai-courses",
+     "folder": "19-free-ai-courses",
      "goal": "You will be able to pick one free course from Claude, OpenAI, Grok or Google, and skip the paid ones.",
      "prompts": [
       "Turn a course into three short sessions"
@@ -1026,6 +1109,291 @@
    ]
   },
   {
+   "slug": "ai-for-auto-repair-and-dealers",
+   "name": "AI for auto repair shops and car dealers",
+   "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from the FTC, NHTSA, California's Bureau of Automotive Repair and DMV, Cox Automotive, AutoZone, ALLDATA and the other sources listed at the end of each lesson. The prompts, examples and templates are ours, the shop and the cars in the examples are invented, and the prompts have not been run. It isn't legal advice, and nothing here tells you that a car is safe to drive.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-auto-repair-and-dealers/ai-for-auto-repair-and-dealers-files.zip",
+   "templates": [
+    "ai-rules.md",
+    "labor-week.csv",
+    "parts-price-table.csv",
+    "repair-estimate.csv",
+    "repair-invoice.csv",
+    "repair-texts.md",
+    "test-notes.md",
+    "used-car-listing.md",
+    "vehicle-bill-of-sale.md",
+    "vehicle-inspection-checklist.md",
+    "vehicle-maintenance-log.csv"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "From the first call to the keys, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see which shop jobs AI can take, and which need a person with a wrench.",
+     "prompts": [
+      "Find my shop's first job for AI"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "What stays at the counter",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to keep loan papers, plates and keys out of a chat.",
+     "prompts": [
+      "Write our shop's AI rules with me"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "check-engine-codes",
+     "title": "A code is a question, not an answer",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/check-engine-codes/",
+     "folder": "03-check-engine-codes",
+     "goal": "You will be able to turn a check engine code into a short list of tests.",
+     "prompts": [
+      "Plan my tests"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "vehicle-inspection-checklist",
+     "title": "A vehicle inspection checklist to print",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/vehicle-inspection-checklist/",
+     "folder": "04-vehicle-inspection-checklist",
+     "goal": "You will be able to look at every car the same way, and show what you saw.",
+     "prompts": [
+      "Turn my inspection into a short list"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "auto-repair-estimate",
+     "title": "An estimate nobody argues about",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/auto-repair-estimate/",
+     "folder": "05-auto-repair-estimate",
+     "goal": "You will be able to put the price, the parts and the yes on one page.",
+     "prompts": [
+      "Read my estimate like a worried customer"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "explain-the-repair",
+     "title": "Say it so they get it",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/explain-the-repair/",
+     "folder": "06-explain-the-repair",
+     "goal": "You will be able to send a text that gets an answer before lunch.",
+     "prompts": [
+      "Turn tech notes into a text"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "auto-repair-invoice",
+     "title": "An invoice that answers the next question",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/auto-repair-invoice/",
+     "folder": "07-auto-repair-invoice",
+     "goal": "You will be able to send a repair invoice with nothing missing.",
+     "prompts": [
+      "Does my invoice match the estimate?"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "effective-labor-rate",
+     "title": "What one hour really earns",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/effective-labor-rate/",
+     "folder": "08-effective-labor-rate",
+     "goal": "You will be able to see why a busy week made no money.",
+     "prompts": [
+      "Find out why my hour earns less"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "parts-markup",
+     "title": "Parts prices from one table",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/parts-markup/",
+     "folder": "09-parts-markup",
+     "goal": "You will be able to price a $3 bulb and a $900 alternator without guessing.",
+     "prompts": [
+      "Find the odd prices in my parts"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "vehicle-maintenance-log",
+     "title": "A maintenance log the customer keeps",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/vehicle-maintenance-log/",
+     "folder": "10-vehicle-maintenance-log",
+     "goal": "You will be able to give every car a memory, and a reason to come back.",
+     "prompts": [
+      "Make a service plan from the manual"
+     ]
+    },
+    {
+     "n": 11,
+     "slug": "used-car-listing",
+     "title": "A used car ad that tells the truth",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/used-car-listing/",
+     "folder": "11-used-car-listing",
+     "goal": "You will be able to write an ad that brings people who buy.",
+     "prompts": [
+      "Write my car ad without the fluff"
+     ]
+    },
+    {
+     "n": 12,
+     "slug": "vehicle-bill-of-sale",
+     "title": "A vehicle bill of sale to fill in",
+     "url": "https://automationsquad.ai/learn/ai-for-auto-repair-and-dealers/vehicle-bill-of-sale/",
+     "folder": "12-vehicle-bill-of-sale",
+     "goal": "You will be able to sell a car with a page that protects both of you.",
+     "prompts": [
+      "Check my bill of sale before we sign"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ai-for-call-centers",
+   "name": "AI for call centers",
+   "url": "https://automationsquad.ai/learn/ai-for-call-centers/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from Gartner, the FCC, the PCI Security Standards Council, SQM Group, the US Bureau of Labor Statistics and the other sources listed at the end of each lesson. The prompts and examples are ours, the company in them is invented, and the prompts have not been run. It isn't legal advice. Check your state's rules on recording and AI calls before you switch anything on.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-call-centers/ai-for-call-centers-files.zip",
+   "templates": [
+    "call-log.csv",
+    "call-metrics.csv",
+    "call-script.md",
+    "day-staffing.csv",
+    "phone-agent-tests.csv",
+    "phone-greetings.md",
+    "qa-scorecard.csv",
+    "training-plan.md"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "Your call center, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see where AI helps on the phones, and pick one call to start with.",
+     "prompts": [
+      "Which calls should AI take first?"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "What to keep out",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to keep card numbers and callers' secrets out of AI.",
+     "prompts": [
+      "One rule for the phones"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "call-log",
+     "title": "Find out why people call",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/call-log/",
+     "folder": "03-call-log",
+     "goal": "You will be able to know your five most common calls by Friday.",
+     "prompts": [
+      "Sort our call notes into reasons"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "staffing",
+     "title": "How many people do you need?",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/staffing/",
+     "folder": "04-staffing",
+     "goal": "You will be able to know how many people the busiest half hour needs.",
+     "prompts": [
+      "Plan shifts around the busy hours"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "ai-phone-agent",
+     "title": "AI that answers the phone",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/ai-phone-agent/",
+     "folder": "05-ai-phone-agent",
+     "goal": "You will be able to decide if an AI should pick up, and test it before a customer does.",
+     "prompts": [
+      "Write the rules for our AI phone agent"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "call-script",
+     "title": "A script people will use",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/call-script/",
+     "folder": "06-call-script",
+     "goal": "You will be able to write a call script that sounds like a person.",
+     "prompts": [
+      "Turn our top calls into a one-page script"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "voicemail-greetings",
+     "title": "Greetings and phone menus",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/voicemail-greetings/",
+     "folder": "07-voicemail-greetings",
+     "goal": "You will be able to record a greeting people don't hang up on.",
+     "prompts": [
+      "Write our phone greetings and a short menu"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "qa-scorecard",
+     "title": "Score a call fairly",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/qa-scorecard/",
+     "folder": "08-qa-scorecard",
+     "goal": "You will be able to score calls so people get better, not scared.",
+     "prompts": [
+      "Find the moments in a call, without a score"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "call-center-training",
+     "title": "Train somebody in two weeks",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/call-center-training/",
+     "folder": "09-call-center-training",
+     "goal": "You will be able to get a new person ready without throwing them in.",
+     "prompts": [
+      "Be my caller and let me practice"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "call-center-metrics",
+     "title": "The four numbers that matter",
+     "url": "https://automationsquad.ai/learn/ai-for-call-centers/call-center-metrics/",
+     "folder": "10-call-center-metrics",
+     "goal": "You will be able to read your phone report and know what to fix.",
+     "prompts": [
+      "Tell me what changed on the phones"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "ai-for-churches",
    "name": "AI for churches",
    "url": "https://automationsquad.ai/learn/ai-for-churches/",
@@ -1189,6 +1557,159 @@
       "An RFI with one question",
       "Write a change order",
       "The owner said \"just do it\""
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ai-for-consultants-and-agencies",
+   "name": "AI for consultants and agencies",
+   "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from the US Copyright Office, the IRS, the FTC, SPI Research, the World Federation of Advertisers, Audience Audit and the other sources listed at the end of each lesson. The prompts, examples and templates are ours, the companies in them are invented, and the prompts have not been run. It isn't legal or tax advice. Have a lawyer read any agreement before you sign it.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-consultants-and-agencies/ai-for-consultants-and-agencies-files.zip",
+   "templates": [
+    "case-study.md",
+    "change-order.md",
+    "client-report.md",
+    "consulting-agreement.md",
+    "creative-brief.md",
+    "proposal.md",
+    "retainer-tracker.csv",
+    "scope-of-work.md",
+    "team-hours.csv"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "Your firm, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see where AI helps in client work, and pick one job to start with.",
+     "prompts": [
+      "Where should AI help in my client work?"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "Client secrets, and who owns the work",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to use AI on client work without breaking a promise.",
+     "prompts": [
+      "Tell clients how we use AI"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "consulting-rate",
+     "title": "Work out your rate",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/consulting-rate/",
+     "folder": "03-consulting-rate",
+     "goal": "You will be able to know the lowest rate you can charge, and say it out loud.",
+     "prompts": [
+      "Practice saying my price"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "consulting-proposal",
+     "title": "A proposal they can say yes to",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/consulting-proposal/",
+     "folder": "04-consulting-proposal",
+     "goal": "You will be able to send a two-page proposal the day after the call.",
+     "prompts": [
+      "Turn my call notes into a proposal"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "scope-of-work",
+     "title": "A scope of work with no holes",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/scope-of-work/",
+     "folder": "05-scope-of-work",
+     "goal": "You will be able to write a scope that says what's in, what's out and when it's done.",
+     "prompts": [
+      "Find the holes in my scope of work"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "consulting-agreement",
+     "title": "The agreement, in plain words",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/consulting-agreement/",
+     "folder": "06-consulting-agreement",
+     "goal": "You will be able to walk into a lawyer's office with the agreement half done.",
+     "prompts": [
+      "Explain this client's contract to me"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "retainer-agreement",
+     "title": "A retainer that stays fair",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/retainer-agreement/",
+     "folder": "07-retainer-agreement",
+     "goal": "You will be able to set up a monthly deal and see when it slips.",
+     "prompts": [
+      "Write this month's retainer note"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "creative-brief",
+     "title": "A creative brief on one page",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/creative-brief/",
+     "folder": "08-creative-brief",
+     "goal": "You will be able to give a designer or writer one page they can use.",
+     "prompts": [
+      "Cut this down to a one-page brief"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "scope-creep",
+     "title": "Stop scope creep, kindly",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/scope-creep/",
+     "folder": "09-scope-creep",
+     "goal": "You will be able to see what the extras cost, and ask to be paid for them.",
+     "prompts": [
+      "Write the \"that's extra\" email"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "client-reports",
+     "title": "A client report they'll read",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/client-reports/",
+     "folder": "10-client-reports",
+     "goal": "You will be able to send a one-page report that says what happened and what's next.",
+     "prompts": [
+      "Write the words for this client report"
+     ]
+    },
+    {
+     "n": 11,
+     "slug": "utilization-rate",
+     "title": "Is the team making money?",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/utilization-rate/",
+     "folder": "11-utilization-rate",
+     "goal": "You will be able to know how many hours must be paid hours to break even.",
+     "prompts": [
+      "Where did our unpaid hours go?"
+     ]
+    },
+    {
+     "n": 12,
+     "slug": "case-study",
+     "title": "A case study that wins work",
+     "url": "https://automationsquad.ai/learn/ai-for-consultants-and-agencies/case-study/",
+     "folder": "12-case-study",
+     "goal": "You will be able to turn one happy client into a page that sells for you.",
+     "prompts": [
+      "Turn this interview into a case study"
      ]
     }
    ]
@@ -1642,6 +2163,171 @@
    ]
   },
   {
+   "slug": "ai-for-events",
+   "name": "AI for events and venues",
+   "url": "https://automationsquad.ai/learn/ai-for-events/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from The Knot, Cvent, Amadeus, PCMA, the ADA National Network, the NIAAA, Ohio's attorney general and the other sources listed at the end of each lesson. The prompts, examples and templates are ours, Copperline Events is invented, and the prompts have not been run. It isn't legal, insurance or medical advice.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-events/ai-for-events-files.zip",
+   "templates": [
+    "banquet-event-order.md",
+    "event-budget.csv",
+    "event-planning-checklist.md",
+    "event-proposal.md",
+    "event-survey.md",
+    "guest-list.csv",
+    "run-of-show.csv",
+    "sponsorship-proposal.md",
+    "vendor-list.csv",
+    "wedding-timeline.md"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "An event, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-events/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see where AI helps with an event, and where it will hurt you.",
+     "prompts": [
+      "What am I forgetting?"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "The guest list stays with you",
+     "url": "https://automationsquad.ai/learn/ai-for-events/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to use AI on an event without handing over your guests.",
+     "prompts": [
+      "Work from my counts, not my guests"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "event-planning-template",
+     "title": "A planning checklist that counts backward",
+     "url": "https://automationsquad.ai/learn/ai-for-events/event-planning-template/",
+     "folder": "03-event-planning-template",
+     "goal": "You will be able to turn a date into a list of what to do this week.",
+     "prompts": [
+      "Put dates on my checklist"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "event-budget",
+     "title": "An event budget with no surprises",
+     "url": "https://automationsquad.ai/learn/ai-for-events/event-budget/",
+     "folder": "04-event-budget",
+     "goal": "You will be able to know what it costs per guest, and how many tickets break even.",
+     "prompts": [
+      "What's missing from these quotes?"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "event-proposal",
+     "title": "An event proposal that feels like their night",
+     "url": "https://automationsquad.ai/learn/ai-for-events/event-proposal/",
+     "folder": "05-event-proposal",
+     "goal": "You will be able to send a clear proposal within a day of the call.",
+     "prompts": [
+      "Turn the call into an event proposal"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "vendor-list",
+     "title": "Pick vendors, and have one page for the day",
+     "url": "https://automationsquad.ai/learn/ai-for-events/vendor-list/",
+     "folder": "06-vendor-list",
+     "goal": "You will be able to compare quotes fairly and spot a fake vendor.",
+     "prompts": [
+      "Compare these vendors fairly"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "banquet-event-order",
+     "title": "The banquet event order (BEO)",
+     "url": "https://automationsquad.ai/learn/ai-for-events/banquet-event-order/",
+     "folder": "07-banquet-event-order",
+     "goal": "You will be able to give the kitchen and the room the same one page.",
+     "prompts": [
+      "Find what my event order is missing"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "run-of-show",
+     "title": "The run of show",
+     "url": "https://automationsquad.ai/learn/ai-for-events/run-of-show/",
+     "folder": "08-run-of-show",
+     "goal": "You will be able to run the day from one list that moves when things run late.",
+     "prompts": [
+      "Find the crashes, then cut it up"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "seating-chart",
+     "title": "A seating chart in two minutes",
+     "url": "https://automationsquad.ai/learn/ai-for-events/seating-chart/",
+     "folder": "09-seating-chart",
+     "goal": "You will be able to seat everybody, keep groups together and two people apart.",
+     "prompts": [
+      "Who should sit where?"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "wedding-day-timeline",
+     "title": "A wedding day timeline that isn't too tight",
+     "url": "https://automationsquad.ai/learn/ai-for-events/wedding-day-timeline/",
+     "folder": "10-wedding-day-timeline",
+     "goal": "You will be able to make a wedding timeline from the ceremony time.",
+     "prompts": [
+      "Is my wedding day too tight?"
+     ]
+    },
+    {
+     "n": 11,
+     "slug": "drink-calculator",
+     "title": "How much to drink? I mean, to buy",
+     "url": "https://automationsquad.ai/learn/ai-for-events/drink-calculator/",
+     "folder": "11-drink-calculator",
+     "goal": "You will be able to buy the right drinks, and get people home safe.",
+     "prompts": [
+      "Plan our bar for the crowd we have"
+     ]
+    },
+    {
+     "n": 12,
+     "slug": "sponsorship-proposal",
+     "title": "Ask a sponsor, and make it easy",
+     "url": "https://automationsquad.ai/learn/ai-for-events/sponsorship-proposal/",
+     "folder": "12-sponsorship-proposal",
+     "goal": "You will be able to send five sponsors a page about them, not about you.",
+     "prompts": [
+      "Why would this company sponsor us?"
+     ]
+    },
+    {
+     "n": 13,
+     "slug": "post-event-survey",
+     "title": "The survey, and what to do with it",
+     "url": "https://automationsquad.ai/learn/ai-for-events/post-event-survey/",
+     "folder": "13-post-event-survey",
+     "goal": "You will be able to ask five good questions and change one thing.",
+     "prompts": [
+      "Sort these comments and help me pick one change"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "ai-for-executive-assistants",
    "name": "AI for executive assistants",
    "url": "https://automationsquad.ai/learn/ai-for-executive-assistants/",
@@ -2031,6 +2717,137 @@
      "goal": "You will be able to post a file that works with a screen reader, and know your deadline.",
      "prompts": [
       "Find what a screen reader would trip on"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ai-for-hotels",
+   "name": "AI for hotels",
+   "url": "https://automationsquad.ai/learn/ai-for-hotels/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from CoStar, Google, Airbnb, the FTC, ADA.gov, the EPA, Mews, Alchemer and the other sources listed at the end of each lesson. The prompts, examples and templates are ours, Larkstone Inn is invented, and the prompts have not been run. It isn't legal advice. Rules for hotels and short stays change from town to town, so check yours.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-hotels/ai-for-hotels-files.zip",
+   "templates": [
+    "daily-numbers.csv",
+    "front-desk-answers.md",
+    "hotel-facts.md",
+    "rate-calendar.csv",
+    "rental-cleaning-checklist.md",
+    "room-cleaning-checklist.md",
+    "shift-log.md",
+    "welcome-book.md",
+    "welcome-letter.md"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "Your hotel, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see where AI helps in a hotel, and pick one job to start with.",
+     "prompts": [
+      "Where should AI help in my hotel?"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "Guest secrets stay at the desk",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to know which guest details never go into a chatbot.",
+     "prompts": [
+      "Write our AI rules for staff"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "revpar",
+     "title": "Three numbers: occupancy, ADR, RevPAR",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/revpar/",
+     "folder": "03-revpar",
+     "goal": "You will be able to work out your RevPAR and say what moved it.",
+     "prompts": [
+      "What moved my RevPAR?"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "room-rates",
+     "title": "Set a rate you can defend",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/room-rates/",
+     "folder": "04-room-rates",
+     "goal": "You will be able to know what a discount must earn back before you give it.",
+     "prompts": [
+      "What did I miss in my rate calendar?"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "guest-messages",
+     "title": "Welcome letters and guest messages",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/guest-messages/",
+     "folder": "05-guest-messages",
+     "goal": "You will be able to send five messages that stop most questions.",
+     "prompts": [
+      "Write our five guest messages"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "front-desk",
+     "title": "A front desk that knows the answer",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/front-desk/",
+     "folder": "06-front-desk",
+     "goal": "You will be able to give every shift the same right answers.",
+     "prompts": [
+      "Build our answer sheet, then quiz me"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "room-cleaning-checklist",
+     "title": "A room cleaning checklist that gets used",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/room-cleaning-checklist/",
+     "folder": "07-room-cleaning-checklist",
+     "goal": "You will be able to hand out a one-page list and plan the cleaning day.",
+     "prompts": [
+      "Fit the cleaning list to our rooms"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "guest-reviews",
+     "title": "Reviews: answer them, then fix one thing",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/guest-reviews/",
+     "folder": "08-guest-reviews",
+     "goal": "You will be able to reply to a bad review in four lines and find the pattern.",
+     "prompts": [
+      "Reply to these reviews and find the pattern"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "get-booked",
+     "title": "Get found and booked when people ask AI",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/get-booked/",
+     "folder": "09-get-booked",
+     "goal": "You will be able to check what AI says about your hotel and fix what's wrong.",
+     "prompts": [
+      "Check what the web says about my hotel"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "airbnb-welcome-book",
+     "title": "A welcome book for your rental",
+     "url": "https://automationsquad.ai/learn/ai-for-hotels/airbnb-welcome-book/",
+     "folder": "10-airbnb-welcome-book",
+     "goal": "You will be able to give guests one short book that answers the 9 pm text.",
+     "prompts": [
+      "Turn my walk-through into a welcome book"
      ]
     }
    ]
@@ -2610,6 +3427,160 @@
    ]
   },
   {
+   "slug": "ai-for-msps",
+   "name": "AI for MSPs and IT support",
+   "url": "https://automationsquad.ai/learn/ai-for-msps/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from CISA, NIST, Microsoft, Google, Nerdio, Kaseya and the other sources listed at the end of each lesson. The prompts, examples and templates are ours, Fernhill IT is invented, and the prompts have not been run. It isn't legal or insurance advice.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-msps/ai-for-msps-files.zip",
+   "templates": [
+    "ai-rules-for-techs.md",
+    "disaster-recovery-plan.md",
+    "incident-response-plan.md",
+    "onboarding-offboarding.md",
+    "phishing-page.md",
+    "qbr.md",
+    "restore-log.csv",
+    "root-cause-analysis.md",
+    "sla.md",
+    "ticket-replies.md"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "AI in an IT shop, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to pick the first job to give AI, and the ones it must not touch.",
+     "prompts": [
+      "Find the first job to give to AI"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "You hold everybody's keys",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to use AI without leaking a client, and without letting a ticket boss it around.",
+     "prompts": [
+      "Make me a swap list for my logs"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "ticket-replies",
+     "title": "IT support replies people can follow",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/ticket-replies/",
+     "folder": "03-ticket-replies",
+     "goal": "You will be able to answer a ticket so the person doesn't write back.",
+     "prompts": [
+      "Turn my tech notes into a reply"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "phishing-email-examples",
+     "title": "Phishing email examples, with the clue in each",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/phishing-email-examples/",
+     "folder": "04-phishing-email-examples",
+     "goal": "You will be able to see what a scam message wants, and where a link really goes.",
+     "prompts": [
+      "What does this message want from me?"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "root-cause-analysis",
+     "title": "The report after an outage",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/root-cause-analysis/",
+     "folder": "05-root-cause-analysis",
+     "goal": "You will be able to write a root cause analysis the client reads to the end.",
+     "prompts": [
+      "Ask me why until we can fix it"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "sla-template",
+     "title": "An SLA you can keep",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/sla-template/",
+     "folder": "06-sla-template",
+     "goal": "You will be able to write a service agreement in plain words, and know what 99.9% means.",
+     "prompts": [
+      "Which of these promises will hurt me?"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "incident-response-plan",
+     "title": "An incident response plan for a small office",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/incident-response-plan/",
+     "folder": "07-incident-response-plan",
+     "goal": "You will be able to know who does what in the first hour of a break-in.",
+     "prompts": [
+      "Play our bad day"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "disaster-recovery-plan",
+     "title": "A disaster recovery plan you've tried",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/disaster-recovery-plan/",
+     "folder": "08-disaster-recovery-plan",
+     "goal": "You will be able to know what comes back first, how long it takes, and what an hour costs.",
+     "prompts": [
+      "What did my recovery plan forget?"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "employee-offboarding",
+     "title": "Somebody leaves. Close every door",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/employee-offboarding/",
+     "folder": "09-employee-offboarding",
+     "goal": "You will be able to take a person off every system in the right order.",
+     "prompts": [
+      "Fit the leaver list to this job"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "it-documentation",
+     "title": "Help articles from tickets you already closed",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/it-documentation/",
+     "folder": "10-it-documentation",
+     "goal": "You will be able to turn one good ticket into a page the next person can follow.",
+     "prompts": [
+      "Turn this fix into a page"
+     ]
+    },
+    {
+     "n": 11,
+     "slug": "qbr-template",
+     "title": "The review meeting they don't cancel",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/qbr-template/",
+     "folder": "11-qbr-template",
+     "goal": "You will be able to run a quarterly business review with three decisions in it.",
+     "prompts": [
+      "Turn our ticket report into three decisions"
+     ]
+    },
+    {
+     "n": 12,
+     "slug": "msp-pricing",
+     "title": "What to charge for each user",
+     "url": "https://automationsquad.ai/learn/ai-for-msps/msp-pricing/",
+     "folder": "12-msp-pricing",
+     "goal": "You will be able to set a price per user that pays your techs and leaves something over.",
+     "prompts": [
+      "Find the work I do for free"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "ai-for-nonprofits",
    "name": "AI for nonprofits",
    "url": "https://automationsquad.ai/learn/ai-for-nonprofits/",
@@ -3176,6 +4147,149 @@
       "One page for the owner",
       "Explain a rent change to an owner",
       "Plan next year's budget"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ai-for-publishers",
+   "name": "AI for publishers and self-publishers",
+   "url": "https://automationsquad.ai/learn/ai-for-publishers/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from Amazon, Bowker, the US Copyright Office, the Authors Guild, BookNet Canada, Jane Friedman and the other sources listed at the end of each lesson. The prompts, examples and templates are ours, every book in the examples is invented, and the prompts have not been run. It isn't legal advice.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-publishers/ai-for-publishers-files.zip",
+   "templates": [
+    "ai-rules.md",
+    "book-blurb.md",
+    "book-budget.csv",
+    "book-outline.md",
+    "book-proposal.md",
+    "copyright-page.md",
+    "cover-brief.md",
+    "launch-plan.md",
+    "query-letter.md",
+    "query-tracker.csv"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "From manuscript to shelf, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see which book jobs AI can take, and which stay human.",
+     "prompts": [
+      "What's left to do on this book?"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "ai-disclosure",
+     "title": "Who has to know you used AI",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/ai-disclosure/",
+     "folder": "02-ai-disclosure",
+     "goal": "You will be able to tell Amazon, your author and the Copyright Office the right thing.",
+     "prompts": [
+      "Sort my AI list"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "book-outline-template",
+     "title": "A book outline on one page",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/book-outline-template/",
+     "folder": "03-book-outline-template",
+     "goal": "You will be able to see the whole book at once, and where it sags.",
+     "prompts": [
+      "Where does my outline sag?"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "query-letter",
+     "title": "A query letter, with an example",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/query-letter/",
+     "folder": "04-query-letter",
+     "goal": "You will be able to send an agent one page that makes them ask for more.",
+     "prompts": [
+      "Read my query like a busy agent"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "book-proposal-template",
+     "title": "A book proposal that answers \"who cares?\"",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/book-proposal-template/",
+     "folder": "05-book-proposal-template",
+     "goal": "You will be able to sell a nonfiction book before you've written it.",
+     "prompts": [
+      "Play the meeting about my book"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "book-blurb",
+     "title": "A blurb that makes them turn to page one",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/book-blurb/",
+     "folder": "06-book-blurb",
+     "goal": "You will be able to write a back cover that sells the book without telling it.",
+     "prompts": [
+      "Ten ways into my blurb"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "book-cover-size",
+     "title": "Book cover size, down to the spine",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/book-cover-size/",
+     "folder": "07-book-cover-size",
+     "goal": "You will be able to give your designer the exact size, the first time.",
+     "prompts": [
+      "Test my cover like a shopper"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "book-royalties",
+     "title": "What you earn on one copy",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/book-royalties/",
+     "folder": "08-book-royalties",
+     "goal": "You will be able to pick a price, and know how many copies pay back what you spent.",
+     "prompts": [
+      "Pick a price with me"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "isbn",
+     "title": "What an ISBN costs, and if you need one",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/isbn/",
+     "folder": "09-isbn",
+     "goal": "You will be able to decide between a free ISBN and your own.",
+     "prompts": [
+      "Do I need my own ISBN?"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "copyright-page",
+     "title": "A copyright page you can copy",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/copyright-page/",
+     "folder": "10-copyright-page",
+     "goal": "You will be able to fill in the page nobody reads until it matters.",
+     "prompts": [
+      "Check my copyright page"
+     ]
+    },
+    {
+     "n": 11,
+     "slug": "book-launch-plan",
+     "title": "A launch plan for one tired person",
+     "url": "https://automationsquad.ai/learn/ai-for-publishers/book-launch-plan/",
+     "folder": "11-book-launch-plan",
+     "goal": "You will be able to get the first twenty honest reviews without breaking a rule.",
+     "prompts": [
+      "Fit a launch into my real week"
      ]
     }
    ]

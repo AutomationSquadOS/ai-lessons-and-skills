@@ -1,0 +1,242 @@
+Which calls should AI take first?
+From the lesson "Your call center, job by job"
+
+Help me decide where AI should help on our phones. Be careful, not excited.
+
+What we do: [one sentence]
+People on the phones: [number], hours: [hours]
+Why people call, most common first: [list up to ten]
+What goes wrong today: [long waits, missed calls after hours, same questions, new people leaving]
+
+Put each reason in one group:
+A. AI could finish it. The answer is the same every time and a mistake is cheap
+B. A person takes the call, AI helps with the notes or the lookup
+C. People only. Money, safety, health, anger, or a promise
+
+Then:
+1. Pick ONE from group A or B to start with, and say why
+2. Say what the AI would need to know, and where that's written down today. If it isn't written down, say so
+3. Name the worst thing that could happen on that call
+4. Give me a two-week test with one number that would make me stop
+
+If I haven't told you enough to put a reason in a group, ask me. Don't guess how common it is, and don't promise savings.
+
+----------
+
+One rule for the phones
+From the lesson "What to keep out"
+
+Write a one-page rule for people who answer our phones, about AI and recordings. Plain words, big type, no legal language.
+
+What we do: [one sentence]
+Do we record calls: [yes, no, some]
+Do we take card payments by phone: [yes or no, and how]
+AI tools we're allowed to use: [list, or "none yet"]
+Who to ask: [name or job]
+
+Five short parts:
+1. NEVER paste or upload
+2. FINE to use AI for
+3. CARDS: what to do when somebody reads out a number
+4. RECORDING: the exact sentence we say, and what to do if the caller says no
+5. SLIPPED? Tell [who] today. No blame
+
+End with three questions for our lawyer and two for our phone company.
+
+Don't quote laws or tell me what my state allows. If something is missing, write [FILL IN].
+
+----------
+
+Sort our call notes into reasons
+From the lesson "Find out why people call"
+
+Here are short notes from our calls, with names and numbers taken out. Sort them so I can see why people call.
+
+Our reasons: [paste your list, up to ten]
+
+Rules:
+- Give each note ONE reason from my list. If none fits, use "other"
+- Number the notes and keep my order, so I can check you
+- If a note could be two reasons, pick one and mark it with *
+- Don't add, merge or skip notes
+
+Then:
+1. Count each reason. Show the note numbers next to the count
+2. Look only at "other". Is there a new reason hiding there? Show the notes
+3. Pick the three reasons we could stop from happening, and what we'd change: a page, a text message, a form, a bill
+4. Quote one line for each, word for word
+
+End with how many notes you got and how many you sorted. If those don't match, say so.
+
+Notes:
+[paste up to 100]
+
+----------
+
+Plan shifts around the busy hours
+From the lesson "How many people do you need?"
+
+Help me fit people to our phone hours. I've already worked out how many I need, so don't change those numbers.
+
+People needed on the phones, by half hour:
+[paste from the sheet: 8:00 4, 8:30 5 ...]
+
+People I have: [A, B, C ...], with hours each can work: [list]
+Rules we can't break: [longest shift, breaks, lunch, days off, anything a contract or the law says]
+Wishes people told me: [list]
+
+Give me:
+1. A table by half hour: needed, planned, and the gap. Mark every gap
+2. Each person's start, breaks, lunch and end
+3. The two worst gaps, and the smallest change that closes each: move a lunch, start one person later, ask for call backs
+4. Any rule or wish you couldn't keep, and whose
+
+Count each half hour again before you show it. If it can't be done with these people, say so plainly and say how many short we are.
+
+----------
+
+Write the rules for our AI phone agent
+From the lesson "AI that answers the phone"
+
+Write the instructions for an AI that answers our phone. Short sentences it can follow.
+
+We are: [company, what we do]
+When it picks up: [after hours, when all lines are busy, always]
+It may do: [give hours, take a message, book an open slot]
+Facts it may say, word for word: [hours, address, areas we cover, fees if any]
+It must pass on: [refunds, complaints, anything about safety, anybody who asks for a person]
+Who takes those calls, and when: [name, number, hours]
+
+Write these parts:
+1. First sentence. It says our name and that it's an AI assistant. If we record, it says that too
+2. What to ask for, one question at a time, and read names and numbers back
+3. What to say when it doesn't know: "I don't know, I'll have somebody call you by [time]"
+4. When to pass the call on, and what to say when nobody is there
+5. Emergency words for our kind of business, and what to say first
+6. Things it must never say: a promise, a price not on my list, that it's a person
+
+Then give me ten calls that would break these rules, so I can try them.
+
+Use only my facts. Write [FILL IN] where one is missing.
+
+----------
+
+Turn our top calls into a one-page script
+From the lesson "A script people will use"
+
+Write a one-page phone script for our team. It should sound like a helpful neighbor, not a company.
+
+We are: [company, what we do]
+Top five reasons people call, and what we do about each:
+1. [reason]: [what we do], we may promise [what]
+2. ...
+How we check who it is: [your rule]
+Who gets the calls we can't solve: [name or team]
+
+For each reason, give me:
+- One question to ask first
+- Two or three steps, as notes and not full sentences
+- One line the person can say word for word that makes the promise, with a day or a time
+- When to hand it over
+
+Also write one line for each of these: putting somebody on hold, not knowing the answer, saying no, and ending the call.
+
+Rules: no "valued customer", no "unfortunately", no "I understand your frustration". Nobody should have to say a sentence longer than 15 words. Don't add a promise I didn't give you. If a policy is missing, write [ASK THE BOSS].
+
+----------
+
+Write our phone greetings and a short menu
+From the lesson "Greetings and phone menus"
+
+Write phone greetings for [company, what we do]. They'll be read out loud, so use short words and short sentences.
+
+Hours: [days and hours]
+We really call back within: [time]
+If it can't wait: [number, website or what to do]
+Top three reasons people call: [1, 2, 3]
+How we sound: [friendly, calm, a little funny]
+
+Write:
+1. Voicemail for one person, 30 words or fewer
+2. All lines busy, 30 words or fewer
+3. After hours, 40 words or fewer
+4. Holiday, with [DATE] blanks
+5. A phone menu with three choices and zero for a person. Say the reason first, then the number. Most common first
+6. One line for while they wait
+
+Don't say "your call is important to us", "please listen carefully" or "unusually high call volume". Don't say we'll call back sooner than I told you.
+
+Put the word count after each one.
+
+----------
+
+Find the moments in a call, without a score
+From the lesson "Score a call fairly"
+
+Read this call and help me coach the person who took it. Don't give a score and don't judge the person.
+
+Our eight questions: [paste from the scorecard]
+Our policy for this kind of call: [paste the part that matters]
+
+For each question:
+- Say YES, NO or CAN'T TELL
+- Quote the exact line that shows it. No quote, then it's CAN'T TELL
+- If the answer depends on tone, say CAN'T TELL. You only have words
+
+Then:
+1. One thing that went well, with the quote
+2. One thing to try next time, and a sentence they could have said
+3. Anything they promised that isn't in the policy
+4. Was the caller's problem caused by us, before this call? If so, say what we should fix
+
+Mistakes in the text may come from the machine that typed it up, so point out words that look wrong.
+
+The call:
+[paste]
+
+----------
+
+Be my caller and let me practice
+From the lesson "Train somebody in two weeks"
+
+I'm learning to answer phones at [company, what we do]. You're the caller. Stay in that role until I say STOP.
+
+The call is about: [one reason]
+You are: [confused, in a hurry, friendly but chatty, annoyed because you called before]
+What I'm allowed to promise: [paste the policy]
+
+Rules for you:
+- Say one or two sentences, then wait
+- Don't give me everything at once. Make me ask
+- Don't help me. Don't say what I should have said
+- If I promise something outside the policy, happily accept it. We'll talk about it after
+- No insults, no swearing
+
+When I say STOP:
+1. Did I find the real problem? Say what it was
+2. One thing I did well, with my words
+3. One thing to try, with a sentence I could say
+4. Did I promise anything I shouldn't?
+5. Did I say what happens next, and when?
+
+Then ask if I want the same caller again, a bit harder. Start with "Hello?"
+
+----------
+
+Tell me what changed on the phones
+From the lesson "The four numbers that matter"
+
+Here are our weekly phone numbers. Explain them to somebody who doesn't work on the phones. The sums are done, so don't change them.
+
+[paste 4 to 8 weeks from the sheet]
+
+What happened in those weeks: [new people, a sale, a broken website, a holiday, "don't know"]
+
+Give me:
+1. Three sentences: better, worse, or the same, with the numbers
+2. Any two numbers that moved in opposite ways, like calls got shorter and fewer were solved. Say what that may mean
+3. Two possible reasons for the biggest change. Mark each as "you told me" or "my guess"
+4. What to look at to find out which one is true
+5. ONE thing to fix next week, and who could do it
+
+Don't compare us to other companies. Don't blame a person. If it's only one week, say it may be nothing.

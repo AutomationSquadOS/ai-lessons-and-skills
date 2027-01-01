@@ -85,7 +85,7 @@ Gems became skills on adult personal accounts on December 17, 2026. A skill is a
 
 ### Can it make images and video?
 
-Every plan can make images. Video in the Gemini app needs a paid plan. Google's separate Flow tool gives free users 50 credits a day. [Make videos, songs and storybooks](https://automationsquad.ai/learn/gemini/videos-and-music/) has prompts for the app.
+Every plan can make images. Video in the Gemini app needs a paid plan. Google's separate Flow tool gives free users 50 credits a day, but may not make free videos from about 9 AM to noon Eastern. [Make videos, songs and storybooks](https://automationsquad.ai/learn/gemini/videos-and-music/) has prompts for the app.
 
 ### How do I use Deep Research?
 

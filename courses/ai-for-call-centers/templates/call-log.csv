@@ -1,0 +1,63 @@
+"One row for each call. No names, phone numbers or card numbers.",,,,,,,Count,,,
+Date,Reason (use the list on the right),Minutes,Solved on this call? yes or no,Sent to,"What they said, in a few words",,Reason,Calls,Minutes,Solved on this call
+,,,,,,,Where is it,"=COUNTIF($B$3:$B$62,H3)","=SUMIF($B$3:$B$62,H3,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H3,$D$3:$D$62,""yes"")"
+,,,,,,,Change or cancel,"=COUNTIF($B$3:$B$62,H4)","=SUMIF($B$3:$B$62,H4,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H4,$D$3:$D$62,""yes"")"
+,,,,,,,Price or quote,"=COUNTIF($B$3:$B$62,H5)","=SUMIF($B$3:$B$62,H5,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H5,$D$3:$D$62,""yes"")"
+,,,,,,,Bill or refund,"=COUNTIF($B$3:$B$62,H6)","=SUMIF($B$3:$B$62,H6,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H6,$D$3:$D$62,""yes"")"
+,,,,,,,It's broken,"=COUNTIF($B$3:$B$62,H7)","=SUMIF($B$3:$B$62,H7,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H7,$D$3:$D$62,""yes"")"
+,,,,,,,How do I,"=COUNTIF($B$3:$B$62,H8)","=SUMIF($B$3:$B$62,H8,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H8,$D$3:$D$62,""yes"")"
+,,,,,,,Complaint,"=COUNTIF($B$3:$B$62,H9)","=SUMIF($B$3:$B$62,H9,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H9,$D$3:$D$62,""yes"")"
+,,,,,,,Called before,"=COUNTIF($B$3:$B$62,H10)","=SUMIF($B$3:$B$62,H10,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H10,$D$3:$D$62,""yes"")"
+,,,,,,,Wrong number,"=COUNTIF($B$3:$B$62,H11)","=SUMIF($B$3:$B$62,H11,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H11,$D$3:$D$62,""yes"")"
+,,,,,,,Other,"=COUNTIF($B$3:$B$62,H12)","=SUMIF($B$3:$B$62,H12,$C$3:$C$62)","=COUNTIFS($B$3:$B$62,H12,$D$3:$D$62,""yes"")"
+,,,,,,,All calls,=SUM(I3:I12),=SUM(J3:J12),=SUM(K3:K12)
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+From the free course at https://automationsquad.ai/learn/ai-for-call-centers/,,,,,,,,,,

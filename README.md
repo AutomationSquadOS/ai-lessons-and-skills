@@ -36,35 +36,42 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 | Course | Lessons | Prompts | Facts checked |
 |---|---|---|---|
 | [Grok Bot](courses/grok-bot/README.md) | 10 | 26 | December 26, 2026 |
-| [Claude](courses/claude/README.md) | 19 | 33 | December 25, 2026 |
+| [Claude](courses/claude/README.md) | 20 | 35 | December 25, 2026 |
 | [AI agents](courses/ai-agents/README.md) | 15 | 38 | December 26, 2026 |
-| [AI basics](courses/ai-basics/README.md) | 13 | 20 | December 26, 2026 |
+| [AI basics](courses/ai-basics/README.md) | 19 | 31 | December 26, 2026 |
 | [AI for accountants](courses/ai-for-accountants/README.md) | 6 | 15 | December 29, 2026 |
 | [AI for agriculture](courses/ai-for-agriculture/README.md) | 9 | 9 | January 1, 2027 |
 | [AI for architects](courses/ai-for-architects/README.md) | 6 | 11 | December 29, 2026 |
+| [AI for auto repair shops and car dealers](courses/ai-for-auto-repair-and-dealers/README.md) | 12 | 12 | January 1, 2027 |
+| [AI for call centers](courses/ai-for-call-centers/README.md) | 10 | 10 | January 1, 2027 |
 | [AI for churches](courses/ai-for-churches/README.md) | 6 | 10 | December 29, 2026 |
 | [AI for construction](courses/ai-for-construction/README.md) | 6 | 13 | December 29, 2026 |
+| [AI for consultants and agencies](courses/ai-for-consultants-and-agencies/README.md) | 12 | 12 | January 1, 2027 |
 | [AI for customer service](courses/ai-for-customer-service/README.md) | 6 | 14 | December 29, 2026 |
 | [AI for software developers](courses/ai-for-developers/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for doctors](courses/ai-for-doctors/README.md) | 6 | 10 | December 29, 2026 |
 | [AI for ecommerce](courses/ai-for-ecommerce/README.md) | 9 | 11 | December 31, 2026 |
 | [AI for engineers](courses/ai-for-engineers/README.md) | 6 | 11 | December 29, 2026 |
+| [AI for events and venues](courses/ai-for-events/README.md) | 13 | 13 | January 1, 2027 |
 | [AI for executive assistants](courses/ai-for-executive-assistants/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for finance](courses/ai-for-finance/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for financial advisors](courses/ai-for-financial-advisors/README.md) | 6 | 10 | December 29, 2026 |
 | [AI for government](courses/ai-for-government/README.md) | 11 | 13 | January 1, 2027 |
+| [AI for hotels](courses/ai-for-hotels/README.md) | 10 | 10 | January 1, 2027 |
 | [AI for HR and recruiting](courses/ai-for-hr/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for insurance agents](courses/ai-for-insurance-agents/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for lawyers](courses/ai-for-lawyers/README.md) | 6 | 15 | December 29, 2026 |
 | [AI for logistics](courses/ai-for-logistics/README.md) | 9 | 9 | January 1, 2027 |
 | [AI for manufacturing](courses/ai-for-manufacturing/README.md) | 9 | 10 | January 1, 2027 |
 | [AI for marketing](courses/ai-for-marketing/README.md) | 6 | 12 | December 29, 2026 |
+| [AI for MSPs and IT support](courses/ai-for-msps/README.md) | 12 | 12 | January 1, 2027 |
 | [AI for nonprofits](courses/ai-for-nonprofits/README.md) | 9 | 12 | December 31, 2026 |
 | [AI for nurses](courses/ai-for-nurses/README.md) | 8 | 20 | December 29, 2026 |
 | [AI for plumbers, electricians and HVAC](courses/ai-for-plumbers-electricians-hvac/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for product managers](courses/ai-for-product-managers/README.md) | 6 | 11 | December 29, 2026 |
 | [AI for project managers](courses/ai-for-project-managers/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for property managers](courses/ai-for-property-managers/README.md) | 6 | 14 | December 29, 2026 |
+| [AI for publishers and self-publishers](courses/ai-for-publishers/README.md) | 11 | 11 | January 1, 2027 |
 | [AI for real estate agents](courses/ai-for-real-estate-agents/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for scientists and researchers](courses/ai-for-researchers/README.md) | 6 | 11 | December 29, 2026 |
 | [AI for restaurants](courses/ai-for-restaurants/README.md) | 6 | 12 | December 29, 2026 |

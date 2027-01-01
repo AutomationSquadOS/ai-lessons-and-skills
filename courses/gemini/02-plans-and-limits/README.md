@@ -28,7 +28,7 @@ Stay free until you hit a limit twice in one week. Pay for Pro if you want Gemin
 1. **Name the app.** The answer for Gmail is different from the answer for Docs.
 2. **Look it up in the table below.** Under "Which Google apps include Gemini?"
 3. **See your limit.** Open **Settings**, then **Usage Limits**. It refills every 5 hours until you reach a weekly limit.
-4. **Running a business? Compare a work plan.** Business Standard is $14 a person each month on a 1-year plan, or $16.80 monthly. It covers Docs and Sheets.
+4. **Running a business? Compare a work plan.** Business Standard is $14 a person each month on a 1-year plan, or $16.80 monthly. It covers Docs and Sheets. On January 1, 2027, new customers were offered half price for 3 months.
 5. **Pay monthly first.** Go yearly only after a normal month of use.
 
 ## Prompt: Work out what you really need

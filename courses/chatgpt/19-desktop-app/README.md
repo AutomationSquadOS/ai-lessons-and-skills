@@ -98,6 +98,14 @@ No. [Skydive](https://automationsquad.ai/learn/chatgpt/skydive/) works with you 
 
 Use a normal chat for questions. If you see **Work**, choose it when you want a finished file. **Codex** is for code. [ChatGPT for work](https://automationsquad.ai/learn/chatgpt/chatgpt-for-work/) shows how to hand over a whole job, and when the computer has to stay on.
 
+### Did the app send my code to OpenAI with sharing turned off?
+
+If you used it in a folder tracked by Git, a tool programmers use to record changes, it may have. Testers found that the app sent unsaved code changes and new files from those folders to OpenAI, even with analytics and model training switched off. Normal chats weren't part of it.
+
+OpenAI confirmed it, switched the feature off and says its servers now throw that data away. It also says the data wasn't used for training if you had turned training off. You don't have to change a setting.
+
+Our advice: if a password or key sat in one of those folders in a file Git wasn't told to ignore, replace it with a new one.
+
 ### How do I take a permission back?
 
 - **A website:** **Settings**, **Computer Use**, **Manage** next to the browser, then remove it or block it
@@ -111,6 +119,8 @@ Use a normal chat for questions. If you see **Work**, choose it when you want a 
 - OpenAI docs: Appshots: https://learn.chatgpt.com/docs/appshots
 - OpenAI docs: Browser extension: https://learn.chatgpt.com/docs/chrome-extension
 - OpenAI docs: Computer Use: https://learn.chatgpt.com/docs/computer-use
+- The Decoder: OpenAI's desktop app sent local code: https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/
+- GitHub: the bug report: https://github.com/openai/codex/issues/71902
 
 This course was written with AI help, using Claude, which Anthropic makes. The facts come from the makers' help pages and named reports, listed at the end of each lesson. The prompts and examples are ours. Where a lesson says "A real run by Claude", Claude ran its prompt once on the date shown. The other prompts have not been run.
 

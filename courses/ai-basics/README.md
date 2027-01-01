@@ -1,6 +1,6 @@
 # AI basics
 
-The files for the free AI basics course at [automationsquad.ai/learn/ai-basics/](https://automationsquad.ai/learn/ai-basics/). 13 lessons, 20 prompts.
+The files for the free AI basics course at [automationsquad.ai/learn/ai-basics/](https://automationsquad.ai/learn/ai-basics/). 19 lessons, 31 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
@@ -14,9 +14,15 @@ The files for the free AI basics course at [automationsquad.ai/learn/ai-basics/]
 | 8 | [Test an idea on a pretend audience](08-pretend-audience/README.md) | 2 | [page](https://automationsquad.ai/learn/ai-basics/pretend-audience/) |
 | 9 | [Plan your year with AI](09-plan-your-year/README.md) | 3 | [page](https://automationsquad.ai/learn/ai-basics/plan-your-year/) |
 | 10 | [Shop smarter with AI](10-shop-with-ai/README.md) | 2 | [page](https://automationsquad.ai/learn/ai-basics/shop-with-ai/) |
-| 11 | [How much water and energy AI uses](11-water-and-energy/README.md) | 1 | [page](https://automationsquad.ai/learn/ai-basics/water-and-energy/) |
-| 12 | [Choose an AI image generator](12-choose-an-image-generator/README.md) | 2 | [page](https://automationsquad.ai/learn/ai-basics/choose-an-image-generator/) |
-| 13 | [Free courses from the AI makers](13-free-ai-courses/README.md) | 1 | [page](https://automationsquad.ai/learn/ai-basics/free-ai-courses/) |
+| 11 | [Is this message a scam?](11-check-a-message-for-scams/README.md) | 2 | [page](https://automationsquad.ai/learn/ai-basics/check-a-message-for-scams/) |
+| 12 | [Resume and job search with AI](12-resume-and-job-search/README.md) | 3 | [page](https://automationsquad.ai/learn/ai-basics/resume-and-job-search/) |
+| 13 | [Practice a language out loud with AI](13-practice-a-language/README.md) | 2 | [page](https://automationsquad.ai/learn/ai-basics/practice-a-language/) |
+| 14 | [Fix slow Wi-Fi with AI](14-fix-slow-wifi/README.md) | 2 | [page](https://automationsquad.ai/learn/ai-basics/fix-slow-wifi/) |
+| 15 | [Run AI on your own computer](15-ai-on-your-own-computer/README.md) | 1 | [page](https://automationsquad.ai/learn/ai-basics/ai-on-your-own-computer/) |
+| 16 | [Do AI detectors work?](16-do-ai-detectors-work/README.md) | 1 | [page](https://automationsquad.ai/learn/ai-basics/do-ai-detectors-work/) |
+| 17 | [How much water and energy AI uses](17-water-and-energy/README.md) | 1 | [page](https://automationsquad.ai/learn/ai-basics/water-and-energy/) |
+| 18 | [Choose an AI image generator](18-choose-an-image-generator/README.md) | 2 | [page](https://automationsquad.ai/learn/ai-basics/choose-an-image-generator/) |
+| 19 | [Free courses from the AI makers](19-free-ai-courses/README.md) | 1 | [page](https://automationsquad.ai/learn/ai-basics/free-ai-courses/) |
 
 ## Every prompt in one place
 

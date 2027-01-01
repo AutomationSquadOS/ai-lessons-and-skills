@@ -1,0 +1,237 @@
+Find my shop's first job for AI
+From the lesson "From the first call to the keys, job by job"
+
+Help me find one job in my business worth giving to AI. I run a [repair shop / used car lot / both] with [number] people.
+
+A normal day:
+- Cars in: [number]. Calls: [number], and we miss about [number]
+- Things we write: [estimates, texts, invoices, car ads]
+- What gets done late at night: [list]
+- Software we pay for: [names]
+
+1. Ask me up to five questions first, one at a time
+2. Pick the three jobs that are mostly words and come back every day. For each: minutes a day, and what goes wrong if AI gets it wrong
+3. Choose ONE. Say why not the other two
+4. Tell me which of my tools may already do this, so I can look before I buy
+5. Give me a one-week test with one number to write down each day
+
+Rules: nothing that decides if a car is safe. Don't promise me money. If you aren't sure what a program can do, say so.
+
+----------
+
+Write our shop's AI rules with me
+From the lesson "What stays at the counter"
+
+Help me write one page of AI rules for my [repair shop / dealership]. My people are busy and hate policies.
+
+Who uses it: [counter, techs, sales, office]
+Tools we use: [names, free or paid]
+We arrange loans: [yes / no]
+What already went wrong, or nearly: [fill in]
+
+1. Ask me three questions first
+2. Write two lists in shop words: "fine" and "never". Six lines each at most, with an example from a real day
+3. One line on what to do when somebody already pasted something
+4. One line each: no torque, fluid or safety numbers from AI, and nobody tells a customer a car is safe because AI said so
+5. List what to ask an AI company before it sees customer data
+
+You aren't my lawyer. If we arrange loans, tell me which questions to take to one. No sentence longer than 15 words.
+
+----------
+
+Plan my tests
+From the lesson "A code is a question, not an answer"
+
+I'm a technician. Help me plan tests, cheapest and quickest first. Don't tell me which part to replace.
+
+Car: [year, make, model, engine, mileage]
+Codes: [paste, with pending ones]
+Freeze frame: [paste]
+What the driver said: [their words]
+What I've checked already: [list, with readings]
+Tools I have: [scan tool, smoke machine, scope, gauges]
+
+1. Explain in two sentences what this code watches
+2. List what could cause it, in groups: air, fuel, spark, mechanical, wiring, sensor
+3. Give me the next five tests. For each: what I do, what a good result tells me, what a bad one tells me
+4. After which test would you stop and think again?
+5. What did I not tell you that matters?
+
+Rules: for every spec, torque, pressure or wire color write "look it up", never a number. If you think you know a bulletin, say "search for it", don't quote one. If something could hurt me or the driver, say that first.
+
+----------
+
+Turn my inspection into a short list
+From the lesson "A vehicle inspection checklist to print"
+
+Here are the results of an inspection. I'm the technician, and I decide what's safe. You only help me sort and word it.
+
+Car: [year, make, model, mileage]. It came in for: [reason]
+How they use it: [school run, long trips, sells it soon]
+Results: [paste each point with color, reading and note]
+
+1. List every red first, in my words, with my reading. Don't change a color
+2. Sort the yellows: next visit, within a year, just watch
+3. Which yellows are cheaper to do together with a red, because the same parts come off? Ask me if you aren't sure
+4. Which of my notes has no number or photo? List them so I can go back
+5. Write five lines for the customer. Start with what's good
+
+Don't add problems I didn't write down. Don't invent wear limits or miles left. No scare words.
+
+----------
+
+Read my estimate like a worried customer
+From the lesson "An estimate nobody argues about"
+
+You know nothing about cars, and you've been burned by a garage before. Read this estimate.
+
+[paste: the problem, parts, labor, totals]
+
+1. Tell me what you think you're paying for, in two sentences
+2. List every word you'd have to look up, and give a plain one
+3. Which line would make you suspicious? What would calm you down?
+4. What isn't said: is the test included, could it cost more, are parts new, how long is the guarantee, when is it ready?
+5. Add up the lines and compare them with my total. Show the sum
+6. Write the text I send with it, under 60 words, that asks for a clear yes or no
+
+Don't change any price or hour. Don't tell me what the law in my state says. List what I should look up instead.
+
+----------
+
+Turn tech notes into a text
+From the lesson "Say it so they get it"
+
+Turn a technician's notes into a text to a customer who knows nothing about cars and is at work.
+
+Notes: [paste]
+Car: [year, make, model]
+Price with tax: [amount], ready: [time]
+The tech says: [dangerous now / soon / can wait]
+
+Write it under 70 words:
+1. What's wrong, with something they know from home if that helps
+2. What happens if they wait, exactly as strong as the tech said. Not stronger
+3. What it costs and when it's ready
+4. One question they can answer with yes, no or call me
+
+Then list: words I should ask the tech about, and anything you had to guess.
+
+Don't add problems. Don't call something unsafe unless the tech did. Don't call it safe either.
+
+----------
+
+Does my invoice match the estimate?
+From the lesson "An invoice that answers the next question"
+
+Compare a repair invoice with its estimate. Be picky.
+
+Estimate: [paste]
+Invoice: [paste]
+Approvals we wrote down: [paste, with date, time and how]
+
+1. List every line that's new, missing or has another price. Is there a yes for it?
+2. Add up parts, labor and tax again. Show the sum. Is tax on the right lines? If you don't know my state's rule, say so
+3. Which part doesn't say new, used or rebuilt?
+4. Which job says what we did but not what we found?
+5. What will the customer ask when they get home?
+6. Write the "what we did" lines again in plain words. Same facts
+
+Don't change numbers. Don't fill in a guarantee I didn't give.
+
+----------
+
+Find out why my hour earns less
+From the lesson "What one hour really earns"
+
+My repair shop's effective labor rate is lower than my posted rate. Help me find out why.
+
+Posted rate: [amount]. Effective: [amount]
+Hours techs were here last week: [number]. Hours billed: [number]
+Jobs last week: [paste: kind of job, hours it took, hours billed, labor charged, discount]
+What we do for free: [tests, rides, re-checks]
+
+1. Sort the jobs by what an hour really earned. Show the sum for the three worst
+2. Put the gap into groups: discounts, jobs that took longer, free work, cheap menu jobs, waiting. Dollars for each
+3. Which group should I look at first, and what would I see on the shop floor?
+4. Ask me two questions before you blame a person
+5. Suggest ONE change for next week and the number that shows if it worked
+
+Use only my numbers. Don't tell me to just raise my rate.
+
+----------
+
+Find the odd prices in my parts
+From the lesson "Parts prices from one table"
+
+Look at the parts my shop sold last month and find prices that don't fit.
+
+My table: [paste: cost from, cost to, multiply by]
+Parts: [paste: part, cost, price, quantity]
+
+1. For each part work out price ÷ cost, and compare it with my table. List only the ones that are off by more than 10%, biggest dollar loss first
+2. Work out margin for the month: (sales − cost) ÷ sales. Show the sum
+3. What share of my parts dollars comes from parts under $20?
+4. Which big parts would a customer look up online? What could I say when they ask about the price?
+5. Ask me before you call something a mistake. It may be a warranty part or a favor
+
+Use a script or a table for the sums if you can, and show three lines as an example. Don't invent what other shops charge.
+
+----------
+
+Make a service plan from the manual
+From the lesson "A maintenance log the customer keeps"
+
+Make a maintenance plan from the attached pages of the owner's manual. Use only those pages.
+
+Car: [year, make, model, engine]. Miles now: [number]. About [number] miles a year
+How it's driven: [short trips, towing, heat, dust, mostly highway]
+Done so far: [paste: what, date, miles]
+
+1. Which schedule in the manual fits this driving, normal or severe? Quote the line that decides it
+2. Table: job, every how many miles or months, last done, next due. Write "not in these pages" where you can't find it
+3. What's due now, and what in the next six months?
+4. What did I list that the manual doesn't ask for? That's fine, just say so
+5. Write two sentences for the owner
+
+No intervals from memory, even if you're sure. Give the page number for each one.
+
+----------
+
+Write my car ad without the fluff
+From the lesson "A used car ad that tells the truth"
+
+Write an ad for a used car. Use only what's in this sheet.
+
+[paste: year, make, model, trim, miles, owners, title, what works, what doesn't, work done with dates, tires, smells, keys]
+Price they pay with every required fee, before tax and registration: [amount]
+I'm a [dealer / private seller] in [state]
+
+1. Headline: year, model, miles, and the one fact that matters most
+2. Who it's right for, in one sentence. Who should skip it, in one more
+3. Good things, five lines, each with a fact
+4. What's wrong with it, every item on my sheet, in plain words
+5. What happens next: when they can see it, and that they can bring a mechanic
+6. Then list what a buyer will ask that isn't on my sheet
+
+Don't use: clean, gem, must see, runs great, priced to sell, like new. Don't say certified, accident-free or safe unless my sheet says it with a paper. Don't describe the kind of person who should buy it by age, family, religion or where they come from.
+
+----------
+
+Check my bill of sale before we sign
+From the lesson "A vehicle bill of sale to fill in"
+
+Check a bill of sale for a used car before both sides sign. You're not a lawyer. Look for holes.
+
+State: [state]. I'm the [seller / buyer], and a [private person / dealer]
+The text, without private details: [paste]
+What we agreed on out loud: [list, like "new tires are included" or "he fixes the light"]
+What I know is wrong with the car: [list]
+
+1. What did we say that isn't on the page?
+2. Is it clear when the car changes hands, and how it gets paid?
+3. Does "as is" fight with any promise on the page? Quote both
+4. Which known problem isn't written down?
+5. Are the miles there, with the word "actual" or a note if they aren't?
+6. List what to look up at the DMV of my state: own form, notary, title, notice of sale, plates
+
+Don't tell me it's valid. Don't write the price lower. If something looks like a scam, say it first.

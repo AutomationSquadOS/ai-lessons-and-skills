@@ -94,6 +94,8 @@ Not always. A saved memory is stored on its own. Delete both the memory and the 
 
 If you press thumbs up or down, OpenAI may use that whole chat for training, even with the switch off. Voice has its own sharing setting. Limited safety checks continue too.
 
+Do you write code in the computer app? It had a bug that sent code changes to OpenAI with sharing switched off. [What happened and what to do](https://automationsquad.ai/learn/chatgpt/desktop-app/).
+
 ### Does ChatGPT sell my data?
 
 OpenAI says it doesn't sell your data or share your chats with advertisers. Free and Go can show ads, and you can review how those are personalized in the Privacy center.
