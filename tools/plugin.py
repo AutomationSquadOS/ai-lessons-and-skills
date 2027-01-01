@@ -3,10 +3,11 @@
 It holds only the skills, so people who install it don't get the lessons or the MCP server.
     python3 tools/plugin.py            rebuild the folder
     python3 tools/plugin.py --check    fail if it is out of date
+    python3 tools/plugin.py --chatgpt FILE.zip    the three skills that work in ChatGPT, as an upload for OpenAI's plugin portal
 The directory takes no scripts from unverified publishers, and no skill that handles key files, so CHANGES below
 drops the scripts and those steps from the copy. If a skill changes so that an edit no longer fits, this stops.
 Edit skills/, .claude-plugin/plugin.json or tools/plugin-readme.md, never the copy."""
-import filecmp, re, shutil, sys, tempfile
+import filecmp, json, re, shutil, sys, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -80,6 +81,21 @@ def listing(d):
 tmp = Path(tempfile.mkdtemp()) / "p"
 tmp.mkdir()
 build(tmp)
+if "--chatgpt" in sys.argv:
+    for skill in ("handoff", "pickup"):      # these two only make sense in Claude Code
+        shutil.rmtree(tmp / "skills" / skill)
+    (tmp / "README.md").unlink()
+    m = json.loads((tmp / ".claude-plugin" / "plugin.json").read_text())
+    m["description"] = "Plan a site's hub pages, check and fix internal links, and turn a rough draft into an X tips post."
+    m["keywords"] = [k for k in m["keywords"] if k != "handoff"]
+    (tmp / ".claude-plugin" / "plugin.json").write_text(json.dumps(m, indent=2) + "\n")
+    for p in tmp.glob("skills/*/SKILL.md"):
+        p.write_text(p.read_text().replace("Claude's own knowledge", "The assistant's own knowledge").replace("Claude does", "the assistant does"))
+        if re.search(r"\bClaude\b", p.read_text()):
+            raise SystemExit(f"Claude-only wording left in {p.relative_to(tmp)}")
+    out = Path(sys.argv[sys.argv.index("--chatgpt") + 1]).resolve()
+    print("made", shutil.make_archive(str(out.with_suffix("")), "zip", tmp))
+    sys.exit()
 if "--check" in sys.argv:
     names = listing(tmp)
     same = OUT.exists() and listing(OUT) == names and not any(filecmp.cmpfiles(tmp, OUT, names, shallow=False)[1:])
