@@ -1,0 +1,46 @@
+BUSINESS FACTS
+
+Fill in what applies and delete the rest. Give this file to your bot and tell it:
+"Answer customers only from this file. If the answer isn't here, say so and ask me."
+
+Last updated: [date]
+
+BASICS
+Business name:
+What we do, in one sentence:
+Address and area we serve:
+Phone and email for customers:
+Hours, by day:
+Holidays we are closed:
+
+ORDERS AND BOOKINGS
+How to order or book:
+Usual delivery or waiting time:
+Smallest order or job we take:
+How to change or cancel, and by when:
+
+MONEY
+Ways to pay:
+Deposit, if any:
+Prices the bot may quote:
+Prices only a person may quote:
+
+RETURNS, REFUNDS AND WARRANTY
+Return rule, in our exact words:
+How many days a customer has:
+What we don't take back:
+Warranty rule, in our exact words:
+
+QUESTIONS WE GET EVERY WEEK
+Question:
+Answer:
+
+Question:
+Answer:
+
+ALWAYS PASS TO A PERSON
+- Injuries, legal threats and card problems
+- Anything about a child
+- Angry or urgent messages
+- Any promise of a refund, a discount, a date or a repair
+- [add yours]

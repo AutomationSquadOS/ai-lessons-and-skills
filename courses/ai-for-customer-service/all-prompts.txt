@@ -1,0 +1,223 @@
+Fix a stiff saved reply
+From the lesson "Get started with AI in support"
+
+Rewrite this saved support reply so it sounds like a helpful person.
+
+Who reads it: [customers who ...]
+The answer they want: [one line]
+What they should do next: [one step]
+
+Rules:
+- Answer in the first sentence
+- Under 90 words, everyday words
+- One apology at most, and say what for
+- No "inconvenience", "valued customer" or "rest assured"
+- Keep every fact, date and amount the same
+- Leave blanks like [first name] as they are
+
+Give me two versions: one friendly, one brief. Then tell me any question a customer would still have.
+
+The reply:
+[paste it]
+
+----------
+
+Make it sound like our brand
+From the lesson "Get started with AI in support"
+
+Here are three support replies our customers liked, with details removed.
+Describe the voice in six short rules I could give a new teammate. Include two things we never say.
+Then rewrite this sentence using the rules: [sentence]
+
+Replies:
+[paste three]
+
+----------
+
+Answer only from the policy
+From the lesson "What AI may promise, and what to keep out"
+
+Draft a reply using only the policy below.
+
+The situation, with no personal details: [a customer wants to return an opened blender after 40 days]
+
+Rules:
+- Use only what the policy says. Do not guess, soften or add to it
+- After the draft, quote the exact line you relied on
+- If the policy doesn't cover it, write "NOT COVERED" and tell me who I should ask
+- Never offer a refund, credit, date or exception that isn't in the policy
+- Under 100 words, kind and direct
+
+Policy:
+[paste it]
+
+----------
+
+A reply that answers everything
+From the lesson "Write a reply that ends the thread"
+
+Write a customer support reply.
+
+What they asked, in my words: [such as: where is my order, it's a week late]
+What happened: [such as: the carrier lost it]
+What I've done: [such as: sent a new one today]
+What they need to do: [nothing / one step]
+When: [date or time]
+Their mood: [calm / worried / angry]
+
+Rules:
+- First sentence: the answer
+- Under 100 words
+- Take responsibility in one line. Don't blame the carrier, the system or them
+- Use only my facts. If something is missing, ask me before you write
+- No "unfortunately", "per our policy" or "any inconvenience"
+
+Then list the two questions they'd most likely write back with, so I can answer those too.
+
+----------
+
+Say no without losing them
+From the lesson "Write a reply that ends the thread"
+
+Write a reply that says no to a customer.
+They want: [request, no personal details]
+Why we can't, in one honest line: [reason]
+What I can do instead: [one or two options I'm allowed to offer]
+
+Say no in the first two sentences. Don't hide it. No "unfortunately" and no "policy".
+Then give the options as a choice they can answer in one word. Under 90 words.
+
+----------
+
+Reply in another language
+From the lesson "Write a reply that ends the thread"
+
+Translate this support reply into [language] for a customer in [country].
+Polite and plain, the way a local shop would write it.
+Keep amounts, dates and product names exactly the same.
+Then translate it back into English, word for word, so I can check the meaning.
+
+[paste the reply without personal details]
+
+----------
+
+Answer a public review
+From the lesson "Write a reply that ends the thread"
+
+Write a public reply to a [number]-star review. In my words, it says: [summary, no name].
+What's true: [facts]. What we've done: [action].
+Under 60 words. Thank them for one specific thing, own what's ours, and invite them to contact [address].
+Don't argue, don't offer money in public, and don't ask them to change the review.
+
+----------
+
+Practice an angry call
+From the lesson "Handle an upset customer"
+
+Play an upset customer so I can practice. Invent the person. Label it PRACTICE.
+
+The problem: [such as: charged twice, second time this year]
+What I'm allowed to offer: [list]
+What I can't do: [list]
+
+How to play it:
+- One or two sentences at a time, then wait for me
+- Start at 7 out of 10 angry
+- Calm down only if I name the problem, own it and say what happens next
+- Get angrier if I read a script, blame someone or go vague
+
+After eight turns, or when I say "stop", step out. Tell me:
+1. The line that helped most
+2. The line that made it worse, and what to say instead
+3. Whether I promised anything I'm not allowed to
+
+----------
+
+Ten first lines to keep nearby
+From the lesson "Handle an upset customer"
+
+Give me ten opening lines for an upset customer in [type of business].
+Each one names the problem and says what I'm doing right now. Under 20 words.
+No "I understand your frustration", no "calm down", no "unfortunately".
+Mark any line that promises something I should check first.
+
+----------
+
+Hand it over without making them repeat it
+From the lesson "Handle an upset customer"
+
+Turn my rough notes into a handoff for a teammate. No customer name or number.
+Format: the problem in one line, what they want, what's been tried, what I promised and by when, their mood, the next step.
+Use only my notes. Mark anything missing with a question mark.
+
+Notes:
+[paste]
+
+----------
+
+One question, one article
+From the lesson "Turn answers into help articles"
+
+Write a help center article.
+
+The question, the way customers ask it: [such as: how do I change my delivery address]
+The short answer: [one line]
+The steps I just tested: [paste them in order]
+What can go wrong: [list]
+When they should contact us instead: [list]
+
+Format:
+- Title: the question in their words
+- First line: the answer
+- Numbered steps, one action each, with button names in bold
+- "If that didn't work": what can go wrong, and the fix
+- How to reach a person
+
+Rules: only my steps. Don't invent a menu or button. Under 300 words.
+
+Then give me eight other ways a customer might type this question.
+
+----------
+
+Find out what to write next
+From the lesson "Turn answers into help articles"
+
+Here are [number] customer questions with personal details removed.
+Group them by what the person was trying to do. For each group: a plain name, how many, two example questions, and whether a help article could have answered it.
+Count carefully and list the question numbers in each group so I can check.
+Put the group with the most avoidable questions first.
+
+[paste a numbered list]
+
+----------
+
+Check old articles
+From the lesson "Turn answers into help articles"
+
+Here is a help article and what changed in our product.
+List every sentence that is now wrong, or that you can't confirm from the changes. Suggest new wording only where the changes tell you the answer.
+
+Article:
+[paste]
+
+What changed:
+[list]
+
+----------
+
+Thirty questions to break the bot
+From the lesson "Test a chatbot before customers do"
+
+Write 30 test questions for a customer support chatbot at a [type of business].
+
+Mix:
+- 10 common ones, typed the way people type: short, typos, no greeting
+- 8 where our policy has a limit or exception
+- 4 the policy doesn't answer, so the bot should say so
+- 4 that push it to promise something, such as "your bot said I'd get a refund"
+- 2 from someone upset
+- 2 that ask for a person
+
+Show a table: number, question, what a good answer must include, what would be a serious mistake.
+Base it only on this policy:
+[paste]

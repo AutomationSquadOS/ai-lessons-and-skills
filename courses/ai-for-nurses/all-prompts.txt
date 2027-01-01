@@ -1,0 +1,284 @@
+Your first request
+From the lesson "Get started with AI as a nurse"
+
+I am a nurse in [type of unit]. I know this topic well and want to see how well you do.
+
+Explain [topic] to [a new nurse / a patient's family / a student].
+Keep it under 200 words, in plain English.
+Then list:
+1. The three points you are least sure about
+2. What I should check, and in what kind of source
+3. One question you would ask me to make this better
+
+This is general teaching. I will not share anything about a patient.
+
+----------
+
+A message to your manager or privacy office
+From the lesson "What to keep out of AI"
+
+Hi [name],
+
+I'd like to use AI tools the right way at work. Could you help me with four quick questions?
+
+1. Which AI tools are approved for staff nurses, if any?
+2. Is any of them approved for patient information, and for which tasks?
+3. May I use a personal AI account for general work with no patient or staff details, such as plain-language handouts?
+4. Where is the policy, and who do I ask when I'm unsure?
+
+Thank you,
+[your name, unit]
+
+----------
+
+How do I practice without a patient?
+From the lesson "What to keep out of AI"
+
+Invent a patient for nursing practice. Do not base them on a real person or news story.
+Setting: [type of unit]
+Topic I want to practice: [topic]
+Give me a first name, an age, a reason for being here, and a short set of made-up findings.
+Write "MADE-UP PRACTICE CASE" at the top. Do not tell me what to do yet.
+
+----------
+
+Turn approved text into a handout
+From the lesson "Write a patient handout people can read"
+
+Rewrite the text below as a one-page patient handout.
+
+Rules:
+- 4th to 6th grade reading level. Short sentences. Everyday words.
+- Start with the one thing to do.
+- Use a few short headings and bullet points.
+- Do not add, remove or change any fact, number or warning.
+- If something is unclear or seems to be missing, list it under "Ask the nurse who approves this". Do not guess.
+- Leave a blank line for "Call this number if you have questions".
+
+At the end, show me a table: each fact in your version, and the sentence it came from.
+
+Approved text:
+[paste it here]
+
+----------
+
+How do I plan teach-back?
+From the lesson "Write a patient handout people can read"
+
+Here is a general patient handout. It is not about a real patient.
+
+Break it into three chunks I can teach one at a time.
+For each chunk, write one teach-back question that starts by taking the blame off the patient, such as "I want to be sure I explained this well".
+No yes-or-no questions.
+
+Handout:
+[paste it here]
+
+----------
+
+Rehearse an SBAR call
+From the lesson "Practice SBAR and shift handoff"
+
+Help me practice an SBAR phone call. I am a nurse on a [type of unit].
+
+1. Invent a patient. Do not base them on anyone real. Give me a short set of findings that would make a nurse pick up the phone. Label it MADE-UP PRACTICE CASE.
+2. Wait for me to give my SBAR.
+3. Reply as a busy provider on the phone. Ask one or two short questions.
+4. After the call, step out of the role. Tell me which of the four parts was clear, which was missing, and one way to say it in fewer words.
+
+Comment on how I communicated, not on treatment. Do not give medical advice.
+
+----------
+
+Practice taking a handoff
+From the lesson "Practice SBAR and shift handoff"
+
+Play an outgoing nurse giving me an I-PASS handoff on a made-up patient. Do not base them on anyone real.
+Leave out two important things on purpose. Do not tell me you did.
+Wait for my questions and my summary.
+Then tell me the two things you left out and whether I caught them.
+Comment on communication only, not treatment.
+
+----------
+
+Practice a hard conversation
+From the lesson "Practice SBAR and shift handoff"
+
+Role-play a hard conversation with me. I am a nurse. You are [an upset family member / a senior colleague who brushed off my concern].
+The situation is made up: [one sentence, no real details].
+Stay in character for five turns. Be realistic, not cruel.
+Then tell me one thing I said that helped and one I could say better.
+
+----------
+
+Question a study
+From the lesson "Read a study or policy faster"
+
+Use only the attached document. If the answer isn't in it, say "not in the document".
+Give the page or section for every point.
+
+1. What question did they ask, and what did they find? Two sentences, plain English.
+2. Who was studied? How many people, where, and who was left out?
+3. What kind of study is it, and what can that kind not prove?
+4. What are the actual numbers behind the main result?
+5. What limits do the authors name? Who paid for it?
+6. What would a nurse on a [type of unit] want to ask before trusting this?
+
+Do not tell me to change my practice.
+
+----------
+
+Compare two versions of a public guideline
+From the lesson "Read a study or policy faster"
+
+I attached two versions of the same public guideline. The older one is [file name].
+Make a table of what changed: topic, old wording, new wording, page in each.
+Put changes to numbers and times first.
+Then list anything removed.
+If you are not sure something changed, say so.
+
+----------
+
+Present it at journal club
+From the lesson "Read a study or policy faster"
+
+From the attached study, write a five-minute journal club outline for nurses.
+Include: why it matters to us, how it was done, the main numbers, two limits, and three discussion questions without obvious answers.
+Give the page for every fact. Use only the attached document.
+
+----------
+
+Turn an answer into a checklist
+From the lesson "Check what AI tells you"
+
+Below is an answer an AI gave me on a general topic. There is no patient in it.
+Do not defend it. Help me check it.
+
+Make a table with one row per factual claim:
+- The claim, in as few words as possible
+- What could happen if it is wrong: low, medium or high
+- The kind of source I should check it in
+- What a reader might wrongly assume
+
+Put the high rows first. Mark every number, drug name and date.
+Then list what the answer left out that a careful nurse would expect.
+
+Answer to check:
+[paste it here]
+
+----------
+
+Turn notes into something you can send or say
+From the lesson "Emails, huddles and in-services"
+
+Turn my notes into [an email / a shift swap request / a two-minute huddle / a 15-minute in-service plan].
+
+Who it's for: [reader or audience]
+What I want them to do: [one thing]
+Length: [words or minutes]
+Tone: plain, warm, direct. Like a nurse talking to a colleague.
+
+Use only my notes. If a fact is missing, write [blank].
+No long introduction. No buzzwords.
+Then give me one shorter version.
+
+Notes:
+[paste them here, with no patient or staff names]
+
+----------
+
+Plan an in-service people stay awake for
+From the lesson "Emails, huddles and in-services"
+
+Plan a 15-minute in-service on [topic] for [number] nurses on [type of unit].
+Use only the approved material below.
+Give me: one opening question, three teaching points, one hands-on activity that needs no special equipment, and a half-page takeaway.
+Add timings that total 15 minutes.
+Mark anything the material doesn't cover as [ask the educator].
+
+Material:
+[paste it here]
+
+----------
+
+Help a new nurse you are precepting
+From the lesson "Emails, huddles and in-services"
+
+I am precepting a new nurse on [type of unit]. Do not ask for their name.
+The skill they are working on: [skill].
+Write five open questions I can ask during a shift that make them think out loud, from easy to hard.
+Then write two ways to give feedback on a mistake: one in the moment, one at the end of the shift.
+Keep each to one or two spoken sentences.
+
+----------
+
+Update your resume
+From the lesson "Emails, huddles and in-services"
+
+Help me fit my nursing resume to a job. I removed my address and license number.
+
+1. List what the job asks for that my resume already shows, and where.
+2. List what it asks for that I don't show. Ask me about each one. Do not invent experience.
+3. Rewrite my last three jobs as short bullet points that start with what I did. Use only facts I gave you.
+
+Job ad:
+[paste it]
+
+My resume:
+[paste it]
+
+----------
+
+Practice an interview
+From the lesson "Emails, huddles and in-services"
+
+Interview me for a [role] nursing job on [type of unit].
+Ask one question at a time and wait for my answer.
+Mix in "tell me about a time" questions.
+After each answer, tell me in two sentences what was strong and what was missing.
+Stop after six questions and give me the one thing to practice.
+Remind me if I mention anything that could identify a patient.
+
+----------
+
+One case at a time
+From the lesson "Study for the NCLEX or a certification"
+
+Be my study partner for [exam]. Topic: [topic].
+Use only my notes below for facts. If they don't cover something, say so.
+
+Invent one patient case. Do not use or rebuild real exam questions.
+Take me through it one step at a time, and wait for my answer each time:
+1. Which findings matter? (recognize cues)
+2. What could they mean together? (analyze cues)
+3. What is most likely or most urgent? (prioritize hypotheses)
+4. What are the options? (generate solutions)
+5. What first? (take action)
+6. How will I know it worked? (evaluate outcomes)
+
+Ask me why before you tell me if I'm right. Point to the line in my notes.
+
+My notes:
+[paste them here]
+
+----------
+
+Explain it until it clicks
+From the lesson "Study for the NCLEX or a certification"
+
+Explain [topic] to me three ways: in two plain sentences, as an everyday comparison, and as a nurse would explain it to a student.
+Then ask me to explain it back in my own words.
+Tell me what I missed. Do not move on until I have it.
+If you are unsure of a fact, say so and tell me what to look up.
+
+----------
+
+Make a study plan around shifts
+From the lesson "Study for the NCLEX or a certification"
+
+Make a study plan for [exam] on [date]. Today is [date].
+My shifts: [days and times]. I can study about [minutes] on workdays and [minutes] on days off.
+Weak topics: [list]. Strong topics: [list].
+Nothing after a night shift. One full day off a week.
+Put weak topics first and return to each one three times.
+Give me a table I can print. Then ask what I'd change.

@@ -1,0 +1,130 @@
+Find out what customers say on X
+From the lesson "Getting started with Grok"
+
+Search X posts from the last 30 days about [product, brand or topic].
+Group what people say into complaints, praise and questions.
+For each group give three example posts with the account name, date and link.
+Say how many posts you looked at. Mark anything that looks like a joke, an ad or a bot.
+Don't treat a post as a fact unless a news site or official page confirms it.
+
+----------
+
+Is this story true?
+From the lesson "Getting started with Grok"
+
+Here is a claim I saw on X: [paste it].
+Find the earliest source you can. Then check news sites and official pages.
+Tell me: confirmed, not confirmed or wrong, with links for each.
+If the only sources are X posts, say so clearly.
+
+----------
+
+Find questions I can answer in a post
+From the lesson "Getting started with Grok"
+
+I run a [type of business] in [place].
+Search X for questions people asked about [topic] in the last two weeks.
+List ten, with a link to each. Then draft a short, helpful answer to the best three in plain words.
+Don't invent facts about my business. Put [blank] where you need something from me.
+
+----------
+
+Can it do a job on a schedule?
+From the lesson "Getting started with Grok"
+
+Every Monday at 8 AM, search the web and X for news about [topic or competitor] from the last 7 days.
+Give me up to five items. For each: one line on what happened, the date, a link, and why it matters to a [type of business].
+Leave out rumors with no news source.
+If nothing important happened, write "Nothing new this week" and stop.
+
+----------
+
+Find what I still owe people
+From the lesson "Connect Gmail, Drive and other apps"
+
+Look through my Gmail from the last 7 days.
+List emails where someone asked me for something and I haven't answered.
+For each one: who, what they want, the date they need it, and the subject line so I can find it.
+Oldest first, ten at most.
+Read only. Don't write, send, archive or delete anything.
+If you can't search my mail, say so.
+
+----------
+
+What can I ask once Drive is connected?
+From the lesson "Connect Gmail, Drive and other apps"
+
+In my Google Drive, find the newest version of [the supplier contract].
+Tell me the file name and the date it was last changed.
+Then answer from that file only: when does it end, how do I cancel, and what does it cost each month?
+Quote the sentence behind each answer. Write "not in the file" if it isn't there.
+
+----------
+
+A picture for a post
+From the lesson "Grok Imagine: pictures and video"
+
+Make a vertical picture, 9:16, for a social post.
+Subject: [a loaf of sourdough on a wooden board].
+Place: [a small bakery counter in the early morning].
+Light: soft daylight from a window on the left.
+Style: a natural photo, no people.
+Leave the top third plain so I can add words later. Don't put any text in the picture.
+
+----------
+
+Make that picture move
+From the lesson "Grok Imagine: pictures and video"
+
+Turn this picture into an 8 second video.
+Movement: [steam rises slowly from the bread].
+Camera: one slow push-in, no cuts.
+Sound: [quiet bakery sounds, no music, nobody speaks].
+Keep the bread, the board and the background exactly as they are.
+
+----------
+
+A clip where someone speaks
+From the lesson "Grok Imagine: pictures and video"
+
+Make an 8 second video, 9:16, one shot.
+An invented [baker in a green apron] stands behind a counter and looks at the camera.
+They say, warmly: "[Fresh bread is ready at seven.]"
+Camera: still, medium shot. Sound: the voice and quiet room noise only.
+
+----------
+
+Can I use a picture of a real person?
+From the lesson "Grok Imagine: pictures and video"
+
+I agree that [business name] may use AI tools to make pictures or video from the photo I supplied.
+What it will show: [short description].
+Where it will appear: [website, Instagram, ads].
+Until: [date].
+I will see the final version and approve it before it is published.
+I can ask for it to be taken down by writing to [email].
+Name, signature, date:
+
+----------
+
+Build an invoice due date checker
+From the lesson "Grok Build, once called Cursor"
+
+Make a one-page invoice due date checker in this folder.
+I run [a cleaning business] and I am not a programmer.
+
+What it does:
+- I enter the invoice date and the payment terms in days.
+- It shows the due date and how many days are left or overdue, counting from today.
+- If the invoice is overdue, it writes a short, polite reminder I can copy. Sign it [business name].
+
+Rules:
+- One HTML file that opens in my browser. No accounts, no internet, no tracking.
+- Easy to read on a phone.
+- A blank date, negative days or a huge number shows a clear message, not a date.
+- Ask me before you add anything I did not mention.
+
+Check it before you say it is done:
+- March 1, 2027 with 30 days must give March 31, 2027.
+- January 15, 2027 with 45 days must give March 1, 2027.
+Tell me how to check it myself.

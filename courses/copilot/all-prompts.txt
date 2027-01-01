@@ -1,0 +1,144 @@
+A first request that works for most jobs
+From the lesson "Getting started with Microsoft Copilot"
+
+I need [the thing you want] for [who will read it].
+Here is what matters: [two or three facts].
+Use only those facts. Write [blank] where something is missing.
+Keep it under [number] words, in plain English.
+Ask me up to three questions first if anything is unclear.
+
+----------
+
+Work out if you need to pay
+From the lesson "Copilot plans and prices"
+
+Help me decide whether to pay for Microsoft Copilot.
+What I do each week: [list your jobs]
+Apps I use: [Word / Excel / PowerPoint / Outlook / Teams]
+Plan I have now: [none / Personal / Family / work account]
+Country: [country]
+Open Microsoft's own pricing and support pages, and give the link for each fact.
+Tell me the cheapest option that covers my list, and which jobs the free Copilot already does.
+If a page doesn't say, write "not stated".
+
+----------
+
+A fair test for both
+From the lesson "Copilot vs ChatGPT"
+
+Here is a real job: [describe it in two sentences]
+Here is what I have: [paste the facts or text]
+Do the job now. Follow these rules:
+1. Use only what I gave you.
+2. Keep it under [number] words.
+3. End with a list of anything you guessed or were unsure about.
+
+----------
+
+Draft a document from your notes
+From the lesson "Copilot in Word and PowerPoint"
+
+Write a [one-page memo / proposal / letter] for [who will read it].
+The point I want them to take away: [one sentence]
+Tone: [friendly / formal / direct]. Length: about [number] words.
+Use only my notes. Where a fact is missing, write [CHECK] instead of guessing.
+Start with the main point. Use short headings.
+
+My notes:
+[paste or attach them]
+
+----------
+
+How do I get Copilot to fix a document I already have?
+From the lesson "Copilot in Word and PowerPoint"
+
+Rewrite the selected text for [reader].
+Cut it by a third. Keep every number, name and date exactly as it is.
+Then list what you removed, so I can put anything back.
+
+----------
+
+How do I get better slides?
+From the lesson "Copilot in Word and PowerPoint"
+
+Create a presentation of [number] slides from this file for [audience].
+One idea per slide, and no more than 20 words on each.
+Put the decision I need on slide 2.
+Use only facts from the file. Add speaker notes that say where each number came from.
+
+----------
+
+Add a column and prove it's right
+From the lesson "Copilot in Excel"
+
+In the table on the sheet [name], add a column called [new column].
+It should work out [what you want] from the columns [A] and [B].
+Before you change anything, show me the formula and say in one sentence how it works.
+Tell me how it treats blanks, text and negative numbers.
+Then show the result for the first three rows so I can check them.
+Don't change any other cells.
+
+----------
+
+Turn a meeting into a to-do list
+From the lesson "Copilot in Outlook and Teams"
+
+From this meeting only, give me:
+1. Decisions made, one line each.
+2. Tasks, as a table: task, who said they'd do it, due date.
+3. Questions nobody answered.
+If no name or date was said, write "not said". Don't guess.
+End with anything I promised to do.
+
+----------
+
+What else can it do in Outlook?
+From the lesson "Copilot in Outlook and Teams"
+
+Sum up this thread in five lines.
+Then answer: what does [name] want from me, by when, and what have I already promised?
+Quote the sentence each answer came from.
+
+----------
+
+Describe your first agent
+From the lesson "Copilot agents, Cowork and Copilot Studio"
+
+Create an agent that answers questions about [topic] for [who].
+It may use only the files and sites I add.
+Each answer: three sentences at most, then the name of the file it came from.
+If the answer isn't there, say "I can't find that" and send people to [name or address].
+It must never give [legal / medical / pay] advice or guess a number.
+Suggest four starter questions people here would really ask.
+
+----------
+
+Clean a text before you paste it
+From the lesson "Copilot privacy and deleting your chats"
+
+Before I paste, I replace:
+- Names of people and companies with Person A, Company B
+- Emails, phone numbers and addresses with [contact]
+- Account, card, tax and ID numbers with [number]
+- Passwords and keys: delete them
+- Health, pay and legal details: leave them out
+- Exact amounts with rounded ones, if the exact figure doesn't matter
+Then I ask: would I mind if a stranger read this?
+
+----------
+
+Ask IT to switch it off at work
+From the lesson "How to turn off Copilot"
+
+Hi [name],
+
+I'd like Copilot switched off for my account in [Word / Excel / Outlook / Teams].
+Reason: [one sentence]
+
+Could you tell me:
+1. Can you turn it off for one person, or only for everyone?
+2. If it stays on, can it read the files in [folder]?
+3. How long are Copilot chats kept, and who can see them?
+
+Thanks,
+[your name]

@@ -1,0 +1,196 @@
+What does this job really take?
+From the lesson "Get started with AI in HR"
+
+Help me work out what a job really takes. The role: [job title] at a [type and size of company].
+What they do in a normal week: [five bullet points]
+
+1. List the skills the job can't be done without. Six at most.
+2. For each, say how someone could show it without a degree or a certain number of years.
+3. List things companies often ask for in this job that aren't needed.
+4. Give me five questions to ask someone who does this job, to check your list.
+
+I will not share anything about a candidate or employee.
+
+----------
+
+Questions for a hiring software vendor
+From the lesson "What to keep out of AI, and the hiring rules"
+
+Hi [name],
+
+We're reviewing the tools we use in hiring. Could you answer these in writing?
+
+1. Which features score, rank, match, filter or reject candidates? Can each be turned off?
+2. What information does each one use? Does it use zip code, school, age, gaps in work or video?
+3. Has it had an independent bias audit in the past 12 months? Please send the results.
+4. What notice do candidates get, and who sends it?
+5. Can a candidate ask for a human review or an accommodation? How?
+6. Do you train on our candidates' data? How long do you keep it?
+7. What records can we export, and how far back?
+
+Thank you,
+[your name]
+
+----------
+
+Tell candidates how you use AI
+From the lesson "What to keep out of AI, and the hiring rules"
+
+Write a short notice for our careers page about how we use AI in hiring. Plain English, under 120 words.
+We use it for: [such as drafting job ads and scheduling]
+We don't use it for: [such as scoring or rejecting people]
+A person decides: [what]
+To ask a question or request an accommodation: [contact]
+Do not claim anything I didn't list. Then tell me which parts a lawyer should check for [states].
+
+----------
+
+A job ad with no fluff
+From the lesson "Write a job ad people answer"
+
+Write a job ad. Under 350 words, plain English, talk to the reader as "you".
+
+Job: [title]. Pay: [range]. Place: [on-site / hybrid / remote, where]. Hours: [schedule]
+Reports to: [role]
+What they'll do in month one: [three things]
+Must have: [four skills at most]
+Nice to have: [two at most]
+The hard part of the job: [one honest line]
+
+Order: pay and place, what you'll do, a normal Tuesday, what you need, how to apply.
+
+Rules:
+- Only facts from this list. Do not add perks or claims.
+- No "rockstar", "fast-paced", "family" or "competitive salary".
+- Nothing about age, sex, family, health or where someone was born.
+- Add one line on how to ask for an accommodation: [contact].
+
+Then list any requirement that could shut out good people for no reason.
+
+----------
+
+Find people who don't apply
+From the lesson "Write a job ad people answer"
+
+I'm looking for a [job title] in [area]. The skills that matter: [list].
+Give me:
+1. Ten other job titles people with these skills hold
+2. Three search strings for LinkedIn or Google, using AND, OR and quotes
+3. Five kinds of employers or groups where they'd be found
+4. Any search word that could screen out people by age, sex or background, so I can drop it
+
+----------
+
+Questions with a scoring guide
+From the lesson "Interview questions and a scoring guide"
+
+Write a structured interview for a [job title].
+Skills to check: [four to six]
+Time: [45] minutes
+
+For each skill:
+1. One main question, about something they did or how they'd handle a real situation in this job
+2. One follow-up to use if the answer is vague
+3. What a 1, a 3 and a 5 sound like, as things I could hear
+
+Rules:
+- No trick questions or brain teasers
+- Don't reward confidence, polish or big company names
+- Nothing that touches age, family, health, religion, citizenship or arrests
+- Allow examples from school, volunteer work or home
+
+End with two minutes on what to tell the candidate about next steps.
+
+----------
+
+Practice before the real thing
+From the lesson "Interview questions and a scoring guide"
+
+Play a candidate for a [job title]. Invent the person. Label it PRACTICE.
+Give decent but vague answers, so I have to use follow-up questions.
+I'll ask [three] questions, one at a time.
+Then step out and tell me: where I led you, where I should have dug deeper, and any question I shouldn't ask in a real interview.
+
+----------
+
+Five emails, one voice
+From the lesson "Emails candidates are glad to get"
+
+Write five short recruiting emails with blanks: [first name], [job], [date], [your name].
+
+1. Outreach to someone who hasn't applied. Under 80 words. Pay range in the second line: [range].
+2. We got your application. Say when they'll hear: [timing].
+3. Invitation to interview. How long, who with, what it covers, how to ask for an accommodation.
+4. We're running late. New date: [date]. No excuses.
+5. A no, after an interview. The news in the first line.
+
+Rules:
+- Sound like a person who remembers applying for jobs
+- No "unfortunately", no "we were impressed by many qualified candidates"
+- Never give a reason for the no. Leave a blank I can fill
+- Don't promise to keep them in mind unless we will
+
+----------
+
+Make an offer call easier
+From the lesson "Emails candidates are glad to get"
+
+Help me prepare a job offer call for a [job title].
+What I can offer: [pay, start date, benefits]. What I can't move: [list]. What I can: [list]
+
+Write a one-minute opening. Then play the candidate and push back on [pay / start date / remote work]. One objection at a time.
+Afterward, tell me anything I said that sounded like a promise we might not keep.
+
+----------
+
+Write to a hiring manager who's gone quiet
+From the lesson "Emails candidates are glad to get"
+
+Write an email to a hiring manager who hasn't replied about three candidates in [number] days. No names.
+Friendly, under 70 words. Say what the delay risks: [such as losing them].
+Offer two choices they can answer in one word.
+End with when I'll act if I don't hear back: [date].
+
+----------
+
+Rewrite a policy without changing it
+From the lesson "Policies and staff questions in plain English"
+
+Rewrite this policy in plain English for all staff. Short sentences, everyday words.
+
+Format: what it's for (one line), who it covers, what to do, what happens next, who to ask.
+
+Rules:
+- Do not change, add or drop a rule, number, deadline or exception
+- Keep "must" and "may" exactly as they are
+- If something is unclear, list it under "Ask the policy owner". Do not fix it yourself
+
+Then show a table: each line of yours, and the original sentence it came from. Mark any original sentence you left out.
+
+Policy:
+[paste it]
+
+----------
+
+Build an answer page
+From the lesson "Policies and staff questions in plain English"
+
+Here are questions staff ask about [topic], in their words, and our policy text.
+Write a question-and-answer page. Group similar questions. Answer in three sentences or fewer, using only the policy text.
+If the policy doesn't answer one, write "Ask HR" and add it to a list of gaps for me.
+
+Questions:
+[list]
+
+Policy text:
+[paste it]
+
+----------
+
+Plan a short training
+From the lesson "Policies and staff questions in plain English"
+
+Plan a 30-minute session for new managers on [topic, such as giving feedback].
+One opening question, two short exercises in pairs, one handout. Timings must total 30 minutes.
+Use made-up situations from a [type of workplace].
+Mark anything that depends on our policy or on employment law as [CHECK WITH HR].

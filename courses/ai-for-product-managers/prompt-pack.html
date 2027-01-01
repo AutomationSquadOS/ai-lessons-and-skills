@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI for product managers prompt pack</title>
+<style>
+body{margin:0;background:#faf9f4;color:#171714;font:500 17px/1.55 "DM Sans",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:44px 20px 70px}
+h1{font-size:2.5rem;line-height:1.1;letter-spacing:-.05em;margin:0 0 12px}
+h2{font-size:1.5rem;letter-spacing:-.04em;margin:52px 0 0}
+a{color:#a9390e}
+article{background:#fff;border:1.6px solid #171714;border-radius:18px;box-shadow:3px 4px 0 #171714;padding:20px 22px;margin-top:20px}
+article>div{display:flex;gap:16px;justify-content:space-between;align-items:center}
+h3{margin:0;font-size:1.12rem;letter-spacing:-.02em}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:14px 0 0}
+button{font:inherit;font-weight:700;background:#ff6029;color:#100f0c;border:0;border-radius:50px;min-height:44px;padding:8px 20px;cursor:pointer;flex:none}
+button:focus-visible,a:focus-visible{outline:3px solid #315aa9;outline-offset:4px}
+@media print{button{display:none}article{box-shadow:none;break-inside:avoid}}
+</style></head><body><main>
+<h1>AI for product managers prompt pack</h1>
+<p>11 prompts from the free course at <a href="https://automationsquad.ai/learn/ai-for-product-managers/">automationsquad.ai</a>. Press Copy, fill in anything in [brackets], and paste it into your AI.</p>
+<h2>Get started: argue with it</h2>
+<article><div><h3>Make the case against it</h3><button type="button">Copy</button></div><pre>Here's a product idea. [who it's for, what's hard for them today, what we'd change]
+
+Don't improve it. Argue against it as four people:
+1. The customer who already has a workaround they like
+2. The engineer who'll maintain it
+3. The salesperson who has to explain it in one line
+4. Me, a year from now, turning it off
+
+Two sentences each. Be specific to this idea.
+
+Then tell me:
+- The one belief that, if it's wrong, sinks the whole thing
+- The cheapest way to check that belief this week, without building anything
+- What result would make me stop
+
+Don't invent data, users or competitors.</pre></article>
+<h2>What to keep out of AI</h2>
+<article><div><h3>A fake data set that acts like mine</h3><button type="button">Copy</button></div><pre>Make up 40 pieces of customer feedback for a [type of product], so I can test an analysis prompt.
+
+Make them messy, like real ones: typos, two problems in one message, praise that hides a complaint, someone in the wrong product, one angry message with no detail, two near-duplicates.
+
+Plant three patterns on purpose, one of them easy to miss. Columns: ID, channel, plan type, message.
+
+Start the file with "MADE UP. DO NOT USE AS EVIDENCE." Put the three patterns at the very end, under the word ANSWERS, so I can check whether my analysis finds them.</pre></article>
+<h2>Feedback you can count</h2>
+<article><div><h3>Tag every comment</h3><button type="button">Copy</button></div><pre>Tag this customer feedback. [paste rows with an ID, names removed]
+
+Step 1. Read all of it. Suggest up to eight tags that describe the problem, not the feature they asked for. Add "praise", "other" and "can't tell". Stop and let me edit the list.
+
+Step 2. Return a table with every row: ID, one main tag, a second tag if needed, a quote of up to ten words, and sure or unsure.
+
+Step 3. Count the rows for each tag. The total must match the number I gave you. If it doesn't, say so.
+
+Rules: don't merge rows, don't skip rows, don't fix their words. Then show me five rows that don't fit any tag well.</pre></article>
+<article><div><h3>Fix my interview questions</h3><button type="button">Copy</button></div><pre>Here are my interview questions. [paste] What I'm trying to learn: [one thing]
+Mark each one: leading, about the future, two questions in one, or fine. Rewrite the bad ones so that they ask about the last time it really happened.
+Cut it to seven. Then play a polite customer who gives short, vague answers, and let me practice following up.</pre></article>
+<h2>Prioritize without fooling yourself</h2>
+<article><div><h3>Question my scores</h3><button type="button">Copy</button></div><pre>Here's my priority list with RICE scores: reach, impact, confidence, effort. [paste]
+Goal this quarter: [one line]
+
+Don't change or suggest any number. Ask me:
+- For each reach: measured or guessed? Over what time?
+- For each impact: on which metric, and what would I see if I were wrong?
+- Any confidence over 80%: what's the proof?
+- For each effort: who said so, and does it cover testing, launch and support?
+
+One item at a time, worst guess first. Then tell me which single number, if it moved, would change my top three. List anything on here that doesn't serve the goal at all.</pre></article>
+<article><div><h3>Say no to a big customer</h3><button type="button">Copy</button></div><pre>Help me say no to a feature request. What they asked for: [general]. The problem behind it: [what they told me]. Why not now: [the honest reason I can share]
+Under 130 words. First show I understood the problem. Then the no, in one plain sentence. Then what they can do today.
+No "we'll add it to our roadmap", no "great idea", no date.</pre></article>
+<h2>A spec people finish reading</h2>
+<article><div><h3>Interview me, then write one page</h3><button type="button">Copy</button></div><pre>Help me write a one-page spec. Don't write yet.
+
+The idea: [three sentences]
+
+Ask me one question at a time, up to ten. Go after what breaks: empty, full, slow, offline, no permission, two people at once, someone changes their mind halfway, old data, and who gets the support call.
+
+Then write one page:
+- Problem, with the proof I gave you
+- Who it's for, and who it's not for
+- What changes, as short "when... then..." lines
+- What we're NOT doing
+- Edge cases and what should happen
+- How we'll know it worked: one number, where it is today, and when we'll look
+- Open questions, each with an owner
+
+Use my words. Mark anything I didn't answer as OPEN. Don't fill the gaps for me.</pre></article>
+<article><div><h3>Split it into tickets</h3><button type="button">Copy</button></div><pre>Split this spec into small tickets. [paste]
+Each one should be something a user could notice, or a step that has to come first. For each: a title that says what changes, "done when" lines I can check by hand, and what it depends on.
+Put the riskiest one first, not the easiest. Don't add scope, and don't estimate. List any part of the spec you couldn't turn into a ticket.</pre></article>
+<h2>Prototype it, then launch it</h2>
+<article><div><h3>Make a rough prototype</h3><button type="button">Copy</button></div><pre>Build a clickable prototype as one web page I can open here.
+
+Who it's for: [person and situation]
+The one task they should finish: [task]
+Screens: [two or three, in order]
+
+Rules:
+- Gray boxes and plain text. It should look unfinished, so people tell me the truth
+- Made-up data that looks real, including one very long name and one empty list
+- Every button does something, even if it only says "not built"
+- Works on a phone
+- Nothing is saved or sent
+
+Add a small "start over" link. Then give me a five-minute test script: one task, what to watch for, and two questions to ask at the end. No leading questions.</pre></article>
+<article><div><h3>Write release notes for humans</h3><button type="button">Copy</button></div><pre>Turn this change list into release notes for customers. [paste]
+For each: what you can do now, in one line, starting with a verb. Then where to find it. Then who it affects.
+Put anything that takes something away, or changes what a button does, first and in plain words. Leave out internal work.
+No "we're excited", no "seamless", no "various improvements". Flag anything I should tell support about before it goes out.</pre></article>
+<article><div><h3>Did it work?</h3><button type="button">Copy</button></div><pre>We launched [change] on [date]. The number we wanted to move: [metric]. Before and after: [numbers]. Other things that changed around then: [list]
+Help me be honest. What else could explain this? What would I expect to see if it did nothing? Which group of users should I split out?
+Show the math. End with one of: keep, fix, turn off or can't tell yet, and what would settle it.</pre></article>
+<p>This course was written with AI help, using Claude, which Anthropic makes. The facts come from the Nielsen Norman Group, Mixpanel's survey and the sources listed at the end of each lesson. The prompts and examples are ours. Where a lesson says "A real run by Claude", Claude ran its prompt once on the date shown. The other prompts have not been run. Facts checked December 29, 2026.</p>
+</main><script>
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const pre = b.closest("article").querySelector("pre");
+  try { await navigator.clipboard.writeText(pre.textContent); b.textContent = "Copied"; }
+  catch { getSelection().selectAllChildren(pre); b.textContent = "Selected"; }
+  setTimeout(() => { b.textContent = "Copy"; }, 1800);
+});
+</script></body></html>

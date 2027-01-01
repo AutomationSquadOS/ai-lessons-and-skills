@@ -1,0 +1,254 @@
+Your first request
+From the lesson "Get started with AI as a teacher"
+
+I teach [grade and subject]. I know this topic well and want to see how well you do.
+
+Explain [topic] the way you would to my students, in under 150 words.
+Then give me:
+1. Two mistakes students often make with it
+2. One quick activity that needs only paper
+3. Three questions that check understanding, easy to hard, with answers
+4. The two things above you are least sure about
+
+I will not share anything about a student.
+
+----------
+
+A message to your tech or privacy lead
+From the lesson "What to keep out of AI"
+
+Hi [name],
+
+I'd like to use AI the right way for school. Could you help me with four quick questions?
+
+1. Which AI tools has the district approved for staff?
+2. Is any of them approved for student information or student work, and for which tasks?
+3. May I use a personal account for planning, with no student information in it?
+4. What do we tell families about it, and who do I ask when I'm unsure?
+
+Thank you,
+[your name, school]
+
+----------
+
+A lesson plan that starts from the exit ticket
+From the lesson "Plan a lesson with AI"
+
+Help me plan one lesson. I teach [grade and subject].
+
+Standard, word for word: [paste it]
+Time: [minutes]. Students: [number]. Devices: [none / shared / one each].
+They can already: [what they learned last]
+They usually get stuck on: [common mistake]
+
+Step 1: Write a three-question exit ticket that shows whether they met the standard, with answers. Stop and wait for me.
+Step 2: After I say yes, write the plan as a table: minutes, what I do, what students do, what I listen for.
+Include one short check in the middle, and what to change if half the class misses it.
+Minutes must add up to the total.
+Do not invent a book, link or video. If one would help, tell me what to search for.
+
+----------
+
+Check a plan you already have
+From the lesson "Plan a lesson with AI"
+
+Act as a colleague reading my lesson plan. Be direct.
+
+1. Does each activity help students meet the standard? Name any that doesn't.
+2. Where will students likely get lost, and what question should I ask there?
+3. Which part will take longer than I think?
+4. Does the exit ticket test the standard, or something easier?
+
+Do not rewrite it. List the changes in order of how much they matter.
+
+Standard: [paste it]
+My plan: [paste it]
+
+----------
+
+Make practice problems
+From the lesson "Plan a lesson with AI"
+
+Write [number] practice problems on [skill] for [grade].
+Start easy and get harder. Mix at least three problem types.
+Use everyday settings a [grade] student would know.
+After the set, give a separate answer key with each step shown.
+Then check your own key by solving every problem a second way. Tell me if any answer changed.
+
+----------
+
+Leave a plan for a substitute
+From the lesson "Plan a lesson with AI"
+
+Turn this lesson into a one-page plan for a substitute who may not know the subject.
+Include: a two-sentence summary, a minute-by-minute list, the exact words to open with, what to do if students finish early, and what to do if they are stuck.
+Leave blanks for the seating chart, the bell times and who to call.
+Do not include anything about a student.
+
+Lesson:
+[paste it]
+
+----------
+
+One text, three versions
+From the lesson "Adapt one text for the whole class"
+
+Rewrite the text below in three versions for [grade and subject].
+
+Version A: about two grades below. Short sentences, everyday words.
+Version B: on grade level.
+Version C: above grade level, with one extra idea to chew on.
+
+In all three:
+- Keep these ideas: [list]
+- Keep these words and explain each the first time: [list]
+- Do not add, drop or change a fact, date, number or quote
+- End with the same question: [question]
+
+Then show a table of every fact and where it appears in A, B and C.
+Reading levels are estimates, so tell me which sentences are hardest in A.
+
+Text:
+[paste it]
+
+----------
+
+Support students who are learning English
+From the lesson "Adapt one text for the whole class"
+
+Students in my [grade] class are learning English at a [beginner / intermediate] level. Here is a text on [topic].
+
+Give me:
+1. Five words to teach first, each with a plain meaning and an example sentence
+2. Sentence starters for the discussion, from easy to harder
+3. Three places to add a picture or a gesture, and what it should show
+4. One idea in the text that depends on knowing US culture
+
+Do not simplify the main idea.
+
+Text:
+[paste it]
+
+----------
+
+Get ideas for a common struggle
+From the lesson "Adapt one text for the whole class"
+
+In my [grade and subject] class, some students struggle with [skill, such as starting a paragraph].
+I will not describe any one student.
+
+Give me six ways to support that skill during whole-class work. For each: what I do, what it looks like, and how to fade it out over time.
+Start with the ones that need no prep.
+
+----------
+
+A rubric you can test
+From the lesson "Rubrics and feedback, with you grading"
+
+Write a rubric for this assignment. I teach [grade and subject].
+
+Assignment: [paste it]
+What a strong answer does: [two or three things]
+
+1. Make a table with [four] rows and [four] levels. Describe what I can see on the page at each level. No vague words such as "good" or "adequate".
+2. Invent three short sample answers: strong, middle and weak. Label them MADE UP.
+3. Do not grade them. Ask me for my scores first.
+4. Then tell me which rubric rows left room for argument, and suggest clearer words.
+5. Last, write a version of the rubric in student language.
+
+----------
+
+Turn rough notes into kind comments
+From the lesson "Rubrics and feedback, with you grading"
+
+Here are my shorthand notes on an assignment. They have no names, and I will match them up myself.
+Turn each into two sentences for a [grade] student: one specific thing that worked, one next step they can do in ten minutes.
+Plain words. No "great job". Do not add anything I didn't write.
+Keep the numbers in the same order.
+
+Notes:
+1. [strong opening, no evidence in second paragraph]
+2. [notes]
+
+----------
+
+Make a test that isn't easy to game
+From the lesson "Rubrics and feedback, with you grading"
+
+Write [number] multiple-choice questions on [topic] for [grade], based only on the notes below.
+Each wrong choice must come from a mistake students really make. After each question, say which mistake each wrong choice catches.
+No "all of the above". Vary where the right answer sits.
+Mark any question where two choices could be argued.
+
+Notes:
+[paste your own notes]
+
+----------
+
+A hard email, made kinder
+From the lesson "Emails to families and other paperwork"
+
+Help me write an email to a family. Use [student] wherever a name would go. I won't share who it is.
+
+What happened, just the facts: [list]
+What I'd like to happen next: [one thing]
+One good thing I've noticed: [something general]
+
+Rules:
+- Under 150 words, for someone reading on a phone
+- First line says what this is about
+- Say what I saw, not what the child is like
+- No school jargon
+- One clear next step, and how to reach me
+- Warm and plain, as one adult to another
+
+Then tell me the sentence most likely to upset a parent, and offer a gentler one.
+
+----------
+
+Answer an angry email
+From the lesson "Emails to families and other paperwork"
+
+A parent is upset about [the issue in general terms, no names].
+What they seem to want: [guess]
+What I can offer: [list]. What I can't: [list]
+
+Write a reply under 120 words. Open by naming their concern in plain words. Don't argue, don't over-apologize, don't promise anything not on my list. Offer a call with two times: [times].
+Then tell me if this should be a phone call instead, and why.
+
+----------
+
+Write the weekly newsletter
+From the lesson "Emails to families and other paperwork"
+
+Turn these notes into a class newsletter a parent can read in one minute.
+Format: what we learned, what's next, dates, one question to ask at dinner.
+Short lines. Put anything they must do at the top.
+Do not add events or dates I didn't give you.
+
+Notes:
+[your bullet points, no student names]
+
+----------
+
+Test your own assignment
+From the lesson "When students use AI"
+
+Here is an assignment I give in [grade and subject].
+
+1. Do it the way a rushed student might ask you to. Keep it to one paragraph.
+2. Tell me which parts you could do easily, and which parts need something only the student has: class discussion, a local place, their own data or a draft.
+3. Suggest three changes that make the student's own thinking show. Keep the grading time about the same.
+4. Write one sentence for the top of the page that says what AI use is allowed. My choice is: [no AI / AI to get ready / AI with a note].
+
+Assignment:
+[paste it]
+
+----------
+
+Teach the class to doubt it
+From the lesson "When students use AI"
+
+Write a short paragraph on [topic we just studied] for [grade].
+Include exactly three factual mistakes that a student who paid attention could catch.
+Do not mark them. After the paragraph, leave a clear gap, then list the mistakes with corrections for the teacher only.

@@ -1,0 +1,221 @@
+Your first request
+From the lesson "Get started with AI as an accountant"
+
+I'm an accountant testing how careful you are. All numbers here are made up.
+
+A company buys a $24,000 machine on April 1. Useful life is 5 years, salvage value is $3,000, straight-line, calendar year-end.
+
+1. Give me the depreciation for year 1 and year 2. Show each step.
+2. Give me one Excel formula for each, with cell references. Tell me what goes in each cell.
+3. Say which assumption I should confirm before booking it.
+4. Write the year 1 journal entry.
+
+If anything is unclear, ask. Do not guess.
+
+----------
+
+Make a fake file to practice on
+From the lesson "What to keep out of AI"
+
+Make a practice file with invented data. Do not base it on a real company.
+
+Type of file: [bank export / trial balance / payables aging / sales by customer]
+Columns: [list the column names]
+Rows: [50]
+Period: [one month]
+
+Plant these problems so I can test my checks: one duplicate, one transposed number, one item in the wrong month, one missing description.
+Give it to me as a table I can copy into Excel.
+After the table, leave a gap, then list where the problems are.
+
+----------
+
+What should a small firm's AI policy say?
+From the lesson "What to keep out of AI"
+
+Draft a one-page AI policy for a [size] accounting firm. Plain English, short lines.
+Cover: which tools are approved and for what, what never goes in, when we need a client's written consent, who checks AI work before it leaves the firm, how we write down that check, and what to do after a mistake.
+Put [brackets] where we must decide something. List the three decisions we should take to a lawyer.
+Do not state a legal rule as fact without telling me where to confirm it.
+
+----------
+
+A formula you can test
+From the lesson "Excel formulas and matching"
+
+Write a formula for [Excel 365 / Excel 2016 / Google Sheets].
+
+My columns: [A = ..., B = ..., C = ...]
+Headers are in row 1. Data starts in row 2.
+What I want: [describe it]
+
+Before you write it, ask me anything that could change the answer, such as blanks, duplicates, text that looks like numbers or negatives.
+
+Then give me:
+1. The formula for row 2
+2. What each part does, one line each
+3. Five made-up test rows with the answer I should see
+4. How it fails, and what I'd see when it does
+5. A check total that proves it caught everything
+
+----------
+
+Compare two lists both ways
+From the lesson "Excel formulas and matching"
+
+I need to match two lists in [Excel version]. I'll describe them, not paste them.
+
+List 1, sheet "Bank": [columns]
+List 2, sheet "Books": [columns]
+Match on: [amount and date within 3 days / invoice number]
+
+Give me formulas that mark: in both, only in Bank, only in Books, and possible duplicates.
+Handle two identical amounts on the same day.
+Then give me a summary block that proves the difference between the two totals is fully explained.
+
+----------
+
+Clean up a messy export
+From the lesson "Excel formulas and matching"
+
+Give me steps to clean an export in [Excel version] using Power Query or formulas.
+The mess, with made-up examples:
+- Dates look like: [20260105]
+- Amounts look like: ["1,204.50 CR"]
+- Descriptions look like: [POS 8841 STORE 12 ANYTOWN]
+- Blank rows and repeated headers: [yes / no]
+
+I want one tidy table with columns: [list].
+Tell me how to check that no rows were lost.
+
+----------
+
+Fit the close checklist to one business
+From the lesson "Month-end close and the "why" behind changes"
+
+Help me fit a month-end close checklist to a [type of business] with about [number] staff. Books are in [software], [cash / accrual] basis. They have: [payroll, inventory, loans, sales tax, more than one location].
+
+Start from this list: bank and cards, undeposited funds, receivables, payables, payroll, prepaid costs, fixed assets, accruals, loans, sales tax, revenue cutoff, suspense account, month-over-month review, lock the month.
+
+1. Cross out what they don't need.
+2. Add what this kind of business usually needs. Say why in a few words.
+3. Put the steps in the order that avoids rework.
+4. For each: what "done" looks like, as something I can see.
+5. Mark the three steps where mistakes cost the most.
+
+Give me a table I can paste into Excel.
+
+----------
+
+Write variance notes
+From the lesson "Month-end close and the "why" behind changes"
+
+Turn my notes into variance explanations for [an owner who isn't an accountant / a controller].
+
+Rules:
+- One or two sentences each
+- Say what happened, how much, and whether it will happen again
+- Use only my reasons. If a reason is missing, write [REASON NEEDED]
+- Never use "due to" followed by a word like "activity" or "timing" unless I explain it
+
+My notes:
+[account: change: what I found]
+
+----------
+
+Explain a report to an owner
+From the lesson "Month-end close and the "why" behind changes"
+
+Explain how to read a [balance sheet / profit and loss / cash flow statement] to a business owner who hates accounting.
+Use a made-up [type of business] with round numbers.
+Under 200 words. Then give me the three questions a good owner would ask about it, and where on the page each answer sits.
+
+----------
+
+Tell me where to look
+From the lesson "Research a tax question without getting burned"
+
+I'm researching a US federal tax question for tax year [year]. This is a hypothetical.
+
+Question: [one sentence]
+Facts: [entity type, dates, general amounts]
+
+Do not give me the answer yet. First tell me:
+1. Which IRS publication, form instructions or code section most likely covers this
+2. The words to search for once I open it
+3. The facts that would change the outcome and that I haven't told you
+4. The exceptions people usually miss
+5. What may have changed recently, so I check the year
+
+Mark anything you are not sure exists. Do not invent a citation.
+I will open the source and paste the part that matters.
+
+----------
+
+Question the page, not its memory
+From the lesson "Research a tax question without getting burned"
+
+Answer only from the text below. It is from [name of publication, year].
+
+My question: [question]
+
+1. Give the answer in two sentences.
+2. Quote the sentence it rests on, word for word.
+3. List any exception or limit in the text that could change it.
+4. If the text doesn't settle it, say "Not answered here" and tell me what to look for next.
+
+Text:
+[paste it]
+
+----------
+
+Study for the CPA or EA exam
+From the lesson "Research a tax question without getting burned"
+
+Quiz me for the [CPA section / EA part] on [topic]. Use only my notes below for facts.
+Give me one made-up scenario at a time and wait.
+Make me say why before you tell me if I'm right. Point to the line in my notes.
+If my notes don't cover it, say so instead of filling the gap.
+
+Notes:
+[paste your own notes]
+
+----------
+
+Chase missing documents
+From the lesson "Client emails that get an answer"
+
+Write three short emails asking a client for missing documents. Use [client] and [due date] as blanks. I'll fill them in.
+
+What's missing: [such as bank statements for two months, a loan statement]
+Why it matters to them: [such as we can't file on time without it]
+How to send it: through our secure portal
+
+Email 1: friendly, first ask.
+Email 2: a week later, shorter, says what happens if it doesn't arrive.
+Email 3: final, calm, says what we will do and when.
+
+Under 90 words each. The ask and the date go in the first two lines. Use a checklist for the documents.
+No "I hope this finds you well". No jargon.
+Give me a subject line for each.
+
+----------
+
+Explain a tax idea to a client
+From the lesson "Client emails that get an answer"
+
+Explain [idea, such as estimated taxes] to a client with no accounting background.
+Under 120 words. One everyday comparison. No code sections.
+End with the one thing they should do and when.
+Then list the claims in your answer that I should check on irs.gov.
+
+----------
+
+Tell a client the fee is going up
+From the lesson "Client emails that get an answer"
+
+Write an email telling a client our monthly fee goes from [old] to [new] on [date].
+The real reason: [reason]. What they get: [list].
+Say it in the first two sentences. No apology, no sales talk.
+Give them an easy way to ask questions.
+Under 110 words.

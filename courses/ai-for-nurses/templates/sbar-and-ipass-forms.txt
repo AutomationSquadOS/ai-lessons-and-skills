@@ -1,0 +1,62 @@
+BLANK SBAR AND I-PASS FORMS
+
+Once filled in, these hold patient information. Store, share and shred them the way your
+employer requires, and never type them into a personal AI account. Follow your unit's own
+form and escalation policy where they differ.
+
+
+SBAR CALL SHEET
+
+Date and time:
+Calling:
+Your name and unit:
+Patient (per policy):
+
+S  Situation
+   Who you are, which patient, what is happening right now.
+
+
+B  Background
+   The history that matters for this call.
+
+
+A  Assessment
+   What you found, with the latest numbers. What you think the problem is.
+
+
+R  Recommendation or request
+   What you need, and by when.
+
+
+Read back
+   What you agreed, repeated back. Who, time, and when to call again.
+
+
+
+I-PASS HANDOFF SHEET
+
+Date and shift:
+Handing off:
+Taking over:
+Patient (per policy):
+
+I  Illness severity:  stable / watcher / unstable
+
+P  Patient summary
+   Why they are here, what has happened, where things stand, the plan.
+
+
+A  Action list
+   To do | By when | Who
+
+
+S  Situation awareness and contingency planning
+   What might happen, and what to do if it does.
+
+
+S  Synthesis by receiver
+   They sum it up, ask questions and repeat the key actions.
+
+
+Based on the SBAR and I-PASS tools in AHRQ TeamSTEPPS.
+Blank forms by Automation Squad, https://automationsquad.ai/learn/ai-for-nurses/

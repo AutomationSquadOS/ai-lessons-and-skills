@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI for accountants prompt pack</title>
+<style>
+body{margin:0;background:#faf9f4;color:#171714;font:500 17px/1.55 "DM Sans",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:44px 20px 70px}
+h1{font-size:2.5rem;line-height:1.1;letter-spacing:-.05em;margin:0 0 12px}
+h2{font-size:1.5rem;letter-spacing:-.04em;margin:52px 0 0}
+a{color:#a9390e}
+article{background:#fff;border:1.6px solid #171714;border-radius:18px;box-shadow:3px 4px 0 #171714;padding:20px 22px;margin-top:20px}
+article>div{display:flex;gap:16px;justify-content:space-between;align-items:center}
+h3{margin:0;font-size:1.12rem;letter-spacing:-.02em}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:14px 0 0}
+button{font:inherit;font-weight:700;background:#ff6029;color:#100f0c;border:0;border-radius:50px;min-height:44px;padding:8px 20px;cursor:pointer;flex:none}
+button:focus-visible,a:focus-visible{outline:3px solid #315aa9;outline-offset:4px}
+@media print{button{display:none}article{box-shadow:none;break-inside:avoid}}
+</style></head><body><main>
+<h1>AI for accountants prompt pack</h1>
+<p>15 prompts from the free course at <a href="https://automationsquad.ai/learn/ai-for-accountants/">automationsquad.ai</a>. Press Copy, fill in anything in [brackets], and paste it into your AI.</p>
+<h2>Get started with AI as an accountant</h2>
+<article><div><h3>Your first request</h3><button type="button">Copy</button></div><pre>I'm an accountant testing how careful you are. All numbers here are made up.
+
+A company buys a $24,000 machine on April 1. Useful life is 5 years, salvage value is $3,000, straight-line, calendar year-end.
+
+1. Give me the depreciation for year 1 and year 2. Show each step.
+2. Give me one Excel formula for each, with cell references. Tell me what goes in each cell.
+3. Say which assumption I should confirm before booking it.
+4. Write the year 1 journal entry.
+
+If anything is unclear, ask. Do not guess.</pre></article>
+<h2>What to keep out of AI</h2>
+<article><div><h3>Make a fake file to practice on</h3><button type="button">Copy</button></div><pre>Make a practice file with invented data. Do not base it on a real company.
+
+Type of file: [bank export / trial balance / payables aging / sales by customer]
+Columns: [list the column names]
+Rows: [50]
+Period: [one month]
+
+Plant these problems so I can test my checks: one duplicate, one transposed number, one item in the wrong month, one missing description.
+Give it to me as a table I can copy into Excel.
+After the table, leave a gap, then list where the problems are.</pre></article>
+<article><div><h3>What should a small firm's AI policy say?</h3><button type="button">Copy</button></div><pre>Draft a one-page AI policy for a [size] accounting firm. Plain English, short lines.
+Cover: which tools are approved and for what, what never goes in, when we need a client's written consent, who checks AI work before it leaves the firm, how we write down that check, and what to do after a mistake.
+Put [brackets] where we must decide something. List the three decisions we should take to a lawyer.
+Do not state a legal rule as fact without telling me where to confirm it.</pre></article>
+<h2>Excel formulas and matching</h2>
+<article><div><h3>A formula you can test</h3><button type="button">Copy</button></div><pre>Write a formula for [Excel 365 / Excel 2016 / Google Sheets].
+
+My columns: [A = ..., B = ..., C = ...]
+Headers are in row 1. Data starts in row 2.
+What I want: [describe it]
+
+Before you write it, ask me anything that could change the answer, such as blanks, duplicates, text that looks like numbers or negatives.
+
+Then give me:
+1. The formula for row 2
+2. What each part does, one line each
+3. Five made-up test rows with the answer I should see
+4. How it fails, and what I'd see when it does
+5. A check total that proves it caught everything</pre></article>
+<article><div><h3>Compare two lists both ways</h3><button type="button">Copy</button></div><pre>I need to match two lists in [Excel version]. I'll describe them, not paste them.
+
+List 1, sheet "Bank": [columns]
+List 2, sheet "Books": [columns]
+Match on: [amount and date within 3 days / invoice number]
+
+Give me formulas that mark: in both, only in Bank, only in Books, and possible duplicates.
+Handle two identical amounts on the same day.
+Then give me a summary block that proves the difference between the two totals is fully explained.</pre></article>
+<article><div><h3>Clean up a messy export</h3><button type="button">Copy</button></div><pre>Give me steps to clean an export in [Excel version] using Power Query or formulas.
+The mess, with made-up examples:
+- Dates look like: [20260105]
+- Amounts look like: ["1,204.50 CR"]
+- Descriptions look like: [POS 8841 STORE 12 ANYTOWN]
+- Blank rows and repeated headers: [yes / no]
+
+I want one tidy table with columns: [list].
+Tell me how to check that no rows were lost.</pre></article>
+<h2>Month-end close and the "why" behind changes</h2>
+<article><div><h3>Fit the close checklist to one business</h3><button type="button">Copy</button></div><pre>Help me fit a month-end close checklist to a [type of business] with about [number] staff. Books are in [software], [cash / accrual] basis. They have: [payroll, inventory, loans, sales tax, more than one location].
+
+Start from this list: bank and cards, undeposited funds, receivables, payables, payroll, prepaid costs, fixed assets, accruals, loans, sales tax, revenue cutoff, suspense account, month-over-month review, lock the month.
+
+1. Cross out what they don't need.
+2. Add what this kind of business usually needs. Say why in a few words.
+3. Put the steps in the order that avoids rework.
+4. For each: what "done" looks like, as something I can see.
+5. Mark the three steps where mistakes cost the most.
+
+Give me a table I can paste into Excel.</pre></article>
+<article><div><h3>Write variance notes</h3><button type="button">Copy</button></div><pre>Turn my notes into variance explanations for [an owner who isn't an accountant / a controller].
+
+Rules:
+- One or two sentences each
+- Say what happened, how much, and whether it will happen again
+- Use only my reasons. If a reason is missing, write [REASON NEEDED]
+- Never use "due to" followed by a word like "activity" or "timing" unless I explain it
+
+My notes:
+[account: change: what I found]</pre></article>
+<article><div><h3>Explain a report to an owner</h3><button type="button">Copy</button></div><pre>Explain how to read a [balance sheet / profit and loss / cash flow statement] to a business owner who hates accounting.
+Use a made-up [type of business] with round numbers.
+Under 200 words. Then give me the three questions a good owner would ask about it, and where on the page each answer sits.</pre></article>
+<h2>Research a tax question without getting burned</h2>
+<article><div><h3>Tell me where to look</h3><button type="button">Copy</button></div><pre>I'm researching a US federal tax question for tax year [year]. This is a hypothetical.
+
+Question: [one sentence]
+Facts: [entity type, dates, general amounts]
+
+Do not give me the answer yet. First tell me:
+1. Which IRS publication, form instructions or code section most likely covers this
+2. The words to search for once I open it
+3. The facts that would change the outcome and that I haven't told you
+4. The exceptions people usually miss
+5. What may have changed recently, so I check the year
+
+Mark anything you are not sure exists. Do not invent a citation.
+I will open the source and paste the part that matters.</pre></article>
+<article><div><h3>Question the page, not its memory</h3><button type="button">Copy</button></div><pre>Answer only from the text below. It is from [name of publication, year].
+
+My question: [question]
+
+1. Give the answer in two sentences.
+2. Quote the sentence it rests on, word for word.
+3. List any exception or limit in the text that could change it.
+4. If the text doesn't settle it, say "Not answered here" and tell me what to look for next.
+
+Text:
+[paste it]</pre></article>
+<article><div><h3>Study for the CPA or EA exam</h3><button type="button">Copy</button></div><pre>Quiz me for the [CPA section / EA part] on [topic]. Use only my notes below for facts.
+Give me one made-up scenario at a time and wait.
+Make me say why before you tell me if I'm right. Point to the line in my notes.
+If my notes don't cover it, say so instead of filling the gap.
+
+Notes:
+[paste your own notes]</pre></article>
+<h2>Client emails that get an answer</h2>
+<article><div><h3>Chase missing documents</h3><button type="button">Copy</button></div><pre>Write three short emails asking a client for missing documents. Use [client] and [due date] as blanks. I'll fill them in.
+
+What's missing: [such as bank statements for two months, a loan statement]
+Why it matters to them: [such as we can't file on time without it]
+How to send it: through our secure portal
+
+Email 1: friendly, first ask.
+Email 2: a week later, shorter, says what happens if it doesn't arrive.
+Email 3: final, calm, says what we will do and when.
+
+Under 90 words each. The ask and the date go in the first two lines. Use a checklist for the documents.
+No "I hope this finds you well". No jargon.
+Give me a subject line for each.</pre></article>
+<article><div><h3>Explain a tax idea to a client</h3><button type="button">Copy</button></div><pre>Explain [idea, such as estimated taxes] to a client with no accounting background.
+Under 120 words. One everyday comparison. No code sections.
+End with the one thing they should do and when.
+Then list the claims in your answer that I should check on irs.gov.</pre></article>
+<article><div><h3>Tell a client the fee is going up</h3><button type="button">Copy</button></div><pre>Write an email telling a client our monthly fee goes from [old] to [new] on [date].
+The real reason: [reason]. What they get: [list].
+Say it in the first two sentences. No apology, no sales talk.
+Give them an easy way to ask questions.
+Under 110 words.</pre></article>
+<p>This course was written with AI help, using Claude, which Anthropic makes. The facts come from the IRS, accounting journals, named surveys and the rules themselves, listed at the end of each lesson. The prompts and examples are ours, and the numbers are made up. Where a lesson says "A real run by Claude", Claude ran its prompt once on the date shown. The other prompts have not been run. It teaches AI. It isn't tax, legal or accounting advice. Facts checked December 29, 2026.</p>
+</main><script>
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const pre = b.closest("article").querySelector("pre");
+  try { await navigator.clipboard.writeText(pre.textContent); b.textContent = "Copied"; }
+  catch { getSelection().selectAllChildren(pre); b.textContent = "Selected"; }
+  setTimeout(() => { b.textContent = "Copy"; }, 1800);
+});
+</script></body></html>

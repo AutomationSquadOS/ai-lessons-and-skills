@@ -1,0 +1,196 @@
+Turn my rambling into a list
+From the lesson "Get started with AI on the job"
+
+I run construction jobs. I'm going to talk about today for two minutes. Don't answer until I say "done".
+
+Then sort what I said into:
+1. What got finished
+2. What's stuck, and why
+3. Who I need to call tomorrow, by trade
+4. Anything that could cost money or time, so I write it up properly
+5. Anything about safety, first in the list if there is something
+
+Use my words. Short lines. Don't add advice. If a number wasn't clear, ask me.
+
+----------
+
+A one-page rule for the crew
+From the lesson "What to keep out of AI"
+
+Write a one-page rule about AI for a construction company with [number] people. Field crew and office will both read it.
+
+We allow: [such as reports, toolbox talks, emails]
+We don't allow: bids and prices, contracts, client names, drawings marked confidential, anything about an injury or a worker's health, photos of people
+Never build from an AI answer about structure, electrical, gas, trenching or scaffolds. Ask: [role]
+If you pasted something by mistake, tell: [role]
+
+Under 200 words. Short lines, plain words. Then give me the same page in Spanish, and tell me which lines a Spanish speaker should check.
+
+----------
+
+Find the gaps in this scope
+From the lesson "Bids and scopes without gaps"
+
+Review this scope of work for a [type of project]. I'm bidding as the [general contractor / trade].
+
+Scope:
+[paste]
+Trades involved: [list]
+
+1. List work that this kind of job usually needs and that nobody clearly has. Think of demolition, protection, patching, permits, power, water, lifts, dumpsters, testing, cleaning, closeout.
+2. List work that two trades might both think is theirs, or neither.
+3. List words that could be read two ways, such as "as needed" or "match existing".
+4. Write ten questions for the pre-bid meeting, most expensive first.
+5. Draft inclusions and exclusions in plain English for me to edit.
+
+No prices, no quantities. Tell me which drawing or spec section I should check for each item.
+
+----------
+
+Compare sub quotes
+From the lesson "Bids and scopes without gaps"
+
+Compare these three quotes for [trade]. Vendors are A, B and C.
+Table: included, excluded, allowances, who supplies materials, lead time, payment terms.
+Show where they're not pricing the same work. Give me the question that would make them match.
+Don't pick a winner and don't guess at missing items.
+
+[paste with names removed]
+
+----------
+
+Explain the bid to a homeowner
+From the lesson "Bids and scopes without gaps"
+
+Rewrite this scope for a homeowner. Under 250 words, no trade jargon.
+Say what we'll do, in order, what we won't do, what could change the price, what we need from them, and what the house will be like while we work.
+Don't change any item and don't add promises.
+
+[paste, without names or prices]
+
+----------
+
+Voice note to daily report
+From the lesson "Daily reports in three minutes"
+
+Turn my notes into a construction daily report. Use only what I said.
+
+Sections:
+1. Date, weather, hours on site
+2. Crew: each trade and how many people
+3. Work done, by area
+4. Deliveries, with counts
+5. Delays: what, how long, what caused it, as a fact
+6. Visitors and inspections, with results
+7. Safety: anything seen, and what was done
+8. Photos: list what I said I took
+
+Rules:
+- Facts only. No blame, no "should have", no guesses
+- Keep my numbers exactly. If one is missing, write [ASK]
+- Mark what I was told, not saw, as "reported by [trade]"
+- Short lines
+
+Notes:
+[paste or speak]
+
+----------
+
+Write the weekly owner update
+From the lesson "Daily reports in three minutes"
+
+Here are this week's daily reports with names removed. Write an update for the owner, under 200 words.
+1. Is the finish date still [date]? One line. If I haven't said, ask me
+2. What got done, in words a non-builder understands
+3. What held us up and what we did about it
+4. Next week
+5. The one decision I need, and by when
+Use only the reports. No good news I didn't give you.
+
+[paste]
+
+----------
+
+Plan the next three weeks
+From the lesson "Daily reports in three minutes"
+
+Draft a three-week look-ahead from this list.
+Work left: [list]. Trades and when they're free: [list]. Deliveries with dates: [list]. Inspections: [list]
+Table by day: area, trade, work, what must be done first.
+Mark days where two trades need the same space, and anything waiting on a delivery or inspection. Don't guess how long work takes. Ask me.
+
+----------
+
+A five-minute talk for this morning
+From the lesson "Toolbox talks about today's work"
+
+Write a five-minute toolbox talk for a construction crew.
+
+Today's work: [one line]
+The hazard I'm most worried about: [one line]
+The site today: [mud, wind, heat, tight space, new people]
+What we have in place: [equipment and rules]
+
+Format:
+1. An opening question about today's work
+2. Three things to do, each one short sentence
+3. What it looks like when it's going wrong
+4. When to stop work, and who to tell
+5. Two questions to check they got it
+
+Rules:
+- Spoken words, no lecture, no invented accident stories or statistics
+- Don't state any height, distance, weight or rule number. Write [CHECK OSHA] and tell me what to look up
+- Don't say something is safe. Our safety lead decides
+
+----------
+
+Part of the crew speaks Spanish
+From the lesson "Toolbox talks about today's work"
+
+Translate this toolbox talk into Spanish for a construction crew. Use everyday jobsite words, not textbook ones.
+Keep it short enough to say out loud. Then translate it back into English, line by line, so I can check it.
+List any word that changes by country.
+
+[paste]
+
+----------
+
+An RFI with one question
+From the lesson "RFIs and change orders"
+
+Write an RFI from my notes. One question only.
+
+What I see on site: [facts and sizes I measured]
+What the drawings say: [sheet, detail, exact words]
+Why they don't fit together: [one line]
+What I'd suggest: [my idea, or "none"]
+When I need an answer, and what stops if I don't get it: [date, work]
+Photos: [list]
+
+Format: subject line, the question first, then the facts, then my suggestion, then the date.
+Under 150 words. Neutral, no blame.
+
+Rules:
+- Use only my numbers and references
+- Don't suggest a structural, electrical or fire safety fix. If my idea touches one, say an engineer has to approve it
+- If I've asked two questions, split them into two RFIs
+
+----------
+
+Write a change order
+From the lesson "RFIs and change orders"
+
+Draft a change order description from my notes. I'll add the price.
+What changed: [facts]. Who asked and when: [role, date]. Why: [reason]. Work added or removed: [list]. Days added: [number]
+Write: a plain description, what's included, what isn't, the effect on the schedule, a line for price [LEAVE BLANK] and signatures.
+Under 200 words. Say that work starts after it's signed. List anything in my notes that could start an argument later.
+
+----------
+
+The owner said "just do it"
+From the lesson "RFIs and change orders"
+
+Write a friendly text to an owner confirming a change they asked for out loud.
+What they asked: [one line]. When: [date]. What it affects: [cost / days, or "I'll have numbers by Friday"]
+Ask them to reply "yes" before we start. Under 50 words.

@@ -1,0 +1,147 @@
+Test it on a paper you know
+From the lesson "Get started with AI in research"
+
+Read the attached paper. Answer only from the paper. For every answer, quote the sentence you used and give the page.
+
+1. What exactly was measured, in what, and how many times?
+2. What's the main result, with the number and its uncertainty?
+3. What did the authors NOT test that a reader might assume they did?
+4. Which claim in the discussion goes further than the results?
+5. What's in the figures that isn't in the text?
+
+If the paper doesn't say, write "not stated". Don't fill gaps from what you know about the field.
+
+----------
+
+Make a fake version of my data
+From the lesson "What to keep out of AI"
+
+Write a [Python / R] script that makes a fake data set with the same shape as mine. Don't ask for my real data.
+
+Columns: [name, type, units, rough range]
+Rows: [number]. Groups: [such as control and treated]
+Structure: [such as three repeats per animal, or visits per person]
+
+Build in:
+- A real difference between groups in [column], of a size I can set at the top
+- 5% missing values in [column]
+- One impossible value and one duplicate
+
+Set the random seed. Print a summary, and list the problems you planted, so I can check that my analysis finds them.
+
+----------
+
+Does this paper support my sentence?
+From the lesson "Check every reference"
+
+I'm citing the attached paper for this sentence:
+"[your sentence]"
+
+1. Quote the exact lines in the paper that support it, with the page. If there are none, say "no support found".
+2. Does my sentence go further than the paper? Compare who or what was studied, the size of the effect, and cause against link.
+3. Did this paper find it, or is it citing someone else? If it's citing, give that reference as printed.
+4. Rewrite my sentence so it says exactly what the paper shows.
+
+Use only the attached paper.
+
+----------
+
+Is this paper worth my hour?
+From the lesson "Read more papers, better"
+
+My question: [one line]
+
+Read the attached paper with only that question in mind.
+
+1. Does it answer my question? Yes, partly or no, then one line why.
+2. The number that matters most to me, with its uncertainty, and the page.
+3. What was studied: how many, which kind, how long, compared with what.
+4. The three weakest points in the methods for MY question. Quote the text that shows each one.
+5. Which two sections or figures I should read myself.
+
+Write "not stated" when it isn't there. Don't soften the weak points, and don't add facts from outside the paper.
+
+----------
+
+Compare several studies in one table
+From the lesson "Read more papers, better"
+
+Make a table from the attached published papers. One row each.
+Columns: first author and year, what was studied and how many, comparison, how the outcome was measured, main result with uncertainty, funding, and the page for each number.
+Write "not stated" for gaps. Below the table, list where the studies disagree, and one difference in method that could explain it. Don't average the results.
+
+----------
+
+Explain a method I've never used
+From the lesson "Read more papers, better"
+
+Explain [method] to a researcher in [my field] who's never used it.
+What it measures, what it can't tell you, what the raw output looks like, the two mistakes that make results look better than they are, and three questions to ask someone who runs it.
+Under 250 words. If labs do it in different ways, say so.
+
+----------
+
+Write my analysis, with checks
+From the lesson "Analysis code you can trust"
+
+Write [Python / R] code for this analysis plan. Don't change the plan. If you think a step is wrong, say so first and wait.
+
+Question: [one line]
+Columns: [names, types, units]
+What counts as one independent sample: [such as the animal, not the cell]
+Test: [your choice and why]
+Exclusions, decided in advance: [list]
+
+The code must:
+- Print the row count after every filter or join
+- Stop with a clear message if a value is impossible
+- Report the effect size and its interval, not only a p-value
+- Set a seed and list package versions
+
+Then write a test that makes data with a known effect and checks that the code finds it. Explain any default setting that could change the result.
+
+----------
+
+Understand code someone left behind
+From the lesson "Analysis code you can trust"
+
+Explain this analysis script to someone who's taking it over. [paste code, with no data, passwords or file paths that name people]
+Go block by block: what goes in, what comes out, what gets dropped or changed on the way.
+Then list anything that would silently change results: fixed numbers, order of steps, missing values, rounding. Don't rewrite it yet.
+
+----------
+
+Edit it, don't write it
+From the lesson "Write clearly and say you used AI"
+
+Edit this paragraph from my paper for clarity. Readers: [who]. I'm the author, so don't change any claim.
+
+[paste]
+
+Show a table: my sentence, your edit, why.
+
+Rules:
+- Keep every number, unit, name and hedge. If I wrote "may", keep "may"
+- Shorter sentences, active voice, the same term for the same thing each time
+- Don't add citations, facts or reasons
+- Don't add "novel", "robust", "crucial", "notably" or "delve"
+
+Then list, without fixing: any claim that needs a reference, and any sentence a reviewer would push back on.
+
+----------
+
+A plain-language summary
+From the lesson "Write clearly and say you used AI"
+
+Turn this published abstract into 150 words for someone who left school at 16. [paste]
+Say what we wanted to know, what we did, what we found, and what we still don't know.
+No jargon and no "breakthrough". Don't make it sound more certain than the abstract. Don't tell anyone to change their treatment or habits.
+
+----------
+
+Answer a tough reviewer
+From the lesson "Write clearly and say you used AI"
+
+Help me answer a reviewer's point. In my words, they said: [point]. What we did or can do: [facts]
+Write a reply that thanks them once, says exactly what we changed and where, and gives a calm reason if we disagree.
+Don't invent an analysis we didn't run. Under 150 words.

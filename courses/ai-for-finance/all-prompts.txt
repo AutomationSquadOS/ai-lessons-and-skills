@@ -1,0 +1,164 @@
+Where would AI save me time?
+From the lesson "Get started with AI in finance"
+
+I work in [FP&A / treasury / corporate finance]. Here are my monthly jobs with rough hours: [list]
+
+For each one tell me:
+1. Which part is wording, which part is math and which part is judgment
+2. If a mistake would show up right away, later or never
+3. The best first test, using last month's work
+
+Then rank them. Put "saves hours, and mistakes show right away" first.
+Mark any job that touches unpublished results, pay, deals or bank details. I'll check our policy on those.
+
+Don't promise hours saved.
+
+----------
+
+Make me a fake version of my file
+From the lesson "What to keep out of AI"
+
+Make a small made-up data set I can practice on. Don't ask me for real data.
+
+It should look like this: [describe columns, such as department, account, month, budget, actual]
+Rows: 24. Currency: dollars.
+
+Put in these problems so I can test my formulas: one duplicate row, one number stored as text, one missing month, one negative that should be positive, and one department spelled two ways.
+
+Give it as a CSV. Below it, list the problems and which rows they're in, so I can check if I found them all.
+
+----------
+
+Turn my reasons into short notes
+From the lesson "Explain a variance"
+
+Write variance notes for a manager who has two minutes.
+
+For each line I'll give you: account, budget, actual, what happened, and one-off or ongoing.
+[paste]
+
+For each, one sentence of at most 25 words: what moved, the real cause, and what it means for the rest of the year.
+
+Rules:
+- Use only my causes. If I didn't give one, write [ASK: who?]
+- Never write "due to higher spend" or "timing" without saying what and when
+- Say "over" or "under", not "favorable" or "unfavorable"
+- Don't work out new numbers. If mine don't add up, tell me
+
+Then write three lines for the top: the biggest thing, what's one-off, and what we should do.
+
+----------
+
+Split a sales variance into price and volume
+From the lesson "Explain a variance"
+
+Give me Excel formulas that split a sales variance into price and volume.
+Columns: A product, B budget units, C budget price, D actual units, E actual price. Data starts in row 2.
+Volume effect = (actual units − budget units) × budget price. Price effect = (actual price − budget price) × actual units.
+Add a check column that shows the two add up to the total variance. Then test the formulas on one made-up row and show each step.
+
+----------
+
+Review these formulas
+From the lesson "Check a model before your boss does"
+
+Review the formulas in part of a financial model. I've left out the values.
+
+What this part should do: [one line]
+Sheet layout: [what's in each row and column]
+Formulas, with cell addresses:
+[paste]
+
+1. Explain in plain words what each block works out
+2. List possible errors, most serious first: ranges that stop short, mixed signs, fixed numbers inside formulas, a row that breaks the pattern, months that don't line up, circular links
+3. For each: the cell, why you think so, how I can test it, and a fix
+4. Say how sure you are: high, medium or low
+
+Don't rewrite the model. If you can't tell without the values, say so.
+
+----------
+
+Write a formula I can trust
+From the lesson "Check a model before your boss does"
+
+Write an Excel formula. I use [Microsoft 365 / Google Sheets].
+My columns: [list with letters]. Data starts in row 2.
+I want: [one sentence, such as total actuals for a department between two dates in H1 and H2]
+Give me the formula, one line on how it works, what happens with blanks and text, and a five-row made-up test with the right answer so I can check it.
+
+----------
+
+Poke holes in my forecast
+From the lesson "Forecasts you can defend"
+
+Be a skeptical CFO. I'll describe a forecast. Don't make your own.
+
+What I'm forecasting: [such as next quarter's support costs]
+My main assumptions, and where each came from: [list]
+What happened the last two times: [forecast against actual]
+
+1. Which three assumptions matter most? Say why
+2. For each: what would have to be true, and what early sign would show it's wrong?
+3. What have I left out? Ask me, don't guess
+4. Which two assumptions would likely go wrong together?
+5. Five hard questions I'll get in the meeting, hardest first
+
+No growth rates or market figures of your own. If you think I need outside data, tell me what to look up.
+
+----------
+
+Get outside facts with sources
+From the lesson "Forecasts you can defend"
+
+Find public figures for [topic, such as US freight prices this year]. Use official or first-hand sources.
+For each: the figure, the date it covers, who published it and the link.
+If two sources disagree, show both. If you can't find a source from the last [6] months, say so. Don't estimate.
+
+----------
+
+Name three cases people remember
+From the lesson "Forecasts you can defend"
+
+Help me name and describe three forecast cases. The input that matters most: [input]. Values I'll use: [low, middle, high]
+For each: a name that says what happens, such as "New site opens in June", two lines on the story, the first sign we'd see, and what we'd do in the first week.
+Don't work out results. Excel will.
+
+----------
+
+A one-page summary, answer first
+From the lesson "One page for the board"
+
+Write a one-page finance summary for a board. They've got three minutes. I'll add the figures, so keep my letters.
+
+My headline: [one sentence]
+Three numbers that matter: [A: what it is, better or worse than plan], [B: same], [C: same]
+Why: [my reasons]
+Biggest risk: [one]. What we're doing about it: [action]
+What I need from them: [decision, or nothing]
+
+Format:
+1. The headline, in bold
+2. Three numbers, each with one line on what it means
+3. What changed since last time
+4. The risk and the plan
+5. The decision, with a date
+
+Under 250 words. No "headwinds", "robust" or "going forward". Don't soften bad news, and don't add reasons I didn't give.
+
+----------
+
+What will they ask me?
+From the lesson "One page for the board"
+
+You're on a board. You've read this summary and you're worried. [paste the version with letters, not figures]
+Ask me the seven questions I'd least like to get. For each, say what a good answer would include. Don't answer for me.
+Then tell me which sentence in the summary you trust least and why.
+
+----------
+
+Pick the right chart
+From the lesson "One page for the board"
+
+I want one chart for a board page. The message: [one sentence]. The data: [what it is, how many points]
+Suggest the simplest chart type and say why. Give me a title that states the message, what to put on each axis, what to leave out, and steps to make it in Excel.
+Start the axis at zero if it's a bar chart. Warn me if my message isn't what the chart would show.

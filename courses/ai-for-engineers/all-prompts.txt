@@ -1,0 +1,157 @@
+Solve this, and show where you could be wrong
+From the lesson "Get started with AI in engineering"
+
+Solve this problem step by step. [problem, with units]
+
+Rules:
+- List every assumption first, before any math
+- Carry units on every line
+- For any property, factor or table value, say "look this up" and name the kind of source. Then use a clearly marked stand-in value
+- Do the arithmetic with code if you can, and show the code
+- Finish with a rough check done a different way: a limit case, an energy balance, or an order-of-magnitude guess
+
+Then tell me the three lines you're least sure of and why.
+
+----------
+
+Strip my question down
+From the lesson "What to keep out of AI"
+
+Here's a general engineering question. I've taken out the product, the client and the real dimensions.
+
+[your general question]
+
+Before you answer:
+1. Tell me if anything in it still points to a certain product, company, site or defense use, so I can remove it
+2. Tell me which missing facts change the answer most. Ask for them as ranges or ratios, not real values
+
+Then answer in general terms: the methods that fit, when each one breaks down, and which standard or handbook to look in. No design values.
+
+----------
+
+Review my calculation
+From the lesson "Check a calculation"
+
+Act as a careful checking engineer. Review my calculation. Don't redo it, and don't give me a new answer.
+
+What it's for: [general]
+Method and steps, with units: [paste]
+Assumptions: [list]
+Acceptance: [criterion and where it comes from]
+
+Ask me, worst first:
+- Units, signs, radius or diameter, gauge or absolute
+- Which assumption, if wrong, changes the answer most?
+- Load cases, temperatures or tolerances I didn't mention
+- Any factor with no source next to it
+- Places where I'm outside the range the method was made for
+- One quick check I could do on paper
+
+Quote the line for each point. If something can't be judged from what I gave you, say so.
+
+----------
+
+Turn a spec into a checklist
+From the lesson "Find your way in a standard"
+
+Pull the requirements out of the attached specification. Use only the document.
+
+Table, one row per requirement:
+- Clause number and page
+- The exact words
+- Shall, should or may
+- What proof it would take: test, inspection, analysis or document
+- Any other document it points to
+
+Rules:
+- Split a clause that asks for two things into two rows
+- Copy numbers and units exactly as printed
+- Don't explain or combine anything
+
+Then list: clauses that clash, terms with no definition, and "to be confirmed" items. If you couldn't read a table or a figure, say which.
+
+----------
+
+Compare two versions of a spec
+From the lesson "Find your way in a standard"
+
+Compare the two attached versions of a specification, old then new.
+Table: clause, old words, new words, and the kind of change (number, scope, wording, new, removed).
+Put changed numbers and new "shall" lines first. Don't tell me if a change is minor. List clauses that moved but didn't change on a separate line.
+
+----------
+
+Bottom line first
+From the lesson "Reports people act on"
+
+Turn my notes into a one-page engineering memo for [who decides]. [paste notes]
+
+Order:
+1. The finding, in one sentence
+2. What I need from you, by when
+3. How sure we are, and what would change my mind
+4. What happens if we wait
+5. The evidence: three to five points with numbers and units
+6. What we didn't check
+
+Rules:
+- Keep every number, unit, "about" and "at least" exactly as I wrote them
+- Don't add a cause, a risk or a recommendation that isn't in my notes
+- Facts I measured and things I think go in separate sentences
+- No "it was found that". Say who found it
+
+Then list what a skeptical reader would ask first.
+
+----------
+
+Explain it to someone who isn't an engineer
+From the lesson "Reports people act on"
+
+Explain this finding to people who aren't engineers. [paste, no names]
+Under 150 words. One comparison from daily life, and say where the comparison breaks down.
+Keep the size of the risk honest. Don't make it scarier or calmer than my words. Give the three questions they'll ask, and leave the answers blank for me.
+
+----------
+
+Answer a supplier's request to deviate
+From the lesson "Reports people act on"
+
+Draft a reply to a supplier who wants to deviate from a requirement. What they asked: [general]. My decision: [yes, no or yes with conditions]. Why: [facts]
+Short and exact. Name the requirement, the condition, how long it lasts, which parts, and what proof I need from them.
+Don't add reasons or conditions of your own.
+
+----------
+
+Fifty ways this could go wrong
+From the lesson "Think about what could fail"
+
+Help me prepare a failure review. In general terms, the system: [what it does, who's near it, where it lives]
+
+List ways it could fail. Go through each of these in turn: making it, moving it, installing it, normal use, wrong use, cleaning, repair, age, weather, loss of power, loss of signal, and someone in a hurry.
+
+For each: what fails, what the person nearby would see or feel first, and what we'd need to know to rule it out.
+
+Rules:
+- Specific to this kind of system. No filler
+- Don't give scores, odds or rankings
+- Mark the ones where two small failures together make a big one
+- Finish with five questions for the person who maintains it, because they know things we don't
+
+----------
+
+Write lessons learned that someone will read
+From the lesson "Think about what could fail"
+
+Turn these notes into a one-page lesson learned. [paste, no names or client]
+What we expected, what happened, how we found out, the cause we can prove, the cause we only suspect, what we changed.
+Then one line that starts "Next time you see...", so someone can find it by searching.
+No blame. Don't add causes. Mark gaps as [unknown].
+
+----------
+
+Get ready for a design review
+From the lesson "Think about what could fail"
+
+Play three people in a design review: someone from manufacturing, someone from safety, and a customer who's had a bad week.
+The design in general terms: [paste]
+Each asks me one hard question at a time. If my answer is vague, push once. After nine questions, list the three I handled worst and what I'd need to bring. Don't answer for me.

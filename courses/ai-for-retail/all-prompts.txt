@@ -1,0 +1,166 @@
+Find my shop's first job for AI
+From the lesson "Your shop, job by job"
+
+I run a small shop with a front door. What we sell: [plain words]. People who work here: [number]. Our till or POS: [name]. Do we sell online too: [yes or no].
+
+Help me find the first job to do with AI. Ask me one question at a time, up to seven, and wait for each answer. Cover: buying, slow stock, markdowns, the schedule, training, supplier emails, and getting people in the door.
+
+Then make a table: the job, how often I do it, what happens if it's wrong, and how I'd check AI's work.
+
+Pick ONE to start with and say why. Leave out anything that judges a customer or a member of staff. If a job follows the same rule every time, such as an email when stock is low, tell me to use plain automation instead.
+
+Don't name products to buy, and don't guess how much I'd save or sell.
+
+----------
+
+Write our back room AI rule
+From the lesson "What to keep out"
+
+Write a one-page rule about AI for the staff of a small shop. It goes on the back room wall, so a 17-year-old on their first day must understand it.
+
+OK to put in AI: product facts, our own stock counts, our public policies, messages with names taken out.
+Never: customer names, numbers or purchases, staff pay or health, passwords, supplier price lists, photos of shoppers.
+AI never decides: who looks suspicious, who gets a refund, who gets hours.
+Tools we use: [list]
+Who to ask: [name on the wall, not in this chat]
+
+Rules for you:
+- Under 150 words, no legal words
+- Three short lists with those headings
+- One line on what to do if somebody already pasted something they shouldn't have. Make it safe to own up
+- Don't say this covers the law where we are
+
+Then give me two questions I could ask at the next team chat to see if it makes sense to them.
+
+----------
+
+Tell me what this report says
+From the lesson "Ask your till"
+
+Attached is a sales report from my shop, by item. Dates: [from] to [to]. Columns: [list them]. We were closed on: [days].
+
+First, tell me how many rows you read, the total units and the total sales, so I can check them against my till. Stop there and wait for me to say they match.
+
+Then answer:
+1. Which ten items made the most money, and which ten sold the most units? Say where the lists differ
+2. Which items sold nothing at all?
+3. What sells on weekends that doesn't sell on weekdays? Only if the file has dates
+4. What can't you tell from this file that you'd want to know?
+
+Show the numbers behind each answer. Don't guess reasons. If a column is missing, say so and don't fill it in.
+
+----------
+
+Why isn't this selling?
+From the lesson "What isn't selling"
+
+An item in my shop is slow. Help me work out why before I cut the price.
+
+What it is: [plain words]
+Price: [ ]   Where it sits in the shop: [ ]
+From a calculator: sell-through [ ]%, [ ] sold a week, [ ] left, [ ] weeks until I need the space
+What people say when they pick it up and put it back: [ ]
+What sells well next to it: [ ]
+
+1. Ask me up to five questions, one at a time. Start with things I can see: is it at eye level, is there a price on it, is there one open to touch?
+2. Then give me three things to try this week that cost nothing, and what I should see if each one works
+3. Tell me the one test to do first, and for how many days
+4. Say when to stop trying and mark it down
+
+Don't redo my numbers. Don't tell me what other shops sell, and don't say a fix will work.
+
+----------
+
+Argue with my order
+From the lesson "How much you can buy"
+
+I'm about to order stock for my shop. Be the careful friend who talks me out of bad buys.
+
+What I can spend, from a calculator: [amount at cost]. I want to hold back: [amount]
+The order: [item, how many, what I pay in total for each line]
+What I know about sales of things like these: [paste units sold by item, no customer names]
+What's already in the back room that's similar: [ ]
+
+1. Add up my lines and show the total, so I can check it
+2. Mark each line: "repeat" (I have sales to show for it), "test" (new to us) or "habit" (we always buy it and I gave you no numbers)
+3. For each test line, ask how small the first order could be
+4. Point at anything that looks like what I'm already stuck with
+5. Ask me the three questions I seem to be avoiding
+
+Don't tell me what's trending unless you can show me where and when you read it. Don't guess sales.
+
+----------
+
+Help me clear this stock
+From the lesson "When to mark it down"
+
+I need to clear some stock in my shop.
+
+Item: [plain words]   Left: [number]
+Price now: [ ]   What I paid: [ ]
+I need the space by: [date]
+From a calculator, at [ ]% off I keep [ ] on each, and I'd need to sell [ ] a week to make the same as now.
+
+1. Give me five ways to clear it, at least three without a discount. For each: what I do, what it costs me, and how I'd know in a week if it worked
+2. Write the shelf sign for the best one. Ten words at most. Say what's true: no fake "was" price, no "last chance" unless it is
+3. Make a simple plan with dates: what I try first, when I drop the price and when I give up and donate it or bundle it
+
+Don't redo my numbers. Don't promise it'll sell. If the offer needs a rule, such as which items or until when, ask me.
+
+----------
+
+Where can I buy this near me?
+From the lesson "Does AI name your shop?"
+
+I'm in [neighborhood, city]. I want to buy [the thing] today, in person. Where should I go?
+
+Give me up to five places. For each one:
+- The name and what kind of shop it is
+- Why you picked it
+- The page you got that from, with a link
+- What you don't know, such as if it's in stock or open now
+
+Search the web first. If you can't find a page that says a shop sells this, don't list it.
+
+----------
+
+Draft next week's shop schedule
+From the lesson "Who works Saturday"
+
+Draft a schedule for a small shop. Week of [date].
+
+Open: [hours for each day]. Somebody must be in [ ] minutes before and after.
+People needed: [for example, 1 on weekday mornings, 2 from 3 to 6, 3 on Saturday 11 to 4]
+Team, by initials: [initials, most and fewest hours, times they can't work, who can open, who can close]
+Last week's closers and weekend shifts: [so we share them]
+Our rules on breaks and notice: [type them in]
+
+1. Make a table with days across and people down
+2. Under it, list every hour where we're short. Don't hide a gap by stretching somebody
+3. Add up the hours for each person and show the sum
+4. List anybody who closes one night and opens the next morning
+5. Say who got the worst shifts, so I can swap next week
+
+Don't guess what the law says. Ask me if a rule is missing.
+
+----------
+
+Be my practice customer
+From the lesson "Ready by Saturday"
+
+Be a customer in a small shop so I can practice. I'm new.
+
+We sell: [plain words]
+Our rules: [returns, discounts, holds, who can approve what]
+
+Play one customer at a time, in this order:
+1. Somebody who wants a gift and has no idea
+2. Somebody with a return that breaks the rule, who's annoyed but not rude
+3. Somebody who asks a question about a product that isn't in what I gave you
+4. A phone call from somebody who says they're the owner or head office, and it's urgent
+
+Stay in the part. One or two sentences each time, then wait for me.
+
+After each one, step out and tell me: one thing I did well, one thing to change, and the rule I should have used. If I made up a fact or a promise, say so. If I gave the caller anything, explain how the trick works.
+
+Use only my rules. If a rule is missing, tell me to ask a person.

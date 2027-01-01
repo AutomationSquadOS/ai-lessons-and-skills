@@ -1,0 +1,156 @@
+Tutor me. Don't tell me.
+From the lesson "Make it your tutor"
+
+Be my tutor for [subject, level]. I'm stuck on: [the problem or idea]
+What I've tried: [your attempt, even if it's bad]
+
+Rules:
+- Ask me one question at a time and wait for my answer
+- Don't give me the final answer, even if I beg. Give a smaller hint each time
+- If I'm wrong, tell me which step went wrong, not just that it did
+- Start with what I already know, and build from there
+- Use one example from [something you like], if it really fits
+
+When I get it, give me a new problem with different numbers. Then ask me to explain the idea in three sentences. Tell me what I left out.
+
+If you're not sure of something, say so, and tell me where in my notes or textbook to check.
+
+----------
+
+I missed a week of class
+From the lesson "Make it your tutor"
+
+I missed a week of [class]. Here are the topics and the pages I was meant to read: [paste]
+Ask me three quick questions to find out what I already know. Then give me an order to learn the rest in, with the one idea that everything else depends on first.
+For each topic: what I should be able to do, and which of my pages covers it. Don't teach it all at once. Start with the first one.
+
+----------
+
+Ask your teacher in four lines
+From the lesson "Know the rule for this class"
+
+Help me write a short email to my teacher, [name], about AI on this assignment: [what the assignment is].
+
+What I'd like to use it for: [be specific, such as quizzing me, or checking grammar in a draft I wrote]
+What I would NOT use it for: [such as writing any part of it]
+What the syllabus says: [paste the line, or "nothing I can find"]
+
+Under 90 words. Polite, plain, not groveling. Ask one clear question they can answer with yes or no. Ask how they'd like me to note it if yes.
+
+Don't argue that AI is good. Don't make it sound like I already used it.
+
+----------
+
+Mark it up. Don't fix it.
+From the lesson "Better papers, still yours"
+
+Read my draft like a writing tutor who isn't allowed to touch the pen.
+
+The assignment: [paste]
+My draft: [paste]
+
+Tell me:
+1. My main point, in one sentence, as you understood it. If you can't find it, say so
+2. The paragraph that helps it least, and why
+3. Two places where I claim something without proof
+4. Where a reader who disagrees would push back
+5. One thing that's working, with a quote
+6. Which part of the assignment I haven't answered
+
+Ask me a question for each problem. Do NOT rewrite any sentence, suggest wording, or add facts or sources. If I ask you to write it for me, remind me of this.
+
+----------
+
+I can't even start
+From the lesson "Better papers, still yours"
+
+I have to write about: [topic]. The assignment says: [paste]
+Interview me for ten minutes. One question at a time. Ask what surprised me, what I disagree with, and what I'd tell a friend. Push when I'm vague.
+Then show me my own three strongest answers, in my exact words, and ask which one I could argue for two pages. Don't write a thesis for me.
+
+----------
+
+Proofread without changing my voice
+From the lesson "Better papers, still yours"
+
+List the spelling, grammar and punctuation mistakes in this text. [paste]
+Make a table: the sentence, what's wrong, and the rule in plain words. Don't show a corrected version. I'll fix it.
+Leave my word choices alone, even if you'd pick better ones. Tell me which mistake I make most.
+
+----------
+
+Help me search, don't hand me sources
+From the lesson "Sources that really exist"
+
+I'm researching: [your question]. Class and level: [such as first-year history].
+
+Don't name any book, article, author or number. I'll find those myself.
+
+Instead give me:
+1. The words experts use for this, next to the everyday words I'd type
+2. Six searches to paste into a library database, from wide to narrow, using quotes and AND or OR
+3. The two or three sides people take on this question
+4. What kind of source would be strongest for each side
+5. What would make a source too old or too biased to use here
+
+Then ask me what I found, and help me decide what's still missing.
+
+----------
+
+Read a hard article faster
+From the lesson "Sources that really exist"
+
+I'm reading this article for [class]. [paste or attach]
+First tell me: the question it asks, how they tried to answer it, and what they found, in three sentences with page numbers.
+Then list the five words I need to know, in plain English.
+Then ask me what I think the weakest part is, before you tell me yours. If something isn't in the article, say "not in here".
+
+----------
+
+Practice the meeting
+From the lesson "Cite it, and cover yourself"
+
+My paper was flagged by an AI detector. I wrote it myself. I have a meeting with [teacher or office].
+
+What I have: [version history, notes, outlines, sources]
+How I used any tool at all, honestly: [say it, even if it's small]
+
+Play the teacher: fair, a bit skeptical, not mean. Ask me one question at a time about how I wrote it, why I picked my sources, and what I meant in my argument. If I ramble or get defensive, stop me and tell me a calmer way to say the same true thing.
+
+Then help me list what to bring, in order, and three polite questions to ask about the process.
+
+Don't help me hide anything or claim something that isn't true.
+
+----------
+
+Ask me until it hurts a little
+From the lesson "Study for the exam"
+
+Help me practice for my [class] exam on [date]. The format is: [multiple choice, essay, problems]
+My notes: [paste]
+
+Ask me one question at a time from my notes only. Start medium. If I get two right, go harder. If I miss one, ask about the same idea a different way later on.
+
+Mix up the topics. Don't go in order. Include some "why" and "what if" questions, not only definitions.
+
+After each answer: right, partly or no, with the line in my notes that proves it.
+
+After ten, stop and give me: what I know cold, what's shaky, what I don't know, and one thing my notes don't explain well enough.
+
+----------
+
+Make a plan I'll really follow
+From the lesson "Study for the exam"
+
+Make me a study plan. Exams and dates: [list]. Hours I can really study each day: [be honest]. Things I can't move: [work, practice, sleep]
+Blocks of 25 minutes. Hardest class when I'm most awake: [when]. Come back to each topic at least twice, with days in between. Leave one evening empty.
+Put it in a table by day. For each block say what I DO, such as "answer 10 questions", not "review". If it doesn't fit, tell me what to drop first.
+
+----------
+
+I have ADHD and can't start
+From the lesson "Study for the exam"
+
+I need to study [topic] and I can't start. Give me ONE thing to do that takes two minutes. Only one. Wait until I say done.
+Then give me the next one, a little bigger. Keep each message under 25 words. If I vanish and come back, don't mention it. Just give me the next small step.
+After 20 minutes, tell me to stand up.

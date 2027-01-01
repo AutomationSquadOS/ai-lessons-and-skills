@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI for finance prompt pack</title>
+<style>
+body{margin:0;background:#faf9f4;color:#171714;font:500 17px/1.55 "DM Sans",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:44px 20px 70px}
+h1{font-size:2.5rem;line-height:1.1;letter-spacing:-.05em;margin:0 0 12px}
+h2{font-size:1.5rem;letter-spacing:-.04em;margin:52px 0 0}
+a{color:#a9390e}
+article{background:#fff;border:1.6px solid #171714;border-radius:18px;box-shadow:3px 4px 0 #171714;padding:20px 22px;margin-top:20px}
+article>div{display:flex;gap:16px;justify-content:space-between;align-items:center}
+h3{margin:0;font-size:1.12rem;letter-spacing:-.02em}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:14px 0 0}
+button{font:inherit;font-weight:700;background:#ff6029;color:#100f0c;border:0;border-radius:50px;min-height:44px;padding:8px 20px;cursor:pointer;flex:none}
+button:focus-visible,a:focus-visible{outline:3px solid #315aa9;outline-offset:4px}
+@media print{button{display:none}article{box-shadow:none;break-inside:avoid}}
+</style></head><body><main>
+<h1>AI for finance prompt pack</h1>
+<p>12 prompts from the free course at <a href="https://automationsquad.ai/learn/ai-for-finance/">automationsquad.ai</a>. Press Copy, fill in anything in [brackets], and paste it into your AI.</p>
+<h2>Get started with AI in finance</h2>
+<article><div><h3>Where would AI save me time?</h3><button type="button">Copy</button></div><pre>I work in [FP&amp;A / treasury / corporate finance]. Here are my monthly jobs with rough hours: [list]
+
+For each one tell me:
+1. Which part is wording, which part is math and which part is judgment
+2. If a mistake would show up right away, later or never
+3. The best first test, using last month's work
+
+Then rank them. Put "saves hours, and mistakes show right away" first.
+Mark any job that touches unpublished results, pay, deals or bank details. I'll check our policy on those.
+
+Don't promise hours saved.</pre></article>
+<h2>What to keep out of AI</h2>
+<article><div><h3>Make me a fake version of my file</h3><button type="button">Copy</button></div><pre>Make a small made-up data set I can practice on. Don't ask me for real data.
+
+It should look like this: [describe columns, such as department, account, month, budget, actual]
+Rows: 24. Currency: dollars.
+
+Put in these problems so I can test my formulas: one duplicate row, one number stored as text, one missing month, one negative that should be positive, and one department spelled two ways.
+
+Give it as a CSV. Below it, list the problems and which rows they're in, so I can check if I found them all.</pre></article>
+<h2>Explain a variance</h2>
+<article><div><h3>Turn my reasons into short notes</h3><button type="button">Copy</button></div><pre>Write variance notes for a manager who has two minutes.
+
+For each line I'll give you: account, budget, actual, what happened, and one-off or ongoing.
+[paste]
+
+For each, one sentence of at most 25 words: what moved, the real cause, and what it means for the rest of the year.
+
+Rules:
+- Use only my causes. If I didn't give one, write [ASK: who?]
+- Never write "due to higher spend" or "timing" without saying what and when
+- Say "over" or "under", not "favorable" or "unfavorable"
+- Don't work out new numbers. If mine don't add up, tell me
+
+Then write three lines for the top: the biggest thing, what's one-off, and what we should do.</pre></article>
+<article><div><h3>Split a sales variance into price and volume</h3><button type="button">Copy</button></div><pre>Give me Excel formulas that split a sales variance into price and volume.
+Columns: A product, B budget units, C budget price, D actual units, E actual price. Data starts in row 2.
+Volume effect = (actual units − budget units) × budget price. Price effect = (actual price − budget price) × actual units.
+Add a check column that shows the two add up to the total variance. Then test the formulas on one made-up row and show each step.</pre></article>
+<h2>Check a model before your boss does</h2>
+<article><div><h3>Review these formulas</h3><button type="button">Copy</button></div><pre>Review the formulas in part of a financial model. I've left out the values.
+
+What this part should do: [one line]
+Sheet layout: [what's in each row and column]
+Formulas, with cell addresses:
+[paste]
+
+1. Explain in plain words what each block works out
+2. List possible errors, most serious first: ranges that stop short, mixed signs, fixed numbers inside formulas, a row that breaks the pattern, months that don't line up, circular links
+3. For each: the cell, why you think so, how I can test it, and a fix
+4. Say how sure you are: high, medium or low
+
+Don't rewrite the model. If you can't tell without the values, say so.</pre></article>
+<article><div><h3>Write a formula I can trust</h3><button type="button">Copy</button></div><pre>Write an Excel formula. I use [Microsoft 365 / Google Sheets].
+My columns: [list with letters]. Data starts in row 2.
+I want: [one sentence, such as total actuals for a department between two dates in H1 and H2]
+Give me the formula, one line on how it works, what happens with blanks and text, and a five-row made-up test with the right answer so I can check it.</pre></article>
+<h2>Forecasts you can defend</h2>
+<article><div><h3>Poke holes in my forecast</h3><button type="button">Copy</button></div><pre>Be a skeptical CFO. I'll describe a forecast. Don't make your own.
+
+What I'm forecasting: [such as next quarter's support costs]
+My main assumptions, and where each came from: [list]
+What happened the last two times: [forecast against actual]
+
+1. Which three assumptions matter most? Say why
+2. For each: what would have to be true, and what early sign would show it's wrong?
+3. What have I left out? Ask me, don't guess
+4. Which two assumptions would likely go wrong together?
+5. Five hard questions I'll get in the meeting, hardest first
+
+No growth rates or market figures of your own. If you think I need outside data, tell me what to look up.</pre></article>
+<article><div><h3>Get outside facts with sources</h3><button type="button">Copy</button></div><pre>Find public figures for [topic, such as US freight prices this year]. Use official or first-hand sources.
+For each: the figure, the date it covers, who published it and the link.
+If two sources disagree, show both. If you can't find a source from the last [6] months, say so. Don't estimate.</pre></article>
+<article><div><h3>Name three cases people remember</h3><button type="button">Copy</button></div><pre>Help me name and describe three forecast cases. The input that matters most: [input]. Values I'll use: [low, middle, high]
+For each: a name that says what happens, such as "New site opens in June", two lines on the story, the first sign we'd see, and what we'd do in the first week.
+Don't work out results. Excel will.</pre></article>
+<h2>One page for the board</h2>
+<article><div><h3>A one-page summary, answer first</h3><button type="button">Copy</button></div><pre>Write a one-page finance summary for a board. They've got three minutes. I'll add the figures, so keep my letters.
+
+My headline: [one sentence]
+Three numbers that matter: [A: what it is, better or worse than plan], [B: same], [C: same]
+Why: [my reasons]
+Biggest risk: [one]. What we're doing about it: [action]
+What I need from them: [decision, or nothing]
+
+Format:
+1. The headline, in bold
+2. Three numbers, each with one line on what it means
+3. What changed since last time
+4. The risk and the plan
+5. The decision, with a date
+
+Under 250 words. No "headwinds", "robust" or "going forward". Don't soften bad news, and don't add reasons I didn't give.</pre></article>
+<article><div><h3>What will they ask me?</h3><button type="button">Copy</button></div><pre>You're on a board. You've read this summary and you're worried. [paste the version with letters, not figures]
+Ask me the seven questions I'd least like to get. For each, say what a good answer would include. Don't answer for me.
+Then tell me which sentence in the summary you trust least and why.</pre></article>
+<article><div><h3>Pick the right chart</h3><button type="button">Copy</button></div><pre>I want one chart for a board page. The message: [one sentence]. The data: [what it is, how many points]
+Suggest the simplest chart type and say why. Give me a title that states the message, what to put on each axis, what to leave out, and steps to make it in Excel.
+Start the axis at zero if it's a bar chart. Warn me if my message isn't what the chart would show.</pre></article>
+<p>This course was written with AI help, using Claude, which Anthropic makes. The facts come from Gartner, a law firm, published research and the sources listed at the end of each lesson. The prompts and examples are ours. Where a lesson says "A real run by Claude", Claude ran its prompt once on the date shown. The other prompts have not been run. It teaches AI. It isn't legal, tax or investment advice. Your company's policy and your auditors win. Facts checked December 29, 2026.</p>
+</main><script>
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const pre = b.closest("article").querySelector("pre");
+  try { await navigator.clipboard.writeText(pre.textContent); b.textContent = "Copied"; }
+  catch { getSelection().selectAllChildren(pre); b.textContent = "Selected"; }
+  setTimeout(() => { b.textContent = "Copy"; }, 1800);
+});
+</script></body></html>

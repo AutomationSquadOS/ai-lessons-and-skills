@@ -1,0 +1,552 @@
+Let ChatGPT interview you
+From the lesson "Getting started with ChatGPT"
+
+I need help with: [the job, in one sentence]
+Before you write anything, ask me up to five questions, one at a time.
+Then show me a short draft.
+Mark every fact you were not given with [CHECK].
+Do not fill a gap with a guess.
+
+----------
+
+Ask for a refund
+From the lesson "ChatGPT plans and limits"
+
+I would like a refund for my ChatGPT subscription.
+Account email: [email]
+Plan and amount: [for example Plus, $20]
+Date charged: [date]
+Country: [country]
+Reason: [charged after I canceled / charged twice / not used since the charge]
+I canceled on: [date, or not yet]
+Please confirm the amount, and send me a case number.
+
+----------
+
+Ask for a refund
+From the lesson "Cancel your ChatGPT subscription"
+
+I canceled my ChatGPT subscription and would like a refund for the last charge.
+Account email: [email]
+Plan and amount: [for example Plus, $20]
+Date charged: [date]
+Date canceled: [date]
+Country: [country]
+Reason: [not used since the charge / charged after I canceled / charged twice]
+Please confirm the amount and send me a case number.
+
+----------
+
+Instructions for one client
+From the lesson "ChatGPT Projects and memory"
+
+This project is for one client: [client name], a [type of business] in [place].
+
+- Take facts about the client only from this project's files and chats.
+- After each price, date or promise, name the file it came from.
+- If the answer isn't there, write "Not in the project" and ask me. Don't fill the gap.
+- If two files disagree, show me both and ask which is right.
+- Write in plain, friendly English. Keep emails under 120 words.
+- Mark anything I should check before sending with [CHECK].
+
+----------
+
+Instructions for a weekly report
+From the lesson "ChatGPT Projects and memory"
+
+Each week I attach a new file and you write a one-page report for [who reads it].
+
+- Use the newest file I attach. Tell me its name and the dates it covers before you start.
+- Order: the main result in one sentence, three numbers that changed, one problem, one next step.
+- Compare with last week only if last week's report is in this project.
+- Show how you worked out any total or percentage.
+- If a number is missing or looks wrong, stop and ask me.
+
+----------
+
+Instructions for staff questions
+From the lesson "ChatGPT Projects and memory"
+
+Answer staff questions using only the files in this project.
+
+- Start with the answer in one or two sentences.
+- Then name the file and section it came from.
+- If the files don't cover it, say "That isn't in our files. Ask [name]."
+- Don't give legal, medical or tax advice. Send those questions to [name].
+- Don't guess about pay, leave or safety rules.
+
+----------
+
+Turn a sales call into a proposal
+From the lesson "Use ChatGPT for work"
+
+Use my call notes and my price list, both attached.
+Draft a one-page proposal for [a client who wants weekly office cleaning].
+Sections: what they asked for, what we will do, price, start date, what is not included.
+Take every price from my price list. If a price is not there, write PRICE NEEDED.
+Mark anything the client did not clearly agree to as TO CONFIRM.
+Then give me a separate list of questions to ask them. Do not send anything.
+
+----------
+
+Find out what customers keep saying
+From the lesson "Use ChatGPT for work"
+
+Read all the customer comments in the attached file.
+Make a two-page report for [the owner of a small cafe].
+Group the comments into no more than six themes. For each theme give the number of comments, two short examples with their row numbers, and one thing we could change.
+Count each comment once. List the ones that fit no theme.
+At the end, show that the counts add up to the number of rows in the file.
+Do not guess why people feel something if they did not say it.
+
+----------
+
+Put the monthly update together
+From the lesson "Use ChatGPT for work"
+
+Attached are this month's and last month's sales exports and my notes.
+Write a one-page update for [my business partner].
+Show total sales, number of orders and the three biggest changes since last month, with the sums you used.
+Say which file and column each number came from.
+If the two files use different dates or columns, stop and tell me before you compare them.
+Finish with three questions the numbers raise. Do not explain a change unless my notes do.
+
+----------
+
+Check your website for old information
+From the lesson "Use ChatGPT for work"
+
+Go through the public pages of [www.example.com].
+The correct details are: hours [9 to 5, Monday to Friday], phone [555-0100], price of [a haircut] [$35].
+Make a table with the page address, what the page says now, and what it should say.
+Also list broken links and any past event or offer.
+Look only. Do not fill in forms, sign in or contact anyone.
+List any page you could not open.
+
+----------
+
+Write down how a job is done
+From the lesson "Use ChatGPT for work"
+
+Here are my rough notes on how we [open the shop each morning].
+Turn them into a guide a new hire can follow on their first day.
+Use numbered steps, one action in each. Add who to call if a step fails.
+Do not fill gaps with what shops usually do. Ask me about each gap, one question at a time, before you write.
+End with a ten-line checklist that fits on one page.
+
+----------
+
+How do I put it on a schedule?
+From the lesson "Use ChatGPT for work"
+
+Every Monday at 8 a.m. [New York time], prepare my team agenda.
+Look at [the Slack channel #orders] and [the Drive folder Team meeting] for the last seven days.
+List: decisions we still owe, work that is late, and customers waiting for us. Link each item to its source.
+Keep it under 200 words. If you can't open a source, say which one at the top.
+If nothing changed, write only: Nothing new this week.
+Give me a draft here. Do not post or send it.
+
+----------
+
+Can I save my way of doing it?
+From the lesson "Use ChatGPT for work"
+
+Name: Client proposal
+Use it when: I ask for a proposal, quote letter or estimate for a client.
+You need: call notes and the current price list. Ask for them if they are missing.
+Steps:
+1. List what the client asked for, in their words.
+2. Match each item to a price. Write PRICE NEEDED if there is none.
+3. Draft one page: what we will do, price, start date, what is not included.
+4. List open questions.
+Never: invent a discount, promise a date I did not give, or send anything.
+Before you finish: add up the prices again and show the sum.
+
+----------
+
+Test a new plugin
+From the lesson "ChatGPT plugins and connected apps"
+
+Find the file called [Price list 2027] and tell me when it was last changed, and by whom if you can see it.
+Don't change, move, share or send anything.
+If you can't find it, tell me which account you searched.
+
+----------
+
+How do I make my own plugin?
+From the lesson "ChatGPT plugins and connected apps"
+
+@plugin-creator Build a private plugin called [name].
+The job: [one sentence, starting with a verb]
+Use it when I ask for: [two or three phrases I really type]
+Steps to follow: [paste your old GPT's instructions]
+Files to use: [name each file and when to use it]
+Apps to use: [app name, or none]
+Always: [format, length, tone]
+Never: [send, delete or change anything without asking me]
+If a fact is missing: ask me. Don't guess.
+Before you finish, show me the plan and three test requests.
+
+----------
+
+Clean a table without losing rows
+From the lesson "ChatGPT with Excel and Google Sheets"
+
+Check this table. Don't change anything yet.
+List, with row numbers: exact repeats, blank cells, dates in different formats, numbers stored as text, and names spelled more than one way.
+Wait for my answer.
+
+After I reply, put the cleaned table on a NEW sheet called Clean. Then give me:
+- rows before and after
+- total of the Amount column before and after
+- a log with row, column, old value, new value and reason
+Never fill a blank with a guess. Write CHECK instead.
+Keep invoice numbers and ZIP codes as text.
+
+----------
+
+How do I ask for a formula?
+From the lesson "ChatGPT with Excel and Google Sheets"
+
+Write one Excel formula.
+Columns: A Invoice, B Customer, C Due date, D Amount, E Paid (Yes or No).
+Headings are in row 1. Data is in rows 2 to 7.
+I want: the total of unpaid invoices.
+For these rows the answer should be: [work it out by hand]
+Explain each part in plain words. Say what happens if a cell is blank or holds text.
+I use: [Excel 2021, Microsoft 365 or Google Sheets]
+
+----------
+
+Six formulas with answers you can check
+From the lesson "ChatGPT with Excel and Google Sheets"
+
+Invoice,Customer,Due,Amount,Paid
+A101,Bell Cafe,2026-12-04,120,Yes
+A102,North Gym,2026-12-10,85.5,No
+A103,Ana's Salon,2026-12-15,240,Yes
+A104,Oak Dental,2026-12-18,1200,No
+A105,Pine Books,2027-01-08,64.25,No
+A106,Bell Cafe,2027-01-12,310,No
+
+----------
+
+Outline first
+From the lesson "Make slides with ChatGPT"
+
+Audience: [who they are and what they already know]
+Decision I want: [the one thing they should do afterwards]
+Time: [minutes to talk]
+Material: use only the attached files.
+
+Write an outline, not slides. For each slide give:
+- a headline that states the point as a full sentence
+- the one fact that proves it, with the file it came from
+- what to show: a chart, a photo, a table or just words
+Write [MISSING] where I have not given you a fact. Do not fill gaps.
+Then name the two slides I could cut.
+
+----------
+
+Then build the slides
+From the lesson "Make slides with ChatGPT"
+
+Build the deck from the outline above.
+- Use the layouts, fonts and colors in the attached template.
+- One idea on each slide, 25 words at most, not counting the headline.
+- Keep all text, tables and charts editable. Do not turn them into pictures.
+- Put the detail in the speaker notes.
+- Do not add slides, numbers or logos I did not give you.
+When you finish, list every slide that needs my eye and why.
+
+----------
+
+Check the facts and layout
+From the lesson "Make slides with ChatGPT"
+
+Act as a careful editor. Do not change anything yet.
+Make a table with one row for each number, date, name and claim in this deck:
+slide, what it says, where it came from, and whether it matches the source.
+Mark anything you cannot trace as NO SOURCE.
+Then list slides where text is cut off, overlaps or is too small to read.
+
+----------
+
+Prepare for hard questions
+From the lesson "Make slides with ChatGPT"
+
+You are the most doubtful person in this audience.
+Read the deck and give me the five hardest questions you would ask.
+For each one, name the slide that caused it and what I should have ready.
+Do not write the answers for me unless the facts are in the deck.
+
+----------
+
+Write a brief it can follow
+From the lesson "ChatGPT deep research"
+
+DECISION
+I need to decide: [one sentence]. I will decide by [date].
+
+ABOUT ME
+[Type of business], [town and state], [size], budget [amount].
+
+ANSWER THESE QUESTIONS
+1. [question]
+2. [question]
+3. [question]
+
+LIMITS
+Place: [where]. Dates: only facts published since [month and year].
+Leave out: [what you already know or don't want].
+
+SOURCES
+Use official pages, original studies and the seller's own pricing page first.
+Use reviews and blogs only for opinions, and label them as opinions.
+
+REPORT
+Start with the answer in five lines.
+Then one table: option, price, what is included, main drawback, source link, date on the source.
+Put a link beside every number.
+If you can't confirm something, write "not found". Don't estimate.
+If two sources disagree, show both.
+End with what would change your answer.
+
+----------
+
+Can I see a brief filled in?
+From the lesson "ChatGPT deep research"
+
+DECISION
+I need to decide: which online booking tool to use for my dog grooming shop. I will decide by January 15.
+
+ABOUT ME
+Dog grooming shop in Dayton, Ohio. Three groomers, about 60 visits a week, budget $75 a month.
+
+ANSWER THESE QUESTIONS
+1. Which tools take a deposit when the customer books?
+2. What does each cost for three staff, including text reminders?
+3. Can I take my customer list with me if I leave?
+
+LIMITS
+Place: must work in the US. Dates: only prices on the seller's page today.
+Leave out: tools made only for vets.
+
+SOURCES
+Use each seller's pricing and help pages for facts.
+Use reviews only for complaints that at least three people make.
+
+REPORT
+Start with your top choice in five lines, then a table of no more than five tools.
+Put a link beside every number. If you can't confirm something, write "not found".
+
+----------
+
+Can ChatGPT show its evidence?
+From the lesson "ChatGPT deep research"
+
+Take these claims from your report:
+1. [paste claim]
+2. [paste claim]
+3. [paste claim]
+
+For each one give me:
+- the page title, the publisher and the date on the page
+- the sentence on that page that supports it, word for word
+- whether that page is the original source or repeats someone else
+- anything you found that disagrees
+
+If the page doesn't support the claim, say so and correct the report.
+
+----------
+
+Check local rivals
+From the lesson "ChatGPT deep research"
+
+I run a [type of business] in [town, state].
+Find up to six businesses within [10] miles that sell [service].
+Make a table: name, website, prices they publish, hours, what reviewers praise, what reviewers complain about, source links.
+Use only public information. If a price isn't published, write "not published". Don't guess.
+Then list three things several customers complain about that I could do better.
+
+----------
+
+Make a one-page website
+From the lesson "ChatGPT Sites"
+
+@Sites Make a one-page website for [business name], a [type of business] in [town].
+
+Purpose: visitors should [call us / ask for a quote / see event details].
+Use only these facts: [hours, prices, address, phone, services].
+If something is missing, write [MISSING]. Don't invent reviews, prices or claims.
+
+Design: easy to read on a phone, large text, our colors are [colors].
+Put the main button near the top and again at the bottom.
+Don't save any visitor data. Use a link that starts an email or a call.
+
+Save a version without deploying it. Then list every fact I should check.
+
+----------
+
+Build a quote calculator
+From the lesson "Codex, the coding side of ChatGPT"
+
+Goal: Make a one-page quote calculator for my business in this folder.
+Context: I am [a house painter]. I charge [$45 an hour], plus [$30 a room for paint]. My minimum job is [$200].
+Constraints: One HTML file. No outside services, sign-ins or tracking. Easy to use on a phone. Ask me before you add anything I did not mention.
+Done when: I can type hours and rooms and see the total. Blank, zero and negative entries show a clear message, not a price. Show me three worked examples so I can check the sums.
+Ask me up to five questions before you start.
+
+----------
+
+What is AGENTS.md?
+From the lesson "Codex, the coding side of ChatGPT"
+
+# About
+A quote calculator for [my painting business]. I am not a programmer.
+
+# Rules
+- Explain every change in one or two plain sentences.
+- Prices live at the top of the file. Never change them unless I ask.
+- Ask before adding a library, service or new file.
+
+# Check before you say it is done
+- 10 hours and 2 rooms must give [$510].
+- An empty box must show a message, not a price.
+
+----------
+
+How do I install it in the terminal?
+From the lesson "Codex, the coding side of ChatGPT"
+
+curl -fsSL https://chatgpt.com/codex/install.sh | sh
+
+----------
+
+Turn it into a patient helper
+From the lesson "Talk to ChatGPT and show it things live"
+
+I'm going to talk to you while I [fix a dripping tap].
+Give me one step at a time. Then wait until I say "next".
+Keep each answer under three sentences.
+If I show you something, first say what you see. If you can't see it clearly, ask me to move closer.
+Never tell me I finished a step unless I say so.
+If a step could be dangerous, stop and tell me who to call.
+
+----------
+
+Turn a recording into notes
+From the lesson "Have ChatGPT watch a video or listen to a recording"
+
+Use only the attached recording.
+1. Sum it up in five lines.
+2. List each decision, with the time it was said.
+3. List each task, who took it and by when. Write "not said" if it wasn't.
+4. List every name, price and date you heard, with the time, so I can check them.
+If you couldn't see or hear a part, say which part.
+
+----------
+
+Can ChatGPT make sound effects or music?
+From the lesson "Have ChatGPT watch a video or listen to a recording"
+
+Make a sound for [a 10-second product clip].
+What it is: [soft rain on a window, then one door closing]
+When: [rain the whole time, door at 6 seconds]
+Mood: [calm]
+No music and no voices.
+
+----------
+
+Order a picture like a pro
+From the lesson "Make and edit pictures"
+
+Make a picture for [where it will be used].
+Subject: [who or what, doing what]
+Place: [where, and the time of day]
+Style: [photo / flat illustration / watercolor / 3D]
+Colors: [two or three]
+Shape: [square / tall 9:16 / wide 16:9]
+Words on it, exactly: "[up to six words]"
+Leave empty space at the [top / left] for a headline.
+Don't add logos, extra text or real people.
+
+----------
+
+Ready-made edit requests
+From the lesson "Make and edit pictures"
+
+1. Remove [the bin on the left]. Keep everything else exactly as it is.
+2. Put this product on a plain white background with a soft shadow. Don't change the product.
+3. Make this photo brighter, as if taken in the morning. Don't change any faces.
+4. Make the background transparent.
+5. Turn this into a wide 16:9 banner. Extend the wall on the right so there is room for text.
+
+----------
+
+Clean a text before you paste it
+From the lesson "Privacy, history and deleting"
+
+Before I paste this into any AI, I have:
+[ ] changed people's names to Person A, Person B
+[ ] removed addresses, phone numbers and emails
+[ ] removed account, card, ID and order numbers
+[ ] removed passwords, codes and keys
+[ ] removed health details about anyone who could be recognized
+[ ] cut everything the question doesn't need
+[ ] checked that my employer or client allows it
+
+----------
+
+Carry a long chat into a new one
+From the lesson "Fix a slow or stuck ChatGPT"
+
+This chat is getting slow, so I'm moving to a new one. Write a handover I can paste there.
+Include: the goal, what we decided, the facts and numbers I gave you, what is done, and the next step.
+Keep my exact words for any rule I set.
+Leave out ideas we dropped. Stay under 300 words.
+
+----------
+
+A message to OpenAI Support
+From the lesson "Fix ChatGPT sign-in and change your password"
+
+I can't sign in to my ChatGPT account.
+Email on the account: [your email]
+How I first signed up: [email and password / Google / Microsoft / Apple / phone]
+What I see: [the exact words on the screen]
+What I tried: [password reset, private window, another device]
+Plan: [Free / Go / Plus / Pro], billed through [OpenAI / Apple / Google Play]
+Last time it worked: [date]
+
+----------
+
+Explain the window I just sent
+From the lesson "The ChatGPT app on your computer"
+
+Look at the window I sent.
+1. Tell me what I am looking at, in two sentences.
+2. If there is an error or a warning, say what it means and the safest first thing to try.
+3. List anything you can't read or that seems cut off.
+Use only what is in the window. If you add something you know from elsewhere, mark it "not from the window".
+
+----------
+
+Can it use my other programs?
+From the lesson "The ChatGPT app on your computer"
+
+@[Notes] In the note called [Trip list], sort the items into three groups: buy, pack, book.
+Keep my words. Don't delete an item.
+Don't open any other app.
+Stop and tell me when you're done.
+
+----------
+
+A safe first job
+From the lesson "Control your computer with ChatGPT Skydive"
+
+Work only in the spreadsheet that is open now. It is a copy.
+Make the top row bold and freeze it. Then make the columns wide enough to read.
+Don't change any numbers or words.
+Don't open other apps, files or websites. Don't save, send or delete anything.
+Tell me what you changed, then stop.

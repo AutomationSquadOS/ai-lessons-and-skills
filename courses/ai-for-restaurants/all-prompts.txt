@@ -1,0 +1,164 @@
+Find my worst hour
+From the lesson "Get started with AI in a restaurant"
+
+I manage a [type] restaurant with [number] seats and [number] staff. I'll tell you what I did outside of service this week.
+
+[list or talk]
+
+1. Group it: writing, numbers, people, ordering, fixing
+2. Pick the three where a first draft would save me the most time
+3. For each, tell me what facts you'd need from me
+4. Put anything on a separate list if it touches allergens, food safety, pay, tips, hiring or someone's health. Those stay with me
+
+Short lines. I'm reading this standing up.
+
+----------
+
+Write a shift note the team reads
+From the lesson "Get started with AI in a restaurant"
+
+Turn this into a pre-shift note I can read out in 60 seconds.
+Today: [covers booked, big tables]. Out of stock: [list]. Specials: [dish and what's in it]. One thing to do better: [one line]. One thing we did well: [one line]
+Keep the ingredient list exactly as I typed it. No pep talk.
+
+----------
+
+Train the team to say "let me check"
+From the lesson "Allergens, food safety and private info"
+
+Write six short role plays to train servers on allergy questions. We're a [type] restaurant.
+
+Each one: what the guest says, then what a good server does.
+Include: a guest who says "just a little is fine", a parent ordering for a child, a phone order, a delivery app note, a guest who asks after the food arrives, and a guest having a reaction.
+
+Rules:
+- The server never guesses and never uses AI or memory. They check the chart and ask the kitchen
+- For a reaction: call 911 right away and get the manager. No other medical advice
+- Never say a dish is "allergy free" or "safe"
+- Don't name ingredients in our dishes. You don't know them
+
+----------
+
+Three honest menu lines
+From the lesson "Menu lines that sell the dish"
+
+Write menu descriptions. We're a [type] restaurant, and our tone is [such as plain and a little funny].
+
+Dish 1: [name]. How it's made: [facts]. Texture and taste: [words from the chef]
+Dish 2: [same]
+Dish 3: [same]
+
+For each:
+- 12 to 20 words. Start with the main ingredient or the method
+- One detail a guest couldn't guess
+- No "delicious", "mouthwatering", "artisanal", "elevated", "succulent" or "to perfection"
+- Use only my facts. Don't add ingredients, places or "house-made"
+- Don't write anything about allergens or health
+
+Then list every word that makes a claim, such as local, fresh, wild or organic, so I can check it's true.
+
+----------
+
+Translate the menu
+From the lesson "Menu lines that sell the dish"
+
+Translate these menu lines into [language] the way a restaurant there would write them.
+Keep dish names people know. Explain a dish in a few words if there's no match.
+Then list any food word that could be mistaken for a different ingredient, so a fluent speaker can check it.
+
+[paste]
+
+----------
+
+Find the cost I missed
+From the lesson "Price a dish from what it costs"
+
+Here's how I costed a dish. Check my thinking. Don't look up prices.
+
+Dish: [name]. Portions from one batch: [number]
+Ingredients with amount and what I paid: [list]
+Menu price: [price]
+
+1. Show the math for the cost of one plate. Watch the units, such as pounds and ounces.
+2. List things people forget in a dish like this: trim, oil, garnish, sides, sauce cups, packaging, delivery fees.
+3. Show the price and what I keep per plate at 28%, 32% and 36% food cost.
+4. Suggest three ways to lower the cost that a guest wouldn't mind, and one they would.
+
+If an amount is missing, ask. Don't guess.
+
+----------
+
+Which dishes should I push?
+From the lesson "Price a dish from what it costs"
+
+Sort my menu into four groups using this table: dish, sold last month, dollars left per plate.
+[paste]
+Groups: sells a lot and earns a lot, sells a lot and earns little, sells little and earns a lot, neither. Split at the middle dish for each.
+For each group give me one thing to try. Show how you split them. Don't invent numbers.
+
+----------
+
+Draft next week's schedule
+From the lesson "Schedules and station guides"
+
+Draft a weekly schedule for a restaurant. Use only what I give you.
+
+Open: [days and hours]. Busy times: [list]
+Needed for each shift, by role: [list]
+People: [Server A can work ..., Cook B can work ...]
+Rules: [most hours each, days off, who can close, who's in training]
+
+1. Make a table by day and shift
+2. List every gap instead of filling it with someone who can't work
+3. List anyone with a close followed by an open, more than [5] days in a row, or all the worst shifts
+4. Total the hours for each person and show the adding up
+
+Don't assume why someone can't work, and don't rank people. Don't tell me it's legal. I'll check that.
+
+----------
+
+Write a one-page station guide
+From the lesson "Schedules and station guides"
+
+Turn this explanation into a one-page guide for the [grill / host stand / bar] station.
+Sections: before we open, during service, closing, the three mistakes new people make, who to ask.
+Short lines, checkboxes, no jargon. Under 300 words.
+Write [CHECK] beside any temperature, time, chemical or allergen. I'll fill those in from our food safety plan.
+
+[paste or speak]
+
+----------
+
+Write a job ad that gets replies
+From the lesson "Schedules and station guides"
+
+Write a job ad for a [role] at a [type] restaurant. Under 150 words.
+Pay: [range, and how tips work]. Shifts: [list]. What the work is really like: [honest line]. What we give: [meals, days off]
+No "rockstar", "family", "young", "energetic" or "must have no commitments". Say how to apply in one step.
+
+----------
+
+What are guests really saying?
+From the lesson "Reviews and posts"
+
+Here are [number] reviews of my restaurant from the last month.
+
+[paste]
+
+1. List the themes, most common first. For each: how many reviews mention it, and two exact quotes
+2. Split them into food, service, waiting, price, room
+3. Name one thing that's cheap to fix and keeps coming up
+4. List anything about someone getting sick, an allergy or a staff member's behavior. Put it at the top. I'll handle those myself today
+5. Tell me what guests love, in their own words, so I can use the idea in a post
+
+Count carefully and show which review numbers you counted. Don't soften it.
+
+----------
+
+A week of posts in ten minutes
+From the lesson "Reviews and posts"
+
+Help me plan five posts for a [type] restaurant this week. Ask me these five questions first, one at a time:
+What's new? What nearly went wrong? Who made something good? What did a guest say? What sells out?
+Then write one short post from each answer, under 50 words, in the way I talk. Say what photo to take with a phone.
+No hashtags, no hype, nothing I didn't tell you.

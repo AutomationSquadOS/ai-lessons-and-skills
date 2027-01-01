@@ -1,0 +1,10 @@
+HAND-OFF
+From / to: [bot] to [bot]
+Goal: [one sentence]
+File: /workspace/team/[folder]/[file name]
+Done: [what is finished]
+Missing or unsure: [list, or "nothing"]
+Your step: [one action]
+Finished when: [how we can tell]
+Needs the owner's yes for: [send, publish, buy, delete]
+Reply only if you are blocked.

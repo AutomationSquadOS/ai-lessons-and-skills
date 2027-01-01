@@ -1,0 +1,189 @@
+What did we forget?
+From the lesson "Get started with AI as a project manager"
+
+Look for gaps in my project plan. Don't rewrite it.
+
+Goal: [what will be true when it's done]
+End date, and why that date: [date, reason]
+Who's on it: [roles, and how much time each has]
+The plan so far: [paste the task list]
+
+1. List tasks that projects like this usually need and that I don't have. Look at approvals, testing, training, handover, data clean-up and holidays.
+2. List tasks that can't start until something else is done, where I haven't said so.
+3. List words in my goal that two people could read differently.
+4. Ask me the five questions whose answers would change the plan most.
+
+Mark each item as "almost always needed" or "depends". Don't guess how long things take.
+
+----------
+
+Ask what's allowed on this project
+From the lesson "What to keep out of AI"
+
+Hi [name],
+
+Before I use AI on [project], I'd like to agree on what's okay:
+
+1. Which AI tools are approved here?
+2. Does our contract with the client say anything about AI or confidential information?
+3. Can I use one for meeting notes? For status reports? For the budget?
+4. If we use an AI notetaker, who tells the people in the meeting?
+5. Where should AI-made drafts be saved?
+
+Until I hear back, I'll only use generic examples.
+
+Thank you,
+[your name]
+
+----------
+
+A first plan to argue with
+From the lesson "Turn a goal into a plan"
+
+Draft a first project plan for my team to correct.
+
+Done means: [one checkable sentence]
+Not included: [what we won't do]
+Team: [roles and days a week for each]
+Fixed dates: [list]
+Things we wait on others for: [list]
+
+1. Break it into 4 to 7 results, not phases. Each is something you could show someone.
+2. Under each, 3 to 6 tasks. Each task starts with a verb and has one role as owner.
+3. For each task, say what has to be finished first.
+4. Mark the chain of tasks that decides the end date, as you see it. I'll check.
+5. List the three places where I'm most likely to be wrong.
+
+Don't give durations. My team will do that. Show it as a table I can paste into a spreadsheet.
+
+----------
+
+Write a one-page brief first
+From the lesson "Turn a goal into a plan"
+
+Help me write a one-page project brief. Ask me one question at a time, eight at most, then write it.
+Sections: why now, what done looks like, what we won't do, who decides, what it costs in people's time, the biggest risk.
+Under 300 words. If my answer is vague, ask again. Mark anything I didn't answer as [OPEN].
+
+----------
+
+Break work down for a software team
+From the lesson "Turn a goal into a plan"
+
+Split this feature into small pieces of work that could each be finished in one to three days.
+Feature: [describe it, no client names]
+For each: what the user can do afterward, how we'd check it works, and what it depends on.
+Put the piece that teaches us the most first. Don't estimate the size.
+
+----------
+
+Better questions about time
+From the lesson "Estimates with a range"
+
+I'm about to ask a [role] how long some tasks will take. Don't estimate for them.
+
+Tasks: [list]
+
+For each task, give me:
+1. One question that brings out what could make it slow
+2. One question about what has to be true for the best case
+3. A question to check we mean the same thing by "done"
+
+Then give me one line I can say if they answer with a single number, and one line if they seem nervous about giving a worst case.
+Keep it friendly. This isn't a trap.
+
+----------
+
+Explain it to a sponsor who wants one date
+From the lesson "Estimates with a range"
+
+Help me explain a range to a sponsor who wants one date.
+Range: [18 to 25 working days]. Main reason for the far end: [such as waiting on permits]. What would shorten it: [list]
+Write what I'd say in 45 seconds. Plain, calm, no jargon.
+Then give me an answer for "just tell me it'll be the 14th".
+
+----------
+
+A status report with the truth on top
+From the lesson "Status reports and risks"
+
+Write a weekly status report from my notes. Under 150 words.
+
+Color, chosen by me: [green / yellow / red]
+Why: [one line]
+
+Order:
+1. One sentence: where we are and whether the date still holds
+2. What got finished, as results
+3. What's stuck, and what we're doing about it
+4. What I need, from which role, by when
+5. What's next
+
+Rules:
+- Only my facts. Don't soften bad news or add good news
+- No "on track" unless I said so
+- No "good progress", "working closely" or "moving forward"
+- If my notes don't match my color, tell me before you write
+
+Notes:
+[paste]
+
+----------
+
+Find risks we haven't thought of
+From the lesson "Status reports and risks"
+
+It's [end date] and our project failed. Here's what it was: [goal, team by role, fixed dates, what we depend on].
+Write eight different short stories of what went wrong. Make them specific to this project. Include two that are nobody's fault and one we'd be embarrassed about.
+For each: the first sign we'd have seen, and a cheap thing we could do this week.
+Then let me pick five. Don't score them.
+
+----------
+
+Tell a sponsor it will be late
+From the lesson "Status reports and risks"
+
+Help me tell my sponsor that [project] will be late. Leave names out.
+New date: [date]. Why, in one honest line: [reason]. What we've done: [list]. Their choices: [such as less scope, more people, later date]
+Write what I'd say in the first 30 seconds of the call. Then a follow-up note under 120 words with the choices and what each one costs.
+No excuses, no blame, no "unfortunately".
+
+----------
+
+Notes to decisions and actions
+From the lesson "Meetings that end with owners"
+
+Turn these meeting notes into a summary people will act on.
+
+1. Decisions: one line each, and who made it
+2. Actions: what, who, by when. Start each with a verb
+3. Open questions, and who can answer them
+4. Anything that sounded agreed but wasn't clearly decided
+
+Rules:
+- Only what's in the notes
+- If an action has no owner or date, write [WHO?] or [WHEN?]. Never fill it in
+- Leave out who argued with whom, jokes and side talk
+- Under 200 words
+
+Notes:
+[paste]
+
+----------
+
+Plan the meeting
+From the lesson "Meetings that end with owners"
+
+Plan a [30]-minute meeting. The decision we need: [one line].
+Who's coming, by role: [list]. What they disagree about: [one line]
+Give me an agenda with minutes that add up, what people should read first (two minutes at most), an opening line, and a fallback if we can't decide.
+If this should be an email instead, say so and write the email.
+
+----------
+
+Follow up without nagging
+From the lesson "Meetings that end with owners"
+
+Write a message to a teammate whose task is [number] days late. No names.
+The task: [one line]. What's waiting on it: [one line].
+Under 50 words. Assume something got in the way. Ask what they need, and give two choices: a new date, or handing it over.

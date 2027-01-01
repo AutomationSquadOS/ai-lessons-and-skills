@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI for software developers prompt pack</title>
+<style>
+body{margin:0;background:#faf9f4;color:#171714;font:500 17px/1.55 "DM Sans",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:44px 20px 70px}
+h1{font-size:2.5rem;line-height:1.1;letter-spacing:-.05em;margin:0 0 12px}
+h2{font-size:1.5rem;letter-spacing:-.04em;margin:52px 0 0}
+a{color:#a9390e}
+article{background:#fff;border:1.6px solid #171714;border-radius:18px;box-shadow:3px 4px 0 #171714;padding:20px 22px;margin-top:20px}
+article>div{display:flex;gap:16px;justify-content:space-between;align-items:center}
+h3{margin:0;font-size:1.12rem;letter-spacing:-.02em}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:14px 0 0}
+button{font:inherit;font-weight:700;background:#ff6029;color:#100f0c;border:0;border-radius:50px;min-height:44px;padding:8px 20px;cursor:pointer;flex:none}
+button:focus-visible,a:focus-visible{outline:3px solid #315aa9;outline-offset:4px}
+@media print{button{display:none}article{box-shadow:none;break-inside:avoid}}
+</style></head><body><main>
+<h1>AI for software developers prompt pack</h1>
+<p>12 prompts from the free course at <a href="https://automationsquad.ai/learn/ai-for-developers/">automationsquad.ai</a>. Press Copy, fill in anything in [brackets], and paste it into your AI.</p>
+<h2>Get started with AI coding</h2>
+<article><div><h3>Explain this code back to me</h3><button type="button">Copy</button></div><pre>Explain this file to a developer who joined today. Don't change anything. [paste or name the file]
+
+1. What it's for, in one line
+2. What calls it, and what it calls. If you can't see that, say so
+3. The path of one normal request, step by step
+4. Three things that would surprise a newcomer, with line numbers
+5. What happens with empty input, a timeout, or two calls at once
+6. What you're guessing about, and which file would settle it
+
+No praise and no rewrite.</pre></article>
+<article><div><h3>How do I learn without letting it do everything?</h3><button type="button">Copy</button></div><pre>I'm learning [topic] by building [thing]. Act as a patient senior developer.
+Don't write code for me. When I'm stuck, ask what I expected and what happened. Then give the smallest hint. After three hints, show an example that isn't my problem.
+Here's where I am: [paste]</pre></article>
+<h2>Keep secrets out</h2>
+<article><div><h3>Give me a safe example instead</h3><button type="button">Copy</button></div><pre>I need help with a [log / config / payload] that I can't share. Build a fake one with the same shape so we can work on that.
+
+Format: [such as JSON lines]
+Fields: [name, type, what it looks like]
+What goes wrong: [the error, with hosts and IDs taken out]
+
+Make 10 records. Use example.com, names like user_1, and keys that say FAKE.
+Include one record that would trigger my problem, and tell me which.
+
+Then show how to pull the same fields from my real file on my own machine, and hide anything that looks like a key, a token, an email or a card number.</pre></article>
+<h2>Brief it like a new teammate</h2>
+<article><div><h3>Plan it before you code it</h3><button type="button">Copy</button></div><pre>Plan this change. Don't write code yet.
+
+Goal: [what a user can do afterward]
+Done means: [two or three things I can see or test]
+Don't touch: [files, public API, database]
+Use what we have: [framework, test tool]. No new packages without asking
+Run this to check: [test command]
+
+Give me:
+1. The files you'd change and why, smallest set first
+2. The two riskiest assumptions, and how to check each one
+3. The tests you'd write first, by name
+4. What you'd leave out of this change
+
+Ask me up to three questions if the answer changes the plan. Stop there and wait.</pre></article>
+<article><div><h3>Turn a vague ticket into a clear one</h3><button type="button">Copy</button></div><pre>This ticket is vague. [paste, no customer details]
+Write the questions a careful developer would ask before starting, most important first. For each, give your best guess and what changes if it's wrong.
+Then rewrite the ticket: who it's for, what happens now, what should happen, three examples with real-looking values, and what's not included.</pre></article>
+<h2>Debug with a second pair of eyes</h2>
+<article><div><h3>List the suspects</h3><button type="button">Copy</button></div><pre>Help me find the cause of a bug. Don't suggest a fix yet.
+
+Expected: [what]
+Happened: [what, with the full error]
+How to make it happen: [steps]
+What changed recently: [commit, version, config, data]
+Already ruled out: [list]
+Code: [paste the part, or name the files]
+
+1. List up to five possible causes, most likely first. Point to the line or fact behind each one
+2. For each, one quick test that would prove it wrong
+3. Which single test should I run first, because it splits the list best?
+4. What else would I need to show you?
+
+I'll come back with results. If my story doesn't fit the error, say so.</pre></article>
+<article><div><h3>It only breaks in production</h3><button type="button">Copy</button></div><pre>This works on my machine and fails in production. Error: [cleaned]. Differences I know of: [versions, traffic, data size, settings, region]
+List what usually differs between the two and could cause this error. For each, a check that only reads and changes nothing.
+Then write one log line I could add that would tell the top two apart, with no personal data in it.</pre></article>
+<article><div><h3>Write up what happened</h3><button type="button">Copy</button></div><pre>Turn these notes into a short incident write-up. [paste, no customer names]
+What users saw, when it started and ended, the cause, how we found it, what we fixed, what we'll do next with an owner for each.
+No blame, no names of people, no guesses. Mark gaps as [unknown]. One page.</pre></article>
+<h2>Tests that can fail</h2>
+<article><div><h3>Tests from the rules, not the code</h3><button type="button">Copy</button></div><pre>Write tests for a function from its rules. I'm not showing you the code on purpose.
+
+Name and inputs: [signature]
+Rules: [plain sentences]
+Test tool: [such as pytest or Vitest]
+
+First, a table of cases: input, expected result, and which rule it checks. Include:
+- Both sides of every limit, and the limit itself
+- Empty, missing, huge and wrong type
+- Two rules that apply at once
+
+Mark any case where my rules don't say what should happen. Don't guess.
+
+Wait for my OK. Then write the tests, one idea in each, named so a failure explains itself. No mocks unless I ask.</pre></article>
+<article><div><h3>Add tests to old code nobody understands</h3><button type="button">Copy</button></div><pre>This code has no tests, and I need to change it. [paste]
+Write tests that record what it does today, odd parts included. Don't fix anything.
+Label each one "intended" or "looks like a bug, check". List inputs you couldn't cover and why.</pre></article>
+<h2>Review AI code before you merge</h2>
+<article><div><h3>Review this like you'll be on call</h3><button type="button">Copy</button></div><pre>Review this diff. You didn't write it, and you'll be on call for it tonight.
+
+Goal: [one line]
+Diff: [paste, no secrets]
+
+Only report problems you can point to. For each: the line, what input or timing breaks it, what the user would see, and how sure you are.
+
+Check in this order:
+1. Can someone see or change data that isn't theirs?
+2. Does outside input reach a query, a command, a page or a file path?
+3. New packages: name each one so I can look it up
+4. Errors that vanish, retries with no limit, work that could run twice
+5. Anything changed that the goal didn't ask for
+6. Tests that would still pass if the feature were broken
+
+Skip style. If you find nothing, say what you couldn't check.</pre></article>
+<article><div><h3>Write a pull request people will read</h3><button type="button">Copy</button></div><pre>Write a pull request description. Goal: [one line]. What I did: [notes]. How I tested it: [what I really ran]
+Why first, then what changed in three bullets, how to try it, what could go wrong, and how to undo it.
+Say where you'd like extra eyes. Don't claim a test I didn't list. Under 200 words.</pre></article>
+<p>This course was written with AI help, using Claude, which Anthropic makes. Anthropic also makes Claude Code, so weigh our links to it with that in mind. The facts come from Stack Overflow, Veracode, GitGuardian, GitHub, Anthropic and the sources listed at the end of each lesson. The prompts and examples are ours. Where a lesson says "A real run by Claude", Claude ran its prompt once on the date shown. The other prompts have not been run. Your company's security rules win. Facts checked December 29, 2026.</p>
+</main><script>
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const pre = b.closest("article").querySelector("pre");
+  try { await navigator.clipboard.writeText(pre.textContent); b.textContent = "Copied"; }
+  catch { getSelection().selectAllChildren(pre); b.textContent = "Selected"; }
+  setTimeout(() => { b.textContent = "Copy"; }, 1800);
+});
+</script></body></html>

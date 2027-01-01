@@ -1,0 +1,271 @@
+A request that works for most jobs
+From the lesson "Getting started with Gemini"
+
+I run a [type of business] with [number] staff.
+I need [the thing you want] for [who will read it].
+Use only the facts below. Put [blank] where something is missing.
+Keep it under [number] words, in plain English.
+First ask me up to three questions if anything is unclear.
+
+Facts:
+[paste them here]
+
+----------
+
+How do I use Deep Research?
+From the lesson "Getting started with Gemini"
+
+Research [topic] for a [type of business] in [place].
+Use sources from the last 12 months. Prefer official sites and the makers' own pages.
+Give me a one-paragraph answer first, then a table of options with price, limits and link.
+List what you could not confirm. Do not fill gaps with guesses.
+
+----------
+
+Work out what you really need
+From the lesson "Gemini plans and limits"
+
+Help me decide whether to pay for a Google AI plan.
+What I do each week: [list your jobs]
+Where I want help: [Gmail / Docs / Sheets / Meet / the Gemini app]
+Account type: [personal or work]
+Country: [country]
+Use Google Search and open Google's own pricing and help pages. Give the link for each fact.
+Tell me the cheapest option that covers my list, and which jobs I can already do for free.
+If a page doesn't say, write "not stated".
+
+----------
+
+Practice a hard conversation out loud
+From the lesson "Gemini on your phone, and Gemini Live"
+
+I want to practice a conversation out loud.
+You play [a customer who wants a refund after 60 days]. I am [the shop owner].
+My rule is: [refunds up to 30 days, store credit after that].
+Stay in the role and keep each answer under three sentences. Push back twice.
+When I say "stop the practice", tell me the one thing I did well and the one sentence I should change.
+
+----------
+
+Ask your inbox what you owe
+From the lesson "Gemini in Gmail, Docs, Sheets and Chrome"
+
+Look in my Gmail for messages from [name or company] in the last [30] days.
+List what they asked for, any dates, and anything I still owe them.
+Give the date and subject line of each email you used.
+Do not send, change or delete anything.
+
+----------
+
+Can Chrome repeat a job for me?
+From the lesson "Gemini in Gmail, Docs, Sheets and Chrome"
+
+Help me make a skill called "Compare these".
+When I run it, look at the tabs I added and make one table:
+name, price with delivery, return rule, and one drawback.
+Use only what the pages say. If something is missing, write "not shown".
+My budget is [amount]. Mark anything over it.
+Don't add anything to a cart.
+
+----------
+
+A short Monday list for your town and trade
+From the lesson "Schedule a prompt in Gemini"
+
+Every Monday at 7 am, send me a short list for my [bakery] in [town].
+1. The weather for each day this week, and one thing it changes for me.
+2. Local events this week that could bring people in, with a date and a link.
+3. One idea for a sign or a post, based on 1 and 2.
+Keep it under 150 words. If you find no events, say "none found". Don't fill the gap.
+
+----------
+
+Can it use my Gmail and Calendar?
+From the lesson "Schedule a prompt in Gemini"
+
+Every weekday at 6 am, look at my Google Calendar for today.
+List each event with the time and place.
+Point out two that overlap, or less than 20 minutes to get from one to the next.
+Then name the one thing I should prepare first.
+Read only. Don't change, accept or cancel anything.
+
+----------
+
+What makes a schedule worth keeping?
+From the lesson "Schedule a prompt in Gemini"
+
+Every Friday at 3 pm, ask me these three questions, one at a time:
+1. What did I finish this week?
+2. What did I promise someone and not do yet?
+3. What is the first job on Monday?
+After I answer, write my Monday list in five lines or fewer.
+
+----------
+
+Turn a job you repeat into a skill
+From the lesson "Gemini skills, the new Gems"
+
+Create a skill for a job I repeat: [answering online reviews].
+Ask me up to four questions first, one at a time.
+Then write the skill with:
+- a name that starts with a verb, in lowercase with hyphens
+- a description that says what it does and starts its second sentence with "Use when"
+- the steps, in under 200 words
+- a "common mistakes" list
+- what to do when a fact is missing: stop and ask me, never guess
+
+Here is one good result to learn from:
+[paste it here]
+
+----------
+
+What makes a good one?
+From the lesson "Gemini skills, the new Gems"
+
+Read my skill below and make it better.
+Cut anything you would do well without being told.
+Mark each rule that is vague and suggest a sharper one.
+Write three test requests: one normal, one with a missing fact, and one where the skill should NOT be used.
+Show me the changes before you save anything.
+
+[paste the skill here]
+
+----------
+
+Rules for your notebook
+From the lesson "How to use NotebookLM, now Gemini Notebook"
+
+Answer only from the sources in this notebook. Do not search the web.
+Give a citation for every fact.
+If the sources do not say, reply "Not in the sources" and tell me what document would help.
+If two sources disagree, show both, with their dates.
+Use plain words and short answers.
+
+----------
+
+How do I make a podcast from my files?
+From the lesson "How to use NotebookLM, now Gemini Notebook"
+
+Make this for [new staff / a client / me].
+Cover only these three points: [one], [two], [three].
+Explain any trade term the first time.
+Say when the sources disagree or leave something out.
+Skip small talk and jokes. End with the one thing to do next.
+
+----------
+
+Find the gaps in a staff handbook
+From the lesson "How to use NotebookLM, now Gemini Notebook"
+
+List ten questions a new employee would ask that these documents do not answer.
+Then list any two rules that contradict each other, with a citation for each.
+
+----------
+
+Get a one-page brief before a client call
+From the lesson "How to use NotebookLM, now Gemini Notebook"
+
+From these files only, give me a one-page brief before my call with this client.
+What we agreed, with dates. What we still owe them. What they still owe us.
+Any open question or complaint. Cite the document for each line.
+
+----------
+
+Build a price calculator
+From the lesson "Google AI Studio"
+
+Build a one-page web app that prices interior painting jobs for my staff.
+Inputs: room length, width and height in feet, number of doors,
+and one or two coats.
+Rates I can edit at the top: price per square foot per coat, price per door,
+and minimum job price. Start with 1.00, 40 and 250 as placeholders.
+Wall area = 2 x (length + width) x height. Ignore openings.
+Show every step of the sum, then the total.
+If a size is blank, zero or negative, show a plain message and no total.
+Zero doors is allowed.
+Add a button that copies the quote as text.
+Must work on a phone. Do not use the Gemini API. Do not store any data.
+Before you build, list anything unclear and ask me.
+
+----------
+
+How do I compare models?
+From the lesson "Google AI Studio"
+
+You help the office of a [type of business] in [town].
+Your job: turn a customer's message into a short job summary.
+Use only facts in the message. If something is missing, write "ask".
+Never give a price, a date or a promise.
+Answer in this order:
+1. What they want, in one sentence
+2. Address or area
+3. When they want it
+4. Up to three questions to ask them
+Keep it under 100 words. Use plain English.
+
+----------
+
+A first job that is easy to check
+From the lesson "Google Antigravity, the free agent"
+
+Make me a one-page moving checklist as a web page I can open on my phone.
+I'm moving from [town] to [town] on [date].
+Group the tasks by week, with a box to tick for each one.
+Put anything with a deadline at the top.
+Before you build it, show me your plan and wait for my OK.
+When it's done, open the page yourself, click every box, fix what doesn't work, and tell me what you couldn't check.
+
+----------
+
+A first game that stays small
+From the lesson "Make a game by describing it"
+
+Make a small game that works on a phone and a computer.
+Idea: [I run a coffee cart. Cups slide along the counter and I tap each one before it falls off.]
+The player does one thing: [tap].
+You score by: [1 point for each cup].
+You lose when: [3 cups fall].
+It gets harder by: [speeding up every 10 points].
+Look: [warm colors, simple shapes, no real brands].
+Show the score, a start button and a play again button.
+Explain the rules in one short sentence on the first screen.
+Before you build, tell me your plan in five lines and ask me anything unclear.
+
+----------
+
+It works, but it looks flat. What do I ask for?
+From the lesson "Make a game by describing it"
+
+Keep the rules, controls, speed and score exactly as they are. Change only the look.
+Add [soft shadows under every object] and [fog that matches the sky color].
+It still has to run smoothly on an ordinary phone. If an effect slows it down, make it weaker or leave it out, and tell me.
+Give me a switch that turns the new effects off, so I can compare.
+
+----------
+
+Can the AI test the game for me?
+From the lesson "Make a game by describing it"
+
+Before you hand this over, test it.
+Play one round that should win and one that should lose.
+Also try: tapping very fast, doing nothing, and pressing play again.
+Fix the worst problem you find and test that part again.
+Then tell me what you tried, what broke, and whether you really ran the game or only read the code.
+
+----------
+
+Ask your admin to switch it off
+From the lesson "How to turn off Gemini"
+
+Hi [name],
+
+I'd like Gemini switched off for my account in [Gmail / Docs / Drive / Meet / Chrome].
+Reason: [one sentence]
+
+Could you tell me:
+1. Can you turn it off for one person, or only for everyone?
+2. If it stays on, which of my files and emails can it read?
+3. How long are Gemini chats kept, and who can see them?
+
+Thanks,
+[your name]

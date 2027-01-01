@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI for scientists and researchers prompt pack</title>
+<style>
+body{margin:0;background:#faf9f4;color:#171714;font:500 17px/1.55 "DM Sans",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:44px 20px 70px}
+h1{font-size:2.5rem;line-height:1.1;letter-spacing:-.05em;margin:0 0 12px}
+h2{font-size:1.5rem;letter-spacing:-.04em;margin:52px 0 0}
+a{color:#a9390e}
+article{background:#fff;border:1.6px solid #171714;border-radius:18px;box-shadow:3px 4px 0 #171714;padding:20px 22px;margin-top:20px}
+article>div{display:flex;gap:16px;justify-content:space-between;align-items:center}
+h3{margin:0;font-size:1.12rem;letter-spacing:-.02em}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:14px 0 0}
+button{font:inherit;font-weight:700;background:#ff6029;color:#100f0c;border:0;border-radius:50px;min-height:44px;padding:8px 20px;cursor:pointer;flex:none}
+button:focus-visible,a:focus-visible{outline:3px solid #315aa9;outline-offset:4px}
+@media print{button{display:none}article{box-shadow:none;break-inside:avoid}}
+</style></head><body><main>
+<h1>AI for scientists and researchers prompt pack</h1>
+<p>11 prompts from the free course at <a href="https://automationsquad.ai/learn/ai-for-researchers/">automationsquad.ai</a>. Press Copy, fill in anything in [brackets], and paste it into your AI.</p>
+<h2>Get started with AI in research</h2>
+<article><div><h3>Test it on a paper you know</h3><button type="button">Copy</button></div><pre>Read the attached paper. Answer only from the paper. For every answer, quote the sentence you used and give the page.
+
+1. What exactly was measured, in what, and how many times?
+2. What's the main result, with the number and its uncertainty?
+3. What did the authors NOT test that a reader might assume they did?
+4. Which claim in the discussion goes further than the results?
+5. What's in the figures that isn't in the text?
+
+If the paper doesn't say, write "not stated". Don't fill gaps from what you know about the field.</pre></article>
+<h2>What to keep out of AI</h2>
+<article><div><h3>Make a fake version of my data</h3><button type="button">Copy</button></div><pre>Write a [Python / R] script that makes a fake data set with the same shape as mine. Don't ask for my real data.
+
+Columns: [name, type, units, rough range]
+Rows: [number]. Groups: [such as control and treated]
+Structure: [such as three repeats per animal, or visits per person]
+
+Build in:
+- A real difference between groups in [column], of a size I can set at the top
+- 5% missing values in [column]
+- One impossible value and one duplicate
+
+Set the random seed. Print a summary, and list the problems you planted, so I can check that my analysis finds them.</pre></article>
+<h2>Check every reference</h2>
+<article><div><h3>Does this paper support my sentence?</h3><button type="button">Copy</button></div><pre>I'm citing the attached paper for this sentence:
+"[your sentence]"
+
+1. Quote the exact lines in the paper that support it, with the page. If there are none, say "no support found".
+2. Does my sentence go further than the paper? Compare who or what was studied, the size of the effect, and cause against link.
+3. Did this paper find it, or is it citing someone else? If it's citing, give that reference as printed.
+4. Rewrite my sentence so it says exactly what the paper shows.
+
+Use only the attached paper.</pre></article>
+<h2>Read more papers, better</h2>
+<article><div><h3>Is this paper worth my hour?</h3><button type="button">Copy</button></div><pre>My question: [one line]
+
+Read the attached paper with only that question in mind.
+
+1. Does it answer my question? Yes, partly or no, then one line why.
+2. The number that matters most to me, with its uncertainty, and the page.
+3. What was studied: how many, which kind, how long, compared with what.
+4. The three weakest points in the methods for MY question. Quote the text that shows each one.
+5. Which two sections or figures I should read myself.
+
+Write "not stated" when it isn't there. Don't soften the weak points, and don't add facts from outside the paper.</pre></article>
+<article><div><h3>Compare several studies in one table</h3><button type="button">Copy</button></div><pre>Make a table from the attached published papers. One row each.
+Columns: first author and year, what was studied and how many, comparison, how the outcome was measured, main result with uncertainty, funding, and the page for each number.
+Write "not stated" for gaps. Below the table, list where the studies disagree, and one difference in method that could explain it. Don't average the results.</pre></article>
+<article><div><h3>Explain a method I've never used</h3><button type="button">Copy</button></div><pre>Explain [method] to a researcher in [my field] who's never used it.
+What it measures, what it can't tell you, what the raw output looks like, the two mistakes that make results look better than they are, and three questions to ask someone who runs it.
+Under 250 words. If labs do it in different ways, say so.</pre></article>
+<h2>Analysis code you can trust</h2>
+<article><div><h3>Write my analysis, with checks</h3><button type="button">Copy</button></div><pre>Write [Python / R] code for this analysis plan. Don't change the plan. If you think a step is wrong, say so first and wait.
+
+Question: [one line]
+Columns: [names, types, units]
+What counts as one independent sample: [such as the animal, not the cell]
+Test: [your choice and why]
+Exclusions, decided in advance: [list]
+
+The code must:
+- Print the row count after every filter or join
+- Stop with a clear message if a value is impossible
+- Report the effect size and its interval, not only a p-value
+- Set a seed and list package versions
+
+Then write a test that makes data with a known effect and checks that the code finds it. Explain any default setting that could change the result.</pre></article>
+<article><div><h3>Understand code someone left behind</h3><button type="button">Copy</button></div><pre>Explain this analysis script to someone who's taking it over. [paste code, with no data, passwords or file paths that name people]
+Go block by block: what goes in, what comes out, what gets dropped or changed on the way.
+Then list anything that would silently change results: fixed numbers, order of steps, missing values, rounding. Don't rewrite it yet.</pre></article>
+<h2>Write clearly and say you used AI</h2>
+<article><div><h3>Edit it, don't write it</h3><button type="button">Copy</button></div><pre>Edit this paragraph from my paper for clarity. Readers: [who]. I'm the author, so don't change any claim.
+
+[paste]
+
+Show a table: my sentence, your edit, why.
+
+Rules:
+- Keep every number, unit, name and hedge. If I wrote "may", keep "may"
+- Shorter sentences, active voice, the same term for the same thing each time
+- Don't add citations, facts or reasons
+- Don't add "novel", "robust", "crucial", "notably" or "delve"
+
+Then list, without fixing: any claim that needs a reference, and any sentence a reviewer would push back on.</pre></article>
+<article><div><h3>A plain-language summary</h3><button type="button">Copy</button></div><pre>Turn this published abstract into 150 words for someone who left school at 16. [paste]
+Say what we wanted to know, what we did, what we found, and what we still don't know.
+No jargon and no "breakthrough". Don't make it sound more certain than the abstract. Don't tell anyone to change their treatment or habits.</pre></article>
+<article><div><h3>Answer a tough reviewer</h3><button type="button">Copy</button></div><pre>Help me answer a reviewer's point. In my words, they said: [point]. What we did or can do: [facts]
+Write a reply that thanks them once, says exactly what we changed and where, and gives a calm reason if we disagree.
+Don't invent an analysis we didn't run. Under 150 words.</pre></article>
+<p>This course was written with AI help, using Claude, which Anthropic makes. The facts come from NIH, the ICMJE, a study on arXiv and the sources listed at the end of each lesson. The prompts and examples are ours. Where a lesson says "A real run by Claude", Claude ran its prompt once on the date shown. The other prompts have not been run. It teaches AI. Your journal, funder, ethics board and supervisor win. Facts checked December 29, 2026.</p>
+</main><script>
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const pre = b.closest("article").querySelector("pre");
+  try { await navigator.clipboard.writeText(pre.textContent); b.textContent = "Copied"; }
+  catch { getSelection().selectAllChildren(pre); b.textContent = "Selected"; }
+  setTimeout(() => { b.textContent = "Copy"; }, 1800);
+});
+</script></body></html>

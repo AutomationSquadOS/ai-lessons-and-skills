@@ -1,0 +1,154 @@
+Explain it to an owner
+From the lesson "Get started with AI in a design firm"
+
+Write an email from an architect to an owner who doesn't build for a living.
+
+What happened: [facts only]
+What it changes: [time, cost or design, and what we don't know yet]
+What I need from them: [one decision] by [date]
+
+Rules:
+- The decision goes in the first two lines
+- Under 150 words, no jargon. If a term is needed, explain it in a few words
+- Don't blame anyone, don't promise a date or a cost, and don't say who pays
+- If a fact is missing, leave a [bracket]
+
+Then list any sentence our lawyer or insurer might want changed.
+
+----------
+
+Tell a client how we use AI
+From the lesson "What to keep out of AI"
+
+Draft a short, plain note from an architecture firm to a client about how we use AI.
+
+What we use it for: [such as meeting notes, first drafts of letters, early concept images]
+What we never do: [such as put your drawings in a public tool, let it answer code questions]
+Who checks: [role]
+How the client can say no: [how]
+
+Under 130 words. No hype and no legal language. Don't claim anything I haven't listed. Say that a licensed architect reviews and is responsible for our work.
+
+Then list three questions a careful client might ask back.
+
+----------
+
+Where should I look in the code?
+From the lesson "Code research you can stand behind"
+
+I'm an architect researching a building code question. Don't give me the answer or any number. Give me a reading list.
+
+Question: [such as whether this mezzanine needs a second exit]
+Building: [use, stories, rough size, sprinklers or not, new or existing]
+Place and editions: [state, city, code and year]
+
+Table:
+1. The topic to look up
+2. Which code or standard it's likely in, and the chapter if you're fairly sure
+3. Words to search for
+4. What fact about my building would change the answer
+
+Then list exceptions and other codes people forget here, such as accessibility, fire, energy and local changes. Mark anything you're unsure of. Never invent a section number. Write "look it up" instead.
+
+----------
+
+Get ready for a call with the building official
+From the lesson "Code research you can stand behind"
+
+Help me prepare a five-minute call with a building official.
+My question: [one line]. The section I read: [number and edition]. My reading of it: [yours]. What I'm unsure of: [what]
+Write how I'd open, my one clear question, two follow-ups, and an email afterward that repeats what was said and asks them to correct me. Don't add code facts of your own.
+
+----------
+
+Line up a submittal with the spec
+From the lesson "Specs and submittals"
+
+Compare the attached product data with the attached specification section. Don't tell me if it's approved. That's my decision.
+
+Table, one row for each requirement in the spec:
+- The requirement, quoted, with paragraph number
+- What the product data says, quoted, with page
+- Match, different, or not stated
+
+Rules:
+- "Meets or exceeds" isn't proof. Mark it "not stated" unless a number or test is given
+- Watch the units and the test standard, including its year
+- Don't use anything you know about this product from elsewhere
+
+Then list what the spec asks for that isn't in the package, such as samples, warranty, test reports or color charts.
+
+----------
+
+Answer an RFI
+From the lesson "Specs and submittals"
+
+Tidy my answer to an RFI. Their question: [paste with no names]. My answer: [your decision]. Drawing or spec it points to: [sheet or section]
+Make it short and exact. Point to the sheet. Don't add direction, products, dimensions, or anything about cost or time.
+Then tell me if my answer changes the design, because that may need a different document.
+
+----------
+
+Three directions, one site
+From the lesson "Concepts and images"
+
+Make three different concept images for an early talk with a client. Mood only.
+
+Building: [such as a small branch library, one story]
+Place: [climate, street or landscape, no address]
+It should feel: [three words]
+Materials to try: [two or three]
+Camera: eye level, from the sidewalk, on an ordinary gray day with a few people
+
+Make the three clearly different: one quiet, one warm, one bold.
+No text or logos in the picture. Don't copy a known building or any architect's style.
+
+Under each, list two things in the picture that would be hard or costly to build.
+
+----------
+
+Think out loud about a plan
+From the lesson "Concepts and images"
+
+Help me test a layout by describing it in words. Building: [use]. People who use it: [list]. Rooms and what must be near what: [list]
+Walk through one ordinary day as three different people, including someone who uses a wheelchair and someone who's lost.
+Tell me where each would wait, turn back or cross paths. Ask me questions. Don't give sizes or code rules.
+
+----------
+
+Notes into minutes
+From the lesson "Minutes and proposals"
+
+Turn my notes into project meeting minutes. [paste notes]
+
+Order:
+1. Decisions made, and who made each one
+2. Things to do: what, who, by when. Write [who?] or [when?] if I didn't say
+3. Still open
+4. Anything that could change cost, time or scope, quoted from my notes
+
+Rules:
+- Only what's in my notes. No filling in
+- "We talked about" isn't a decision. Put it under open
+- No opinions about people
+- One page
+
+End with one line that asks people to send corrections by [date].
+
+----------
+
+Write about a project without the fluff
+From the lesson "Minutes and proposals"
+
+Write 120 words about a finished project for a proposal. Facts: [the client's problem, what we did, size, budget result if I can share it, what changed for the people who use it]
+Start with the client's problem. One detail a visitor would notice.
+Don't use "timeless", "seamless", "dialogue", "celebrates" or "state-of-the-art". Don't add facts. Ask me for the one number that's missing.
+
+----------
+
+Check a fee letter for gaps
+From the lesson "Minutes and proposals"
+
+Read this scope of services as a client who's hoping for extra work at no cost. [paste with names and fees removed]
+List every place the scope is vague: how many meetings, how many options, how many rounds of changes, who does permits, who hires engineers, what happens if the job stops.
+Quote the line and ask the question I should answer. Don't write contract terms. Our lawyer or insurer reviews those.

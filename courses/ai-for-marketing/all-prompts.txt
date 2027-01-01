@@ -1,0 +1,190 @@
+Interview me for the good stuff
+From the lesson "Get started with AI in marketing"
+
+Interview me to find what only our company can say. We are [type of company] and we sell [product] to [who].
+
+Ask one question at a time, and wait. Ten questions at most. Go after:
+- Something we do the slow way on purpose
+- What customers say in the first week
+- A mistake we made and what we changed
+- What people in our trade believe that we think is wrong
+- A number we've counted that nobody else has
+
+If I give a vague answer, ask for an example.
+
+At the end, list the five best things I said, in my words. For each: who would care, and what proof I'd need before printing it. Don't write any marketing yet.
+
+----------
+
+List every claim, even the hidden ones
+From the lesson "The rules on claims, reviews and copyright"
+
+Read this marketing copy as a careful regulator would.
+
+Make a table:
+1. Every claim, quoted, including ones a reasonable reader would take from it even if it isn't said outright
+2. Type: a fact, a comparison, a result, or just opinion
+3. What proof I'd need to have before running it
+4. A reworded version that needs less proof
+
+Put health, safety, money and "best" or "only" claims first.
+Don't tell me the copy is legal. Don't invent proof.
+
+Copy:
+[paste]
+
+----------
+
+Ask for honest reviews
+From the lesson "The rules on claims, reviews and copyright"
+
+Write a short message asking a customer for an honest review of [product].
+Under 60 words. Say that good and bad are both welcome. Suggest two things they could mention, as questions.
+No reward, no pressure, no hint about how many stars.
+
+----------
+
+Find what people keep saying
+From the lesson "Learn how customers talk"
+
+Here are [number] customer comments, numbered, with personal details removed.
+
+Sort them into themes. For each theme:
+1. A plain name
+2. The numbers of the comments in it, so I can check
+3. Three exact quotes with their numbers
+4. What was going on in their life or work when it came up
+
+Then tell me:
+- Words customers use that our website doesn't. Our page says: [paste a paragraph]
+- One theme that surprises you
+- What these comments can't tell us, such as people who never bought
+
+Quote exactly. If fewer than three comments fit, call it a hint, not a theme.
+
+Comments:
+[paste]
+
+----------
+
+Write interview questions
+From the lesson "Learn how customers talk"
+
+Write eight questions for a 20-minute talk with someone who bought [product] in the last three months.
+I want to learn: [what made them look, what they compared, what nearly stopped them].
+Ask about what they did, in order, last time. No yes-or-no questions, no "would you", nothing that hints at the answer I want.
+Add one follow-up for each.
+
+----------
+
+Look at what rivals say
+From the lesson "Learn how customers talk"
+
+Search the web and read the home pages of these competitors: [three addresses].
+Table: what they promise in one line, who it's for, proof they show, what they don't mention. Link each row.
+Then: what do all three say? What does nobody say that our customers care about? Our customers care about: [list from my research]
+
+----------
+
+Turn samples into a voice sheet
+From the lesson "Make AI sound like your brand"
+
+Study how these pieces are written and make a one-page voice sheet.
+
+The ones that sound right:
+[paste 3 to 5]
+The one that sounds wrong:
+[paste 1]
+
+Include:
+1. Five rules someone could check, such as "sentences under 15 words" or "one joke at most". No vague words like "authentic"
+2. Proof for each rule: a line from my samples
+3. Eight words we use, and eight we never would
+4. Three before-and-after rewrites: a refund email, a product line, a social post
+5. How the voice changes when the news is bad
+
+Then write one paragraph in this voice about [dull topic], and point out where you were unsure.
+
+----------
+
+Edit a draft against the sheet
+From the lesson "Make AI sound like your brand"
+
+Here is our voice sheet and a draft.
+List each line that breaks a rule, name the rule, and give one fix. Don't rewrite lines that are fine.
+Then tell me the line that sounds most like us.
+
+Voice sheet:
+[paste]
+
+Draft:
+[paste]
+
+----------
+
+A one-page campaign brief
+From the lesson "Plan a campaign and make the pieces"
+
+Help me write a one-page campaign brief.
+
+The idea: [one line]
+Who it's for: [one kind of person, in one situation]
+What I want them to do: [one action]
+Proof I have: [list]
+Where we already reach people: [channels, with rough size]
+Time and money: [hours a week, budget, dates]
+
+Write:
+1. What they believe now, and what we want them to believe after
+2. The main message in one sentence a friend would repeat
+3. The main piece, and three smaller ones cut from it
+4. A calendar I can do in the hours I have
+5. One number that shows it worked, one that shows we should stop
+6. The weakest part of this plan
+
+Three channels at most. Don't promise results. Don't invent numbers.
+
+----------
+
+Turn one piece into five
+From the lesson "Plan a campaign and make the pieces"
+
+Here is a finished article. Cut it into:
+1. An email, under 150 words, with one story and one link
+2. Three social posts, each on a different point, each complete without the link
+3. A 40-second video script with what to show
+4. A five-slide carousel, one line per slide
+Use only facts and lines from the article. Match this voice: [paste voice rules].
+Tell me which point is too thin to stand alone.
+
+[paste]
+
+----------
+
+What happened, and how sure are we?
+From the lesson "Read results and report them"
+
+Here is a table of marketing results and a list of what else happened.
+
+1. What changed the most? Show the math for each percentage.
+2. Which changes are too small, or based on too few people, to mean much? Say why.
+3. Give three possible reasons for the biggest change, including a boring one. For each, say what number would support it or rule it out.
+4. What's missing from this table that I should pull?
+5. Write a five-sentence update for my boss: what happened, our best guess why and how sure we are, what we'll do next, what we need.
+
+Don't say something caused something unless the data shows it. No "engagement", "synergy" or "leverage".
+
+Table:
+[paste]
+What else happened:
+[list]
+
+----------
+
+Plan a fair test
+From the lesson "Read results and report them"
+
+Help me plan a simple A/B test for [email / page / ad].
+What I want to change: [one thing]. People who see it each week: [number]. Current rate: [percent].
+Tell me honestly whether I have enough people to learn anything, and about how long it would take. Show how you worked it out.
+Then write down: what we measure, when we stop, and what we'll do for each outcome.

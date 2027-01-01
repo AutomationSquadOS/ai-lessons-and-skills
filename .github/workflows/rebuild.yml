@@ -1,0 +1,28 @@
+name: Rebuild lesson files
+# Copies the lesson files from automationsquad.ai into courses/. All code, no keys, nothing by hand.
+on:
+  schedule:
+    - cron: "17 9 * * *"   # daily, about 4:17 AM US Eastern
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/**", "mcp/**", "skills/**", "package.json", ".github/workflows/rebuild.yml"]
+permissions:
+  contents: write
+concurrency: rebuild
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: python3 tools/build.py
+      - run: npm ci && npm test
+      - name: Commit if anything changed
+        run: |
+          git add -A courses catalog.json README.md
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git -c user.name="lesson-files-builder" -c user.email="actions@users.noreply.github.com" commit -m "Rebuild lesson files from automationsquad.ai"
+          git push

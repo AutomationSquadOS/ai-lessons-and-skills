@@ -1,0 +1,151 @@
+Make the case against it
+From the lesson "Get started: argue with it"
+
+Here's a product idea. [who it's for, what's hard for them today, what we'd change]
+
+Don't improve it. Argue against it as four people:
+1. The customer who already has a workaround they like
+2. The engineer who'll maintain it
+3. The salesperson who has to explain it in one line
+4. Me, a year from now, turning it off
+
+Two sentences each. Be specific to this idea.
+
+Then tell me:
+- The one belief that, if it's wrong, sinks the whole thing
+- The cheapest way to check that belief this week, without building anything
+- What result would make me stop
+
+Don't invent data, users or competitors.
+
+----------
+
+A fake data set that acts like mine
+From the lesson "What to keep out of AI"
+
+Make up 40 pieces of customer feedback for a [type of product], so I can test an analysis prompt.
+
+Make them messy, like real ones: typos, two problems in one message, praise that hides a complaint, someone in the wrong product, one angry message with no detail, two near-duplicates.
+
+Plant three patterns on purpose, one of them easy to miss. Columns: ID, channel, plan type, message.
+
+Start the file with "MADE UP. DO NOT USE AS EVIDENCE." Put the three patterns at the very end, under the word ANSWERS, so I can check whether my analysis finds them.
+
+----------
+
+Tag every comment
+From the lesson "Feedback you can count"
+
+Tag this customer feedback. [paste rows with an ID, names removed]
+
+Step 1. Read all of it. Suggest up to eight tags that describe the problem, not the feature they asked for. Add "praise", "other" and "can't tell". Stop and let me edit the list.
+
+Step 2. Return a table with every row: ID, one main tag, a second tag if needed, a quote of up to ten words, and sure or unsure.
+
+Step 3. Count the rows for each tag. The total must match the number I gave you. If it doesn't, say so.
+
+Rules: don't merge rows, don't skip rows, don't fix their words. Then show me five rows that don't fit any tag well.
+
+----------
+
+Fix my interview questions
+From the lesson "Feedback you can count"
+
+Here are my interview questions. [paste] What I'm trying to learn: [one thing]
+Mark each one: leading, about the future, two questions in one, or fine. Rewrite the bad ones so that they ask about the last time it really happened.
+Cut it to seven. Then play a polite customer who gives short, vague answers, and let me practice following up.
+
+----------
+
+Question my scores
+From the lesson "Prioritize without fooling yourself"
+
+Here's my priority list with RICE scores: reach, impact, confidence, effort. [paste]
+Goal this quarter: [one line]
+
+Don't change or suggest any number. Ask me:
+- For each reach: measured or guessed? Over what time?
+- For each impact: on which metric, and what would I see if I were wrong?
+- Any confidence over 80%: what's the proof?
+- For each effort: who said so, and does it cover testing, launch and support?
+
+One item at a time, worst guess first. Then tell me which single number, if it moved, would change my top three. List anything on here that doesn't serve the goal at all.
+
+----------
+
+Say no to a big customer
+From the lesson "Prioritize without fooling yourself"
+
+Help me say no to a feature request. What they asked for: [general]. The problem behind it: [what they told me]. Why not now: [the honest reason I can share]
+Under 130 words. First show I understood the problem. Then the no, in one plain sentence. Then what they can do today.
+No "we'll add it to our roadmap", no "great idea", no date.
+
+----------
+
+Interview me, then write one page
+From the lesson "A spec people finish reading"
+
+Help me write a one-page spec. Don't write yet.
+
+The idea: [three sentences]
+
+Ask me one question at a time, up to ten. Go after what breaks: empty, full, slow, offline, no permission, two people at once, someone changes their mind halfway, old data, and who gets the support call.
+
+Then write one page:
+- Problem, with the proof I gave you
+- Who it's for, and who it's not for
+- What changes, as short "when... then..." lines
+- What we're NOT doing
+- Edge cases and what should happen
+- How we'll know it worked: one number, where it is today, and when we'll look
+- Open questions, each with an owner
+
+Use my words. Mark anything I didn't answer as OPEN. Don't fill the gaps for me.
+
+----------
+
+Split it into tickets
+From the lesson "A spec people finish reading"
+
+Split this spec into small tickets. [paste]
+Each one should be something a user could notice, or a step that has to come first. For each: a title that says what changes, "done when" lines I can check by hand, and what it depends on.
+Put the riskiest one first, not the easiest. Don't add scope, and don't estimate. List any part of the spec you couldn't turn into a ticket.
+
+----------
+
+Make a rough prototype
+From the lesson "Prototype it, then launch it"
+
+Build a clickable prototype as one web page I can open here.
+
+Who it's for: [person and situation]
+The one task they should finish: [task]
+Screens: [two or three, in order]
+
+Rules:
+- Gray boxes and plain text. It should look unfinished, so people tell me the truth
+- Made-up data that looks real, including one very long name and one empty list
+- Every button does something, even if it only says "not built"
+- Works on a phone
+- Nothing is saved or sent
+
+Add a small "start over" link. Then give me a five-minute test script: one task, what to watch for, and two questions to ask at the end. No leading questions.
+
+----------
+
+Write release notes for humans
+From the lesson "Prototype it, then launch it"
+
+Turn this change list into release notes for customers. [paste]
+For each: what you can do now, in one line, starting with a verb. Then where to find it. Then who it affects.
+Put anything that takes something away, or changes what a button does, first and in plain words. Leave out internal work.
+No "we're excited", no "seamless", no "various improvements". Flag anything I should tell support about before it goes out.
+
+----------
+
+Did it work?
+From the lesson "Prototype it, then launch it"
+
+We launched [change] on [date]. The number we wanted to move: [metric]. Before and after: [numbers]. Other things that changed around then: [list]
+Help me be honest. What else could explain this? What would I expect to see if it did nothing? Which group of users should I split out?
+Show the math. End with one of: keep, fix, turn off or can't tell yet, and what would settle it.

@@ -1,0 +1,198 @@
+Find my repeat messages
+From the lesson "Get started with AI as a property manager"
+
+I manage [number] rental units. Here are the kinds of messages I got last week, with a rough count: [such as: when is rent due (6), noise (4), leak (3), lost key (2)]
+
+1. Group them into: a good answer page would stop it, a better move-in sheet would stop it, needs a person every time
+2. Pick the three that would save me the most time if I wrote a good answer once
+3. For those three, ask me the facts you need. Don't write the answers yet
+4. Point out any where the law matters, such as repairs, notices, deposits, access or disability requests, so I check local rules first
+
+Don't guess my state's rules.
+
+----------
+
+Write a one-page AI rule for the office
+From the lesson "Get started with AI as a property manager"
+
+Write a one-page AI policy for a property management office with [number] staff.
+Cover: approved tools, what never goes in, that AI never approves, denies or scores an applicant, that a person reads every message before it's sent, who to tell about a mistake.
+Plain English, under 300 words. Mark anything a lawyer should check for [state].
+
+----------
+
+Questions for a screening company
+From the lesson "Fair housing and tenant screening"
+
+Hi [name],
+
+We use your tenant screening reports. Could you answer these in writing?
+
+1. Do your reports include a score or a recommendation? Can we turn it off?
+2. What goes into it? Does it use evictions, arrests, medical debt or zip code?
+3. How does it treat applicants who use a housing voucher?
+4. Has it been tested for unfair results by race, disability or other protected groups? By whom, and may we see it?
+5. How do you match records to the right person?
+6. What do we need to send an applicant if we deny them or ask for a larger deposit?
+7. How does an applicant fix a mistake, and how long does it take?
+
+Thank you,
+[your name]
+
+----------
+
+A rental ad that answers first
+From the lesson "Rental ads that bring the right questions"
+
+Write a rental ad. Under 250 words. Use only these facts.
+
+Rent: [amount]. Deposit: [amount]. Other monthly fees: [list]. One-time fees: [list]
+Utilities included: [list]. Not included: [list]
+Lease: [length]. Move-in: [date]
+Unit: [beds, baths, floor, steps, heating and cooling, laundry, parking, storage]
+Pets: [rule and cost]
+Best thing about it: [one true detail]
+Worst thing about it: [one honest line]
+How to apply and what it costs: [steps]
+
+Order: total monthly cost, move-in date, unit, pets and parking, the honest line, how to see it.
+
+Rules:
+- Describe the unit, never the person who'd like it
+- No "safe", "exclusive", "perfect for", "luxury" or "won't last"
+- Say how to ask about an accommodation or accessible features: [contact]
+- If a cost is missing, write [ASK]
+
+----------
+
+Answer "is it still available?"
+From the lesson "Rental ads that bring the right questions"
+
+Write a reply to someone asking if a rental is still available. Use blanks.
+Include: yes and the move-in date, total monthly cost, the pet rule, three showing times, how to apply and what it costs.
+Under 90 words. Same reply for everyone. Don't ask about their job, family, age, health or where they're from.
+
+----------
+
+Firm, fair and short
+From the lesson "Answer tenants kindly and once"
+
+Write a message to a tenant. No names.
+
+What happened, just facts: [one line]
+The lease says: [exact words]
+What I need: [one action]. By: [date]
+What I can offer: [such as a payment plan, a call, nothing]
+This is message number [1 / 2] about it
+
+Rules:
+- Under 100 words, plain English, polite
+- No threats, no "you always", no guesses about why
+- Nothing about their family, health, job or background
+- Don't mention eviction, fees or legal steps unless I listed them
+- End with how to reach me
+
+Then tell me if anything here sounds like a formal legal notice, so I can use my state's form instead.
+
+----------
+
+A tenant writes in another language
+From the lesson "Answer tenants kindly and once"
+
+Translate this message into [language]. Polite, simple, the way a neighbor would say it.
+Keep dates, amounts and phone numbers the same.
+Then translate your version back into English, word for word, so I can check it.
+
+[paste, without names]
+
+----------
+
+Questions that save a visit
+From the lesson "Repairs without three phone calls"
+
+Write intake questions for repair requests from tenants. Buildings: [type, age, heating, water heater, appliances].
+
+For each of these: [no hot water, leak, no heat, clogged drain, dead outlet, appliance, lock, pests]
+1. Five questions at most, in everyday words, that a tenant can answer without touching anything risky
+2. Which photo or short video would help most
+3. What answer means "stop and call the emergency line"
+4. What a vendor would want to know before coming
+
+Rules:
+- Never tell a tenant to open a panel, relight a gas appliance, touch wiring or climb
+- Start each list with: "Smell gas? Leave now and call 911 or the gas company from outside."
+- Mark anything that depends on local law, such as how fast heat must be fixed
+
+----------
+
+Turn answers into a work order
+From the lesson "Repairs without three phone calls"
+
+Turn these answers into a work order for a [plumber]. No tenant name.
+Include: the problem, where, when it started, what's been tried, make and model if given, access and pets, photos attached, the spending limit before calling me: [amount].
+Use only what's here. List what's missing as questions.
+
+[paste answers]
+
+----------
+
+Compare three quotes
+From the lesson "Repairs without three phone calls"
+
+Compare these quotes for the same job. Vendors are A, B and C.
+Table: what's included, what's not, materials, warranty, start date, price.
+Point out where they're not quoting the same work, and give me the question to ask each one. Don't pick a winner.
+
+[paste]
+
+----------
+
+Plan the seasons
+From the lesson "Repairs without three phone calls"
+
+Make a 12-month upkeep calendar for [type of building] in [region].
+For each month: up to four jobs, who does it (me, vendor, licensed trade), what happens if it's skipped.
+Mark items that local code or insurance may require, so I can check.
+
+----------
+
+One page for the owner
+From the lesson "Owner reports they'll read"
+
+Write a one-page monthly report to a property owner.
+
+This month: [rent collected, other income, costs by type, cash to owner]
+Last month: [same]
+Units: [total, empty, notices given]
+Surprises, with the reason: [list]
+Coming up: [repairs, lease ends, inspections]
+Decision I need: [one, with cost and date]
+
+Format:
+1. Two sentences: how the month went and cash to the owner
+2. A small table: this month, last month, difference. Show the math
+3. What went wrong and what we did
+4. What's coming in the next 60 days
+5. The decision, with two choices and what each costs
+
+Under 300 words. Only my numbers. No "unfortunately" and no "rest assured". Say if any numbers don't add up.
+
+----------
+
+Explain a rent change to an owner
+From the lesson "Owner reports they'll read"
+
+Help me explain a suggested rent to an owner. Current rent: [amount]. Suggested: [amount].
+Three similar units I looked up: [rent, size, date]. Cost of one empty month: [amount]
+Show what a [2]-week vacancy does to a year's income at each rent. Show the math.
+Under 200 words. No predictions about the market.
+
+----------
+
+Plan next year's budget
+From the lesson "Owner reports they'll read"
+
+Here are twelve months of costs by type for a [number]-unit building: [paste totals].
+Point out one-off costs, costs that rose every quarter, and months that look wrong.
+Then draft next year's budget as a table with your assumption beside each line, so I can change it. Keep a line for surprises.
+Don't invent local prices. Ask me.
