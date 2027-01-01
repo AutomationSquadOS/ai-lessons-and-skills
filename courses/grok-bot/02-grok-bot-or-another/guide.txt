@@ -17,12 +17,12 @@ Already paying for one of these? Try that one first.
 | Grok Bot | $30 a month | Several bots, or a job that starts when an email lands |
 | Claude Duet | $20 a month | Being asked before anything goes out. Not open in the EEA, UK or Switzerland |
 | ChatGPT dots | $20 a month | One helper, including in Europe and the UK |
-| Gemini agent | Free for eligible users | Gmail in the US, Canada, Australia or South Korea |
+| Gemini agent | Free, for adults with a personal Google account | Gmail in the US, Canada, Australia or South Korea |
 
 ## Steps
 
 1. **Cross out what you can't use.** Check your country first, then the price.
-2. **Ask what a wrong email would cost you.** Grok Bot goes ahead with most actions unless you add rules. Claude Duet is built to ask before important ones. If one bad email would hurt, that decides it.
+2. **Ask what a wrong email would cost you.** Grok Bot runs most actions on its own. A built-in check stops some and asks you, and an **Ask first** rule stops the kind you name. Claude Duet is built to ask before important ones. If one bad email would hurt, that decides it.
 3. **Compare the last two on your own needs.** Use the [compare tool](https://automationsquad.ai/learn/grok-bot/grok-bot-or-another/#tool) and tick only what you would use.
 4. **Still tied? Try both.** Give them the same job for five days with the prompt below. On day five, check that the job is off in both. If they tie again, take the cheaper one.
 
@@ -68,8 +68,8 @@ Read where each one loses, just below. For setup steps, see [Claude Duet](https:
 | --- | --- | --- | --- | --- |
 | Timed jobs | Every 5 minutes at most | Yes, plus its own checks every few hours | Yes | Yes |
 | Starts when an email arrives | Yes, Gmail | No | Use a ChatGPT scheduled task | Not listed |
-| Asks before it sends | Only with rules you add | Yes, though timed jobs won't always ask | Not if your instructions cover it | Yes, unless you pick Always allow |
-| Outlook | Yes | Yes | Yes | Not listed |
+| Asks before it sends | Not always. An **Ask first** rule makes it ask | Yes, though timed jobs won't always ask | Not if your instructions cover it | Yes, unless you pick Always allow |
+| Outlook | Yes | Yes, by connecting Microsoft 365 | Yes | Not listed |
 | Several workers | 2 to 6 bots in a group | One | One each | One chat, up to 15 tasks at once |
 | EU and UK | No country list found | No, there is a waitlist | Yes | No |
 | Windows app | Yes | No, use the web | Yes | Yes |
@@ -103,7 +103,9 @@ Often not. Try the plan you already pay for first.
 ## Sources
 
 - Grok: plans and prices: https://docs.grok.com/x-subscription/pricing
+- Grok Bot: how it works: https://docs.grok.com/grok-bot/how-grok-bot-works
 - Grok Bot: routine triggers: https://docs.grok.com/grok-bot/routine-triggers
+- Anthropic: connect to Microsoft 365: https://support.claude.com/en/articles/15183774-connect-to-microsoft-365
 - Anthropic: get started with Claude Duet: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
 - OpenAI: getting started with your dot: https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
 - OpenAI: scheduled tasks: https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt

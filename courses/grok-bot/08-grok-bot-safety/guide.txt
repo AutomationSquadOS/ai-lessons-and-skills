@@ -16,7 +16,7 @@ You will be able to set limits on a bot, and stop it fast.
 
 ## Steps
 
-1. **Add four Ask first rules.** In **Settings**, **General**, **Auto-review**, cover sending, buying, deleting and publishing. Without them, most actions go ahead.
+1. **Add four Ask first rules.** In **Settings**, **General**, **Auto-review**, cover sending, buying, deleting and publishing. Without them, a built-in check decides, and most actions go ahead.
 2. **Take your card out of the Vault.** A saved card fills in at checkout without asking each time. Without it, the bot asks you to approve the exact total.
 3. **Keep passwords out of the chat.** Save a login in **Settings**, **Vault**, or use the secure form the bot shows.
 4. **Disconnect what you don't use.** Every bot can use every app you connect. An AI judges the rules, so one can slip through. Leave out any account where one mistake would be a disaster.

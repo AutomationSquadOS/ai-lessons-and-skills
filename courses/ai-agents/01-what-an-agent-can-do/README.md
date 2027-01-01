@@ -97,7 +97,7 @@ EEA means the EU plus Iceland, Liechtenstein and Norway. Look at the date before
 | --- | --- | --- | --- | --- |
 | Gemini agent | Gmail. Outlook not stated | Not stated | Not stated | US businesses only, some states excluded |
 | Muse | Gmail. Outlook not named | Not stated | Not stated | US only, $20 plan, 10 a day |
-| Claude Duet | Gmail, Outlook | Not stated | Not stated | No |
+| Claude Duet | Gmail, or Outlook by connecting Microsoft 365 | Not stated | Not stated | No |
 | ChatGPT dots | Gmail, Outlook | Yes, still rolling out on Plus | Business and Enterprise, on a Mac | No |
 | Grok Bot | Gmail, Outlook | Yes, one | Super, Ultra, Team and Enterprise | Yes, in some countries. No list given |
 
@@ -139,6 +139,7 @@ A free agent from Meta for errands, shopping and bookings. TechCrunch reported t
 - Google: Gemini release notes: https://gemini.google/release-notes/
 - Google: phone calls to businesses: https://support.google.com/gemini/answer/18961634
 - Anthropic: get started with Claude Duet: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+- Anthropic: connect to Microsoft 365: https://support.claude.com/en/articles/15183774-connect-to-microsoft-365
 - Anthropic: Claude pricing: https://claude.com/pricing
 - OpenAI: getting started with your dot: https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
 - OpenAI: dots privacy and safety: https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs
