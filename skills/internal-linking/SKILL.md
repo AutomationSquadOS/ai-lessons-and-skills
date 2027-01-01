@@ -18,9 +18,9 @@ When to run it: before a new batch of pages goes live, when pages are merged or 
 | Kind | Where it goes | Example |
 |---|---|---|
 | Map | Home, the guides page and the menu, to every hub, in named groups | "Sauces and flavors" lists eight hubs |
-| Answer | In a sentence, to the exact section that answers the question it raises | `cook to [175°F or higher](/doneness/#chart)` |
+| Answer | In a sentence, to the exact section that answers the question it raises | "cook to 175°F or higher", with those last four words linked to `/doneness/#chart` |
 | Next step | At the end, 3 or 4 chosen by hand for this page | After "how many wings", "when to start cooking" |
-| Money | From a guide to the product list or tool, where the need comes up | `a [thermometer under $20](/best/budget/)` |
+| Money | From a guide to the product list or tool, where the need comes up | "a thermometer under $20", with the last three words linked to `/best/budget/` |
 | Peer | Between comparison pages that share a product | "A vs B" to "A vs C" |
 
 Answer links do the most work and are the ones sites forget. A repeated "More guides" block does not replace them.
