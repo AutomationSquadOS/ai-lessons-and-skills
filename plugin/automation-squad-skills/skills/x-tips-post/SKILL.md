@@ -75,10 +75,10 @@ People often share a version from another assistant. Do not rewrite from scratch
 ```
 [Hook In Title Case With The Number 👇]
 
-1. [emoji] [Short imperative title.]
+1. (emoji) [Short imperative title.]
 [One or two lines.]
 
-2. [emoji] [Title.]
+2. (emoji) [Title.]
 [Body.]
 
 ...

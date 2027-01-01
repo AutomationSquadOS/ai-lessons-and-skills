@@ -20,7 +20,7 @@ When to run it: before a new batch of pages goes live, when pages are merged or 
 | Map | Home, the guides page and the menu, to every hub, in named groups | "Sauces and flavors" lists eight hubs |
 | Answer | In a sentence, to the exact section that answers the question it raises | "cook to 175°F or higher", with those last four words linked to `/doneness/#chart` |
 | Next step | At the end, 3 or 4 chosen by hand for this page | After "how many wings", "when to start cooking" |
-| Money | From a guide to the product list or tool, where the need comes up | "a thermometer under $20", with the last three words linked to `/best/budget/` |
+| Money | From a guide to the product list or tool, where the need comes up | "a thermometer under 20 dollars", with the last three words linked to `/best/budget/` |
 | Peer | Between comparison pages that share a product | "A vs B" to "A vs C" |
 
 Answer links do the most work and are the ones sites forget. A repeated "More guides" block does not replace them.
@@ -61,13 +61,13 @@ Save `plan.csv` with the site's working files:
 - Compare with the source file, not the visible page. If the words are bold in the source, put the link outside the bold or drop the bold, because many sites can't nest the two.
 - Give each sentence one row. If two links belong in the same sentence, merge them into one `replace`, since applying the first row changes the text the second looks for.
 
-Check every `find` against the source by script, not by eye. Then apply the whole plan to a copy, in order, to catch rows that clash.
+Check every `find` against the source with an exact text search, not by eye. Then apply the whole plan to a copy, in order, to catch rows that clash.
 
 ### 6. Check each link against the rules
 
 | Rule | Why |
 |---|---|
-| Plain `<a href>` links in the page's HTML | Google only reliably follows these |
+| Plain links in the page's HTML | Google only reliably follows these |
 | Link words name what the reader gets, in 2 to 6 words | Google uses the words, and so do people skimming. No "click here", "read more" or "read the guide" |
 | Write what fits the sentence. Don't repeat one exact phrase everywhere, and don't invent variations | Large studies disagree on variety, and natural writing gives enough |
 | Link to the section when only one section answers. Make the words fit the whole hub too | The # part helps the reader. Google generally ignores it and counts the link for the whole page |

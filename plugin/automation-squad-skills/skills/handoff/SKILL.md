@@ -1,95 +1,35 @@
 ---
 name: handoff
-description: Use when the user types /handoff or says wrap up, save state, or start a fresh session. Writes HANDOFF.md with the folder, branch and next steps, moves finished worktree work back to the main project folder so the next session opens the usual folder, and prints how to start it in the terminal or the desktop app.
+description: Use when the user types /handoff or says wrap up, save state, or start a fresh session. Writes HANDOFF.md with the folder, branch, what is done and the next steps, so the next session can carry on without a re-explanation.
 ---
 
 # Handoff
 
-Goal: the next Claude Code session opens the user's usual project folder, on the right branch, and knows exactly what to do first. Keep it short. A fresh agent should read it in under a minute.
+Goal: the next session opens the right folder, on the right branch, and knows exactly what to do first. Keep it short. Someone new should be able to read it in under a minute.
 
 ## Steps
 
-1. **Grab the facts with git, don't guess them:**
-   ```bash
-   pwd
-   git rev-parse --show-toplevel
-   git branch --show-current
-   git worktree list
-   git status --short
-   git log --oneline -5
-   date -u +%Y-%m-%dT%H:%M:%SZ
-   ```
-   This folder is a linked worktree (not the main project folder) when `git rev-parse --git-dir` differs from `git rev-parse --git-common-dir`. The main folder is the first path in `git worktree list`.
-2. **Note setup files that won't travel.** Files that git ignores stay in the folder they are in. Ask the user if this work depends on any, and write down the names they give. Don't open, list or copy those files.
-3. **If this is a linked worktree, move the work home to the main folder.** The next session should open the folder the user always uses, not a hidden worktree path. A branch can be checked out in only one folder at a time, so the worktree has to let go of it first.
-
-   Do it only when all of these are true; otherwise skip this step and hand off in the worktree:
-   - this worktree has no uncommitted changes to tracked files (`git status --porcelain --untracked-files=no` is empty);
-   - the main folder has none either (`git -C "<main>" status --porcelain --untracked-files=no` is empty);
-   - no other session is working in the main folder (ask the user if unsure).
-
-   ```bash
-   MAIN="$(git worktree list --porcelain | sed -n '1s/^worktree //p')"
-   BRANCH="$(git branch --show-current)"
-   PREV="$(git -C "$MAIN" branch --show-current)"
-   git switch --detach
-   git -C "$MAIN" switch "$BRANCH" || git switch "$BRANCH"   # on failure, give the branch back and skip
-   ```
-   If the user named setup files in step 2, tell them which ones to copy to the main folder themselves.
-
-   From here on, `<folder>` means the main folder. Record `$PREV` (the main folder's old branch) in the handoff. Stop any dev server still running from the worktree.
-4. **Write `HANDOFF.md`** at the top of `<folder>`. Overwrite any old one. Fill every section; write "none" rather than leaving one blank.
-
-   ```markdown
-   # Handoff - <UTC time from `date -u`, e.g. 2026-01-15T17:05:00Z>
-
-   ## Where
-   - Folder: <full path>
-   - Branch: <branch>
-   - Worktree: <no; or "moved home from <worktree path>, main folder was on <PREV>"; or yes plus why it stayed>
-   - Last commit: <hash + message>
-   - Uncommitted changes: <list or none>
-   - Local-only files this folder has: <names, or none>
-
-   ## Goal
-   <one or two sentences: what we're building and why>
-
-   ## Done
-   - <bullets>
-
-   ## Next (do #1 first)
-   1. <first concrete action>
-   2. ...
-
-   ## Decisions (and why)
-   - <choice> - <reason>
-
-   ## Gotchas / what failed
-   - <things tried that didn't work, traps, env quirks>
-
-   ## Key files
-   - <path> - <why it matters>
-   ```
-5. **Keep it out of git.** Add `HANDOFF.md` to the shared exclude file, which works in the main folder and in worktrees (in a worktree `.git` is a file, so `.git/info/exclude` fails):
-   ```bash
-   EX="$(git rev-parse --git-common-dir)/info/exclude"
-   mkdir -p "$(dirname "$EX")"
-   grep -qxF HANDOFF.md "$EX" 2>/dev/null || echo HANDOFF.md >> "$EX"
-   ```
-   Don't commit it unless the user asks.
-6. **Safety check before finishing.** Read `HANDOFF.md` once more. If it holds anything private that shouldn't be in a notes file, take it out and say so.
-7. **Hand over how to start the next session.** Print both:
-   - **Terminal:**
-     ```bash
-     cd "<folder>" && claude "Continue where we left off"
-     ```
-   - **Desktop app (Code tab):** start a new session in the usual project folder (`<folder>`), leave **Worktree off**, and type `Continue where we left off`. Only if the work stayed in a hidden worktree: press Cmd+Shift+G in the folder picker and paste the path.
-
-   Copy the terminal line to the clipboard if a clipboard tool exists: `pbcopy` (macOS), `clip.exe` (Windows/WSL), `wl-copy` or `xclip -selection clipboard` (Linux). Skip silently if none is installed.
-8. **Report in 3 lines max:** where HANDOFF.md is, the branch, and Next #1. Tell the user they can close this session now. If the work moved home, add that the old worktree is now unused and can be removed. If it stayed in a worktree, add: don't delete or archive this session's worktree until the next session is done.
+1. **Get the facts from git, don't guess them.** Look up the current folder, the top folder of the repository, the branch, the list of worktrees, which files have uncommitted changes, the last five commits, and the time in UTC. Only read at this step; change nothing.
+2. **Note whether this is a linked worktree.** The first folder in git's worktree list is the main one. If the work is in a different folder, write both paths down, so the next session opens the right one. Don't switch branches or move work between folders; if the user wants that, agree it with them first.
+3. **Ask about files git ignores.** They stay in the folder they are in. Ask the user if this work depends on any, and write down the names they give. Don't open, list or copy those files.
+4. **Write `HANDOFF.md`** at the top of the folder that holds the work. If one is there, read it first, then replace it. Fill every section; write "none" rather than leaving one blank. Use these headings:
+   - **Written:** the date and time in UTC
+   - **Where:** full folder path, branch, whether it is a linked worktree, last commit, uncommitted changes, ignored files this work needs
+   - **Goal:** one or two sentences on what is being built and why
+   - **Done:** short bullets
+   - **Next (do number 1 first):** a numbered list that starts with one concrete action
+   - **Decisions and why:** each choice with its reason
+   - **Gotchas:** what was tried and failed, and any traps
+   - **Key files:** each path and why it matters
+5. **Check it before finishing.** Read the file once more. If it holds anything private that shouldn't be in a notes file, take it out and say so. Don't commit the file unless the user asks.
+6. **Say how to carry on.** Give the full folder path, and tell the user to open that folder next time and say "Continue where we left off".
+7. **Report in three lines at most:** where the file is, the branch, and the first next step. If the work is in a linked worktree, add that it shouldn't be deleted until the next session is done.
 
 ## Rules
+
 - Facts from git beat memory. If anything conflicts, trust git.
-- If there are uncommitted changes, ask once whether to commit them (with a WIP message) before handing off. Committing first lets step 3 move the work home. Default: leave them, hand off in place, and list them in the file.
-- Under ~60 lines. Decisions need the reason, not just the outcome.
-- Never force a branch switch, discard changes, or overwrite files in the main folder. If anything in step 3 fails, put things back and hand off in the worktree.
+- If there are uncommitted changes, ask once whether to commit them before handing off. By default leave them, and list them in the file.
+- Keep the file under about 60 lines. Decisions need the reason, not just the outcome.
+- Never discard changes, and never force a branch switch.
+
+From [Automation Squad](https://automationsquad.ai). MIT license.

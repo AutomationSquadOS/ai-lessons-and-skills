@@ -22,10 +22,10 @@ Five practical skills from [Automation Squad](https://automationsquad.ai). Two s
 
 ## What it runs, reads and sends
 
-- **No scripts, servers, hooks or background jobs.** The plugin is instructions in text files. Nothing happens until you use a skill.
+- **No scripts and no background jobs.** The plugin is instructions in text files. Nothing happens until you use a skill.
 - **Nothing is sent to us.** There is no account, tracking or logging.
-- **`handoff`** has Claude run git commands and write `HANDOFF.md` in your project. It adds that file name to the repository's local git exclude list. If your work is in a linked worktree with no uncommitted changes, it can switch your main project folder to the same branch. It doesn't open or copy files that git ignores. It may copy the command for your next session to the clipboard.
-- **`pickup`** has Claude run git commands, read `HANDOFF.md`, and tick off finished steps in it.
+- **`handoff`** has Claude look up the folder, branch and recent commits with git, and write `HANDOFF.md` in your project. It doesn't switch branches, move work or open files that git ignores. It asks before committing anything.
+- **`pickup`** has Claude read `HANDOFF.md`, compare it with git, start on the first next step, and tick off finished steps.
 - **`internal-linking`** has Claude read your built site's pages and write a plan. It changes your site only where you said it may.
 - **`hub-topical-map`** has Claude search the web for topics in your niche, using the search, browser or keyword tools you already have. Your search phrases go to those services. It asks before spending paid credits.
 - **`x-tips-post`** writes text and may search the web to check a product name or claim in your draft. It does not post anything.
@@ -34,17 +34,17 @@ Five practical skills from [Automation Squad](https://automationsquad.ai). Two s
 
 - `hub-topical-map` was run on three sites and `internal-linking` on static sites, both with the helper scripts. This version without scripts has not been tried on a real site. No ranking results exist yet.
 - `x-tips-post` reflects one writer's posts.
-- `handoff` and `pickup` have been used in Claude Code only.
+- `handoff` and `pickup` have been used in Claude Code only, in the fuller version. These shorter, plain-word versions are new and have not been tried in a real project.
 
 ## The fuller version
 
-The [repository](https://github.com/AutomationSquadOS/ai-lessons-and-skills) has the same skills with two helper scripts, for link audits and for comparing search results. They are left out here.
+The [repository](https://github.com/AutomationSquadOS/ai-lessons-and-skills) has the same skills with two helper scripts, for link audits and for comparing search results, and a `handoff` that can also move finished work back to your main project folder. Those parts are left out here.
 
 ## Help and privacy
 
 - Problems and questions: [open an issue](https://github.com/AutomationSquadOS/ai-lessons-and-skills/issues)
 - Security reports: [SECURITY.md](https://github.com/AutomationSquadOS/ai-lessons-and-skills/blob/main/SECURITY.md)
-- Privacy policy: https://automationsquad.ai/privacy/
-- Free lessons: https://automationsquad.ai/learn/
+- [Privacy policy](https://automationsquad.ai/privacy/)
+- [Free lessons](https://automationsquad.ai/learn/)
 
 MIT license. Not affiliated with Anthropic, Google or X.

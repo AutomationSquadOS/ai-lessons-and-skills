@@ -5,33 +5,26 @@ description: Use at the start of a session when the user types /pickup or says c
 
 # Pickup
 
-Goal: resume from the last session's HANDOFF.md safely, without the user re-explaining anything.
+Goal: carry on from the last session's HANDOFF.md safely, without the user explaining anything again.
 
 ## Steps
 
-1. **Find it.** Look for `HANDOFF.md` at the repo root (`git rev-parse --show-toplevel`). If it's missing, run `git worktree list` and check each worktree for one. If you find it in another folder, tell the user to start the session in that folder (terminal: `cd "<folder>" && claude "Continue where we left off"`; desktop app: choose that folder with Worktree off and type `Continue where we left off`). If none exists, say so in one line and ask what to work on.
+1. **Find it.** Look for `HANDOFF.md` at the top folder of the repository. If it's missing, look in the other folders on git's worktree list. If it is in one of those, tell the user to open that folder and say "Continue where we left off". If there is none, say so in one line and ask what to work on.
 2. **Read it fully** before doing anything.
-3. **Verify location:**
-   ```bash
-   pwd
-   git branch --show-current
-   git status --short
-   git worktree list
-   ```
-   If the folder or branch doesn't match the handoff, stop and give the exact fix:
-   - If `git worktree list` shows the handoff's branch checked out in another folder, the fix is to open that folder. `git switch` will fail there, because a branch can be checked out in only one folder at a time.
-   - Otherwise give the exact `cd` or `git switch`. Don't switch branches yourself if there are uncommitted changes.
-4. **Mention setup files.** If the handoff names setup files that git ignores, remind the user to check they are in this folder before work that needs them. Don't open them.
-5. **Freshness check** (what changed since the handoff was written), using the handoff's UTC time:
-   ```bash
-   git log --oneline --since="<handoff UTC time, e.g. 2026-01-15T17:05:00Z>"
-   ```
-   - **Fresh:** same branch, no new commits, under 2 days old. Go.
-   - **Stale:** new commits, files in Key files changed, or over 2 days old. List what changed in 2-3 lines, then continue unless something contradicts Next #1.
-6. **Confirm in 3 lines max:** branch, the goal, and "Starting on: <Next #1>". Then start it. Don't ask permission for Next #1 unless the check above flagged a conflict.
-7. **Keep it current as you go.** When a Next item is finished, tick it in HANDOFF.md. The next `/handoff` overwrites the file anyway.
+3. **Check the place.** Look up the current folder, branch, uncommitted changes and worktree list in git, and compare them with the handoff. If the folder or branch doesn't match, stop and say exactly what to change:
+   - If the handoff's branch is open in another worktree, the fix is to open that folder. Git allows a branch in only one folder at a time.
+   - Otherwise name the folder to open or the branch to switch to. Don't switch branches yourself if there are uncommitted changes.
+4. **Mention ignored files.** If the handoff names files that git ignores, remind the user to check they are in this folder before work that needs them. Don't open them.
+5. **Check how fresh it is.** Look for commits made after the time written in the handoff.
+   - **Fresh:** same branch, no new commits, under 2 days old. Go on.
+   - **Stale:** new commits, changes in the key files, or over 2 days old. List what changed in two or three lines, then go on unless something contradicts the first next step.
+6. **Confirm in three lines at most:** the branch, the goal, and the step you are starting on. Then start it. Don't ask permission for that first step unless the checks above found a conflict.
+7. **Keep it current.** When a next step is finished, tick it off in HANDOFF.md.
 
 ## Rules
-- Git is the source of truth; the handoff is notes. If they disagree, say so and go with git.
-- Respect the Gotchas section: don't retry something it says already failed without a new reason.
-- Starting Next #1 without asking never overrides the user's standing rules (CLAUDE.md, project instructions). Still ask before committing, pushing, deploying or anything else those rules say to confirm.
+
+- Git is the source of truth and the handoff is notes. If they disagree, say so and go with git.
+- Respect the Gotchas section. Don't retry something it says already failed without a new reason.
+- Starting the first step without asking never overrides the user's standing rules for the project. Still ask before committing, pushing, deploying or anything else those rules say to confirm.
+
+From [Automation Squad](https://automationsquad.ai). MIT license.
