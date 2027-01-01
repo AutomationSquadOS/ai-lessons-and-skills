@@ -1,5 +1,5 @@
 name: Release the MCP bundle
-# On a version tag: test, pack the server into one .mcpb file, attach it to a GitHub Release,
+# On a version tag (pushed, or made with a release on github.com): test, pack the server into one .mcpb file, attach it to a GitHub Release,
 # and list that version in the official MCP Registry. No keys: GitHub signs the request.
 on:
   push:
@@ -25,9 +25,12 @@ jobs:
       - name: Create the release
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          gh release create "$GITHUB_REF_NAME" automation-squad-lessons.mcpb \
-            --title "Automation Squad Lessons $GITHUB_REF_NAME" \
-            --notes "Read-only MCP server with the free lessons, prompts and skills from https://automationsquad.ai/learn/ . Open the .mcpb file in an app that takes MCP bundles, or run: npx -y github:AutomationSquadOS/ai-lessons-and-skills"
+          NOTES="Read-only MCP server with the free lessons, prompts and skills from https://automationsquad.ai/learn/ . Open the .mcpb file in an app that takes MCP bundles, or run: npx -y github:AutomationSquadOS/ai-lessons-and-skills"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" automation-squad-lessons.mcpb --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" automation-squad-lessons.mcpb --title "Automation Squad Lessons $GITHUB_REF_NAME" --notes "$NOTES"
+          fi
       - name: Point server.json at this release
         run: |
           V="${GITHUB_REF_NAME#v}"
