@@ -1,0 +1,17 @@
+item,measure,value,unit,as_of,source_url
+Gemini without a plan,Price per month,0,US dollars,2027-01-01,https://gemini.google/subscriptions/
+Google AI Plus,Price per month,4.99,US dollars,2027-01-01,https://gemini.google/subscriptions/
+Google AI Pro,Price per month,19.99,US dollars,2027-01-01,https://gemini.google/subscriptions/
+Google AI Ultra 5x,Price per month,99.99,US dollars,2027-01-01,https://gemini.google/subscriptions/
+Google AI Ultra 20x,Price per month,199.99,US dollars,2027-01-01,https://gemini.google/subscriptions/
+Google AI Pro,Price per year,199.99,US dollars,2027-01-01,https://one.google.com/about/google-ai-plans/
+Gemini without a plan,Cloud storage,15,GB,2027-01-01,https://gemini.google/subscriptions/
+Google AI Plus,Cloud storage,400,GB,2027-01-01,https://gemini.google/subscriptions/
+Google AI Pro,Cloud storage,5000,GB,2027-01-01,https://gemini.google/subscriptions/
+Google AI Ultra 5x,Cloud storage,20000,GB,2027-01-01,https://gemini.google/subscriptions/
+Google AI Ultra 20x,Cloud storage,30000,GB,2027-01-01,https://gemini.google/subscriptions/
+Gemini without a plan,Context window,32000,tokens,2027-01-01,https://support.google.com/gemini/answer/16275805?hl=en
+Google AI Plus,Context window,128000,tokens,2027-01-01,https://support.google.com/gemini/answer/16275805?hl=en
+Google AI Pro,Context window,1000000,tokens,2027-01-01,https://support.google.com/gemini/answer/16275805?hl=en
+Google AI Ultra 5x,Context window,1000000,tokens,2027-01-01,https://support.google.com/gemini/answer/16275805?hl=en
+Google AI Ultra 20x,Context window,1000000,tokens,2027-01-01,https://support.google.com/gemini/answer/16275805?hl=en

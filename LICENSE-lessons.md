@@ -1,6 +1,6 @@
 # License for the lesson files
 
-Everything under `courses/`, and `catalog.json`, is © 2026-2027 Automation Squad and is licensed under
+Everything under `courses/` and `data/`, and `catalog.json`, is © 2026-2027 Automation Squad and is licensed under
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 You may copy, share and adapt these files for any purpose, including commercially, as long as you:

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/**", "mcp/**", "skills/**", "package.json", ".claude-plugin/plugin.json", "LICENSE", ".github/workflows/rebuild.yml"]
+    paths: ["tools/**", "data/**", "mcp/**", "skills/**", "package.json", ".claude-plugin/plugin.json", "LICENSE", ".github/workflows/rebuild.yml"]
 permissions:
   contents: write
 concurrency: rebuild
@@ -20,6 +20,7 @@ jobs:
         with: { node-version: 22 }
       - run: python3 tools/build.py
       - run: python3 tools/plugin.py
+      - run: python3 tools/data.py
       - run: npm ci && npm test
       - name: Commit if anything changed
         run: |

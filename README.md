@@ -112,6 +112,10 @@ To check it yourself: `git clone` this repository, then `npm ci && npm test`.
 
 [`dataset/`](dataset/) holds the same lessons and prompts as JSON Lines files, one per course, with a dataset card, for anyone who wants them as data.
 
+## Comparison tables
+
+[`data/`](data/) has six small CSV files of real numbers, such as what each AI plan costs and how much water and electricity a question uses. Every row has its source link and the day it was read.
+
 ## Privacy
 
 - The lessons, skills and dataset are plain files. Reading them sends us nothing.

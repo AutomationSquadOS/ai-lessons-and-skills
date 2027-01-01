@@ -1,0 +1,15 @@
+item,measure,value,unit,as_of,source_url
+ChatGPT Free,Price per month,0,US dollars,2027-01-01,https://learn.chatgpt.com/docs/pricing
+ChatGPT Go,Price per month,8,US dollars,2027-01-01,https://learn.chatgpt.com/docs/pricing
+ChatGPT Plus,Price per month,20,US dollars,2027-01-01,https://learn.chatgpt.com/docs/pricing
+ChatGPT Pro (lowest tier),Price per month,100,US dollars,2027-01-01,https://learn.chatgpt.com/docs/pricing
+ChatGPT Pro (middle tier),Price per month,200,US dollars,2027-01-01,https://learn.chatgpt.com/docs/pricing
+ChatGPT Pro (highest tier),Price per month,500,US dollars,2027-01-01,https://learn.chatgpt.com/docs/pricing
+ChatGPT Business Standard,"Price per seat per month, billed monthly",25,US dollars,2027-01-01,https://openai.com/business/pricing/
+ChatGPT Business Standard,"Price per seat per month, billed yearly",20,US dollars,2027-01-01,https://openai.com/business/pricing/
+ChatGPT Business Premium,"Price per seat per month, billed monthly",125,US dollars,2027-01-01,https://openai.com/business/pricing/
+ChatGPT Business Premium,"Price per seat per month, billed yearly",100,US dollars,2027-01-01,https://openai.com/business/pricing/
+ChatGPT Free,"Context window, GPT Instant",27000,tokens,2026-12-15,https://chatgpt.com/pricing/
+ChatGPT Go,"Context window, GPT Instant",54000,tokens,2026-12-15,https://chatgpt.com/pricing/
+ChatGPT Plus,"Context window, GPT Instant",54000,tokens,2026-12-15,https://chatgpt.com/pricing/
+ChatGPT Pro,"Context window, GPT Instant",128000,tokens,2026-12-15,https://chatgpt.com/pricing/

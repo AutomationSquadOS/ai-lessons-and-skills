@@ -1,0 +1,13 @@
+item,measure,value,unit,as_of,source_url
+Typical question (median),Electricity,0.33,watt-hours,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Average question,Electricity,2.9,watt-hours,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Large question (90th percentile),Electricity,2.7,watt-hours,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Typical question (median),Water used at the data center,0.002,milliliters,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Average question,Water used at the data center,0.97,milliliters,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Large question (90th percentile),Water used at the data center,1.0,milliliters,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Typical question (median),Water used to make the electricity (US sites),0.91,milliliters,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Average question,Water used to make the electricity (US sites),11,milliliters,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Large question (90th percentile),Water used to make the electricity (US sites),11,milliliters,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Typical question (median),Carbon emissions (US sites),0.15,grams CO2e,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Average question,Carbon emissions (US sites),1.5,grams CO2e,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+Large question (90th percentile),Carbon emissions (US sites),1.5,grams CO2e,2027-01-01,https://openai.com/index/how-much-water-and-electricity-does-ai-use/

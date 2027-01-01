@@ -1,0 +1,12 @@
+item,measure,value,unit,as_of,source_url
+Claude Free,Price per month,0,US dollars,2027-01-01,https://claude.com/pricing
+Claude Pro,Price per month,20,US dollars,2027-01-01,https://claude.com/pricing
+Claude Max,Price per month,100,US dollars,2027-01-01,https://claude.com/pricing
+Claude Ultra,Price per month,200,US dollars,2027-01-01,https://claude.com/pricing
+Claude Pro,Usage compared with Pro,1,times,2027-01-01,https://claude.com/pricing
+Claude Max,Usage compared with Pro,5,times,2027-01-01,https://claude.com/pricing
+Claude Ultra,Usage compared with Pro,10,times,2027-01-01,https://claude.com/pricing
+Claude Team Standard,"Price per seat per month, billed monthly",25,US dollars,2027-01-01,https://claude.com/pricing
+Claude Team Standard,"Price per seat per month, billed yearly",20,US dollars,2027-01-01,https://claude.com/pricing
+Claude Team Premium,"Price per seat per month, billed monthly",125,US dollars,2027-01-01,https://claude.com/pricing
+Claude Team Premium,"Price per seat per month, billed yearly",100,US dollars,2027-01-01,https://claude.com/pricing

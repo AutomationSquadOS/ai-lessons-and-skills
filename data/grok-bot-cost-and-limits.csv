@@ -1,0 +1,13 @@
+item,measure,value,unit,as_of,source_url
+Grok Plus,Price per month,8,US dollars,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Premium,Price per month,30,US dollars,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Super,Price per month,100,US dollars,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Ultra,Price per month,200,US dollars,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Plus,Price per year,80,US dollars,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Premium,Price per year,300,US dollars,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Super,Price per year,1000,US dollars,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Ultra,Price per year,2000,US dollars,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Plus,Included usage compared with Plus,1,times,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Premium,Included usage compared with Plus,4,times,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Super,Included usage compared with Plus,15,times,2027-01-01,https://docs.grok.com/x-subscription/pricing
+Grok Ultra,Included usage compared with Plus,50,times,2027-01-01,https://docs.grok.com/x-subscription/pricing
