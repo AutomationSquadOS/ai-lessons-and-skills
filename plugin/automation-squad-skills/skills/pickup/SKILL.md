@@ -9,7 +9,7 @@ Goal: resume from the last session's HANDOFF.md safely, without the user re-expl
 
 ## Steps
 
-1. **Find it.** Look for `HANDOFF.md` at the repo root (`git rev-parse --show-toplevel`). If it's missing, run `git worktree list` and check each worktree for one. If you find it in another folder, tell the user to start the session in that folder (terminal: `cd "<folder>" && claude "/pickup"`; desktop app: choose that folder with Worktree off and type `/pickup`). If none exists, say so in one line and ask what to work on.
+1. **Find it.** Look for `HANDOFF.md` at the repo root (`git rev-parse --show-toplevel`). If it's missing, run `git worktree list` and check each worktree for one. If you find it in another folder, tell the user to start the session in that folder (terminal: `cd "<folder>" && claude "Continue where we left off"`; desktop app: choose that folder with Worktree off and type `Continue where we left off`). If none exists, say so in one line and ask what to work on.
 2. **Read it fully** before doing anything.
 3. **Verify location:**
    ```bash
@@ -21,7 +21,7 @@ Goal: resume from the last session's HANDOFF.md safely, without the user re-expl
    If the folder or branch doesn't match the handoff, stop and give the exact fix:
    - If `git worktree list` shows the handoff's branch checked out in another folder, the fix is to open that folder. `git switch` will fail there, because a branch can be checked out in only one folder at a time.
    - Otherwise give the exact `cd` or `git switch`. Don't switch branches yourself if there are uncommitted changes.
-4. **Check local-only files.** If the handoff lists local-only files (such as `.env.local`), check they exist here by name. If any are missing, say which ones before starting work that needs them. Never print their contents.
+4. **Mention setup files.** If the handoff names setup files that git ignores, remind the user to check they are in this folder before work that needs them. Don't open them.
 5. **Freshness check** (what changed since the handoff was written), using the handoff's UTC time:
    ```bash
    git log --oneline --since="<handoff UTC time, e.g. 2026-01-15T17:05:00Z>"

@@ -44,6 +44,7 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 | [AI for executive assistants](courses/ai-for-executive-assistants/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for finance](courses/ai-for-finance/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for financial advisors](courses/ai-for-financial-advisors/README.md) | 6 | 10 | December 29, 2026 |
+| [AI for government](courses/ai-for-government/README.md) | 11 | 13 | January 1, 2027 |
 | [AI for HR and recruiting](courses/ai-for-hr/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for insurance agents](courses/ai-for-insurance-agents/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for lawyers](courses/ai-for-lawyers/README.md) | 6 | 15 | December 29, 2026 |
@@ -120,7 +121,7 @@ To check it yourself: `git clone` this repository, then `npm ci && npm test`.
 
 ## How this stays current
 
-The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) reads the site's sitemap and each course's public download, and rewrites `courses/`, `dataset/` and `catalog.json`. A [daily job](.github/workflows/rebuild.yml) runs it and commits only when something changed. [`plugin/`](plugin/automation-squad-skills/) is a copy of the skills alone, made by [`tools/plugin.py`](tools/plugin.py) for the Claude plugin directory. To fix a lesson, open an issue; the fix is made on the site and arrives here on the next run.
+The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) reads the site's sitemap and each course's public download, and rewrites `courses/`, `dataset/` and `catalog.json`. A [daily job](.github/workflows/rebuild.yml) runs it and commits only when something changed. [`plugin/`](plugin/automation-squad-skills/) is a smaller edition of the skills, without scripts, made by [`tools/plugin.py`](tools/plugin.py) for the Claude plugin directory. To fix a lesson, open an issue; the fix is made on the site and arrives here on the next run.
 
 ## What was not verified
 

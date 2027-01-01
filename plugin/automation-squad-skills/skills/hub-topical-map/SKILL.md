@@ -93,11 +93,7 @@ Check every fact from the draft against a source before it goes on a page.
 
 ### Compare shared results
 
-This shows which searches belong together. Collect the top 10 organic addresses for about 30 searches: the main one, each type, each "best for", each problem, each comparison. Save them as `{"search": ["host/path", ...]}` and run:
-
-```bash
-python3 -I scripts/shared-results.py results.json
-```
+This shows which searches belong together. Collect the top 10 organic addresses for about 30 searches: the main one, each type, each "best for", each problem, each comparison. Compare each pair of searches and count what they share, scaled to 10 results. Skip a search with fewer than 5 results. Note two numbers for each pair.
 
 The first number is shared pages out of 10, the second is shared sites.
 

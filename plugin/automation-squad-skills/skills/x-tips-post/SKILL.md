@@ -27,7 +27,7 @@ Run these on every draft and report only the ones that fail:
 
 - **Count matches headline.** If it says "3 steps" and lists 11, fix the number.
 - **Factual claims.** Model names, prices, "free" or "low cost" labels, feature names. If a product or model is named, search to confirm it is current and described correctly before putting it in the final post. Flag anything that could not be confirmed.
-- **Handles.** Never guess or shorten a handle (@elon is not @elonmusk). Tell the user to copy handles from the profile.
+- **Handles.** Never guess or shorten a handle (`@elon` is not `@elonmusk`). Tell the user to copy handles from the profile.
 - **Personal-result claims.** A hook like "I stopped hitting my limit" must be true. If unsure, say so in one line and offer the truthful variant ("How I'm cutting...").
 - **Typos and consistency.** Product name capitalization (n8n, ChatGPT), apostrophes, "bot/s".
 

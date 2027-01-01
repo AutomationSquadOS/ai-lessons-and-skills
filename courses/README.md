@@ -21,6 +21,7 @@ One folder per course, one folder per lesson. Built by `tools/build.py` from aut
 | [AI for executive assistants](ai-for-executive-assistants/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for finance](ai-for-finance/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for financial advisors](ai-for-financial-advisors/README.md) | 6 | 10 | December 29, 2026 |
+| [AI for government](ai-for-government/README.md) | 11 | 13 | January 1, 2027 |
 | [AI for HR and recruiting](ai-for-hr/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for insurance agents](ai-for-insurance-agents/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for lawyers](ai-for-lawyers/README.md) | 6 | 15 | December 29, 2026 |

@@ -1892,6 +1892,150 @@
    ]
   },
   {
+   "slug": "ai-for-government",
+   "name": "AI for government",
+   "url": "https://automationsquad.ai/learn/ai-for-government/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from US federal rules, state agencies, the University of North Carolina's School of Government, Harvard's procurement guides, national surveys and the other sources listed at the end of each lesson. The prompts and examples are ours, the towns and numbers in them are invented, and the prompts have not been run. It isn't legal, tax or procurement advice. Your state's law comes first, and your attorney knows it.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-government/ai-for-government-files.zip",
+   "templates": [
+    "ai-policy.md",
+    "budget-one-page.md",
+    "meeting-minutes.md",
+    "proposal-scoresheet.csv",
+    "public-notice.md",
+    "records-request-log.csv",
+    "rfp-example.md",
+    "rfp-template.md",
+    "staff-report.md"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "Your office, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-government/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see every job in a small government office and pick the first one for AI.",
+     "prompts": [
+      "Find the first job for AI in our office"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "What to keep out",
+     "url": "https://automationsquad.ai/learn/ai-for-government/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to tell what's safe to paste, and remember that a chat can be a public record.",
+     "prompts": [
+      "A card for every desk"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "ai-policy",
+     "title": "A one-page AI policy",
+     "url": "https://automationsquad.ai/learn/ai-for-government/ai-policy/",
+     "folder": "03-ai-policy",
+     "goal": "You will be able to put a short rule in front of your council that staff will really follow.",
+     "prompts": [
+      "Try to break our AI policy"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "meeting-minutes",
+     "title": "Minutes without the long night",
+     "url": "https://automationsquad.ai/learn/ai-for-government/meeting-minutes/",
+     "folder": "04-meeting-minutes",
+     "goal": "You will be able to get from a recording to draft minutes you can stand behind.",
+     "prompts": [
+      "Draft the action minutes"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "staff-report",
+     "title": "A staff report they'll read",
+     "url": "https://automationsquad.ai/learn/ai-for-government/staff-report/",
+     "folder": "05-staff-report",
+     "goal": "You will be able to write a report with the ask on top and the cost where people look for it.",
+     "prompts": [
+      "Read my report like a tired council member",
+      "Draft a resolution too"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "rfp-template",
+     "title": "An RFP people want to answer",
+     "url": "https://automationsquad.ai/learn/ai-for-government/rfp-template/",
+     "folder": "06-rfp-template",
+     "goal": "You will be able to write a request for proposals that gets you more than one bid.",
+     "prompts": [
+      "Read my RFP like a small company"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "score-proposals",
+     "title": "Score the proposals",
+     "url": "https://automationsquad.ai/learn/ai-for-government/score-proposals/",
+     "folder": "07-score-proposals",
+     "goal": "You will be able to turn proposals into points, and see when the formula picked the winner.",
+     "prompts": [
+      "Where does it say that?"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "records-request",
+     "title": "Answer a records request",
+     "url": "https://automationsquad.ai/learn/ai-for-government/records-request/",
+     "folder": "08-records-request",
+     "goal": "You will be able to send a clear answer on time, and black things out so they stay out.",
+     "prompts": [
+      "Help me answer a records request",
+      "I want to ask for records"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "public-notice",
+     "title": "A notice people understand",
+     "url": "https://automationsquad.ai/learn/ai-for-government/public-notice/",
+     "folder": "09-public-notice",
+     "goal": "You will be able to turn a notice or letter into something a busy neighbor gets the first time.",
+     "prompts": [
+      "Make this notice easy to read"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "tax-bill",
+     "title": "What the budget does to one bill",
+     "url": "https://automationsquad.ai/learn/ai-for-government/tax-bill/",
+     "folder": "10-tax-bill",
+     "goal": "You will be able to answer \"how much more will I pay?\" with a number and a reason.",
+     "prompts": [
+      "Explain our tax change in plain words"
+     ]
+    },
+    {
+     "n": 11,
+     "slug": "accessible-documents",
+     "title": "Documents everyone can read",
+     "url": "https://automationsquad.ai/learn/ai-for-government/accessible-documents/",
+     "folder": "11-accessible-documents",
+     "goal": "You will be able to post a file that works with a screen reader, and know your deadline.",
+     "prompts": [
+      "Find what a screen reader would trip on"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "ai-for-hr",
    "name": "AI for HR and recruiting",
    "url": "https://automationsquad.ai/learn/ai-for-hr/",
