@@ -1,0 +1,15 @@
+Packing list,,Invoice number:,,PO number:,,Date:,
+Seller:,,,,Buyer:,,,
+Ship to:,,,,Marks on the boxes:,,,
+Box numbers (from - to),Item number,What is in the box,Number of boxes,Pieces in one box,Pieces in all,Weight of one full box,Size of one box
+,,,,,"=D5*E5",,
+,,,,,"=D6*E6",,
+,,,,,"=D7*E7",,
+,,,,,"=D8*E8",,
+,,,,,"=D9*E9",,
+,,,,,"=D10*E10",,
+TOTAL,,,=SUM(D5:D10),,=SUM(F5:F10),,
+Does the total match the invoice? Yes / no,,,,,,,
+Number of pallets:,,Total weight with pallets:,,,,,
+
+From the free course at https://automationsquad.ai/learn/ai-for-supply-chain/

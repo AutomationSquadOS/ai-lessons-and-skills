@@ -1,6 +1,6 @@
 # Gemini
 
-The files for the free Gemini course at [automationsquad.ai/learn/gemini/](https://automationsquad.ai/learn/gemini/). 14 lessons, 28 prompts.
+The files for the free Gemini course at [automationsquad.ai/learn/gemini/](https://automationsquad.ai/learn/gemini/). 15 lessons, 29 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
@@ -17,7 +17,8 @@ The files for the free Gemini course at [automationsquad.ai/learn/gemini/](https
 | 11 | [Make videos, songs and storybooks](11-videos-and-music/README.md) | 3 | [page](https://automationsquad.ai/learn/gemini/videos-and-music/) |
 | 12 | [What Gemini remembers about you](12-what-gemini-remembers/README.md) | 2 | [page](https://automationsquad.ai/learn/gemini/what-gemini-remembers/) |
 | 13 | [Find, share, save and delete chats](13-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/gemini/privacy-and-deleting/) |
-| 14 | [How to turn off Gemini](14-turn-off-gemini/README.md) | 1 | [page](https://automationsquad.ai/learn/gemini/turn-off-gemini/) |
+| 14 | [Change or cancel a Google AI plan](14-cancel-subscription/README.md) | 1 | [page](https://automationsquad.ai/learn/gemini/cancel-subscription/) |
+| 15 | [How to turn off Gemini](15-turn-off-gemini/README.md) | 1 | [page](https://automationsquad.ai/learn/gemini/turn-off-gemini/) |
 
 ## Every prompt in one place
 

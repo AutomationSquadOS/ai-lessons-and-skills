@@ -101,6 +101,23 @@ Quote the sentence each answer came from.
 
 ----------
 
+A report you can check
+From the lesson "Research a question with Copilot"
+
+Question: [should we renew our contract with X?]
+Who reads it: [my manager], who has [5 minutes].
+Use: [my emails and files from the last 12 months] and [the supplier's own website].
+Give me:
+1. Your answer in two sentences
+2. The three facts it rests on, each with a link and the date of the source
+3. What speaks against it
+4. What you couldn't find
+Keep what our files say apart from what the web says.
+If two sources disagree, show both. Don't pick one quietly.
+At most one page.
+
+----------
+
 Describe your first agent
 From the lesson "Copilot agents, Cowork and Copilot Studio"
 
@@ -110,6 +127,31 @@ Each answer: three sentences at most, then the name of the file it came from.
 If the answer isn't there, say "I can't find that" and send people to [name or address].
 It must never give [legal / medical / pay] advice or guess a number.
 Suggest four starter questions people here would really ask.
+
+----------
+
+A Monday morning look at your week
+From the lesson "Schedule a prompt in Copilot"
+
+Look at my calendar, email and Teams messages.
+Give me this week on one page:
+1. Meetings where I have to present or decide something, with the day and time
+2. Emails from the last 7 days that ask me for something and have no reply from me. Name the sender and quote the request
+3. Two meetings that overlap, if there are any
+4. The one thing to do first today, and why
+At most 12 lines. Link each item.
+If you can't open something, say so. Don't send, accept or change anything.
+
+----------
+
+Prepare for the same meeting every week
+From the lesson "Schedule a prompt in Copilot"
+
+My next meeting called [name] is today.
+Read last time's notes, the emails between us since then, and files shared for it.
+Tell me: what was promised and by whom, what is still open, and one question I should ask.
+Five lines at most, with a link for each.
+If there are no notes, say so and stop.
 
 ----------
 

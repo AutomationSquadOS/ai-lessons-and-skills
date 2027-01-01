@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/**", "mcp/**", "skills/**", "package.json", ".github/workflows/rebuild.yml"]
+    paths: ["tools/**", "mcp/**", "skills/**", "package.json", ".claude-plugin/plugin.json", "LICENSE", ".github/workflows/rebuild.yml"]
 permissions:
   contents: write
 concurrency: rebuild
@@ -19,10 +19,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: python3 tools/build.py
+      - run: python3 tools/plugin.py
       - run: npm ci && npm test
       - name: Commit if anything changed
         run: |
-          git add -A courses dataset catalog.json README.md
+          git add -A courses dataset plugin catalog.json README.md
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git -c user.name="lesson-files-builder" -c user.email="actions@users.noreply.github.com" commit -m "Rebuild lesson files from automationsquad.ai"
           git push

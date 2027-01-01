@@ -79,6 +79,30 @@ From the lesson "Get good work from Claude Code"
 
 ----------
 
+Write me a test list I can do by hand
+From the lesson "Check what Claude Code built"
+
+Look at what we built in this folder. I can't read code.
+Write a test list of at most 12 things I can do by clicking and typing.
+For each: what to do, what should happen, and what it means if it doesn't.
+Include: an empty form, a very long name, a wrong email address, the back button, a phone-sized screen, and pressing the button twice.
+Put anything that touches money, logins or other people's details at the top.
+Then name what I can't test by hand, and what you'd do about it.
+Don't change any files yet.
+
+----------
+
+Ask another AI for a second opinion
+From the lesson "Check what Claude Code built"
+
+Review this project as if you'd never seen it. Don't change any files.
+It is meant to: [what it does, in two sentences].
+Find up to 5 problems a real user would hit, worst first.
+For each: the steps to make it happen, the file, and how sure you are.
+If you find none, say so. Don't fill the list with style remarks.
+
+----------
+
 A reviewer that can't change your work
 From the lesson "Claude Code subagents"
 
@@ -271,3 +295,35 @@ Don't change anything yet.
 4. Tell me what you'd need from me to avoid guessing.
 
 Wait for my OK before you edit.
+
+----------
+
+Remove the official install on Mac or Linux
+From the lesson "Uninstall Claude Code, or fix it"
+
+rm -f ~/.local/bin/claude
+rm -rf ~/.local/share/claude
+
+----------
+
+How do I uninstall it on Windows?
+From the lesson "Uninstall Claude Code, or fix it"
+
+Remove-Item -Path "$env:USERPROFILE\.local\bin\claude.exe" -Force
+Remove-Item -Path "$env:USERPROFILE\.local\share\claude" -Recurse -Force
+
+----------
+
+How do I delete the settings and history too?
+From the lesson "Uninstall Claude Code, or fix it"
+
+rm -rf ~/.claude
+rm ~/.claude.json
+
+----------
+
+"command not found: claude" right after installing
+From the lesson "Uninstall Claude Code, or fix it"
+
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc

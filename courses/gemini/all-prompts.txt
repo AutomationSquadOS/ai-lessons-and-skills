@@ -327,6 +327,20 @@ Use headings and short lines. Add nothing we didn't talk about.
 
 ----------
 
+Plan a storage clean-up
+From the lesson "Change or cancel a Google AI plan"
+
+My Google AI plan ends on [date]. I need to be under 15 GB by then.
+I use: Gmail [_ GB], Drive [_ GB], Photos [_ GB].
+I have a computer with [_ GB] free: [yes / no].
+Give me a plan in short sittings of 20 minutes, biggest win first.
+For each sitting: where to click, what to look for, and a search I can paste, such as larger:10M in Gmail.
+Tell me what to download before I delete it.
+Remind me where the trash still counts toward my storage.
+Don't delete anything yourself.
+
+----------
+
 Ask your admin to switch it off
 From the lesson "How to turn off Gemini"
 

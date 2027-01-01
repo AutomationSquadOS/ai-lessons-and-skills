@@ -7,7 +7,7 @@ description: Plan, add and check the links between a website's own pages, includ
 
 Connect a site's pages so readers find the next answer and Google can find every page and tell what it is about.
 
-Where it sits: the `hub-topical-map` skill in this repo decides which pages exist, and this skill connects them. It works without that skill too.
+Where it sits: the companion `hub-topical-map` skill decides which pages exist, and this skill connects them. It works without that skill too.
 
 Defaults: do the audit and write the plan without stopping to ask. Apply link changes only where the user has said you may change the site, and only after they pass step 7. Always ask before deleting a live page or redirecting it away. Links between different websites are out of scope.
 

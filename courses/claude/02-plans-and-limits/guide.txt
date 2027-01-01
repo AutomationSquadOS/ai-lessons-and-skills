@@ -127,7 +127,7 @@ Two offers make December a poor guide to normal use. Wait until the second week 
 
 ### How do I cancel or get a refund?
 
-Cancel at least 24 hours before the next billing date. You keep the plan until the period you paid for ends. Payments are generally not refunded, with exceptions for local law and fraud. In the EEA or UK you may get one within 14 days, reduced by what you used.
+[Cancel, refund, gifts and Claude bills](https://automationsquad.ai/learn/claude/cancel-subscription/) has every step. In short: cancel at least 24 hours before the next billing date. You keep the plan until the period you paid for ends. Payments are generally not refunded, with exceptions for local law and fraud. In the EEA or UK you may get one within 14 days, reduced by what you used.
 
 | Where you subscribed | What to do |
 | --- | --- |

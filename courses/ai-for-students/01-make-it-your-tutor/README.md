@@ -19,7 +19,7 @@ You nod along, it all makes sense, and then the test comes and it's gone. The fi
 | --- | --- |
 | ChatGPT | "Study and learn" in the tools menu |
 | Gemini | "Guided Learning" |
-| Claude | Customize, then Skills. Browse for "Learning" and add it |
+| Claude | No study button. Look for a "Learning" skill under Customize, Skills, Discover. If you don't see one, paste the request below |
 | Any app | The request below does the same job |
 
 ## Steps
@@ -95,7 +95,7 @@ For each topic: what I should be able to do, and which of my pages covers it. Do
 
 - OpenAI: study mode in ChatGPT: https://openai.com/index/chatgpt-study-mode/
 - Google: Guided Learning in Gemini: https://edu.google.com/ai/guided-learning/
-- Claude help: the Learning style is now a skill: https://support.claude.com/en/articles/10181068-configure-and-use-styles
+- Claude help: skills now set how Claude answers: https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features
 
 This course was written with AI help, using Claude, which Anthropic makes. The facts come from Cornell, Vanderbilt, USC, APA Style, OpenAI, Anthropic and the sources listed at the end of each lesson. The prompts and examples are ours. Where a lesson says "A real run by Claude", Claude ran its prompt once on the date shown. The other prompts have not been run. Your teacher's rule always wins over ours.
 

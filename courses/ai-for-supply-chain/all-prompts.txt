@@ -1,0 +1,184 @@
+Find my first supply chain job for AI
+From the lesson "Your supply chain, job by job"
+
+I run a small [import, wholesale, distribution] business. What we sell: [list]. Where we buy it: [countries or local]. Suppliers: [number]. Who we sell to: [shops, other businesses, the public]. Who does the buying: [me, one person].
+
+Help me find the first job to do with AI. Ask me one question at a time, up to seven, and wait for each answer. Cover: finding suppliers, comparing quotes, orders that arrive wrong, late orders, paperwork, too much stock, and running out.
+
+Then make a table: the job, how many times a month, what a mistake costs, and how I'd check AI's work.
+
+Pick ONE to start with and say why. Put sums under "use a calculator". Put tariff codes, duty rates and customs rules under "ask a customs broker".
+
+Don't name products to buy. Don't tell me how much I'd save. If none of this is worth doing, say so.
+
+----------
+
+Write our one-page AI rule
+From the lesson "What to keep out"
+
+Write a one-page rule about using AI for a small business that buys and resells goods. Plain words. No legal language.
+
+About us: [people, what we sell, where we buy]. AI tools people use: [list, or "I don't know"].
+
+It must say:
+1. What never goes in: bank details, logins, customer lists, signed contracts, anything a supplier or customer told us to keep secret
+2. What goes in with names taken off: quotes, purchase orders, emails
+3. AI never picks a tariff code, a duty rate or a country of origin. Say who does: [broker or role]
+4. AI never decides if an email or a bank change is real. Somebody calls a number we already had: [role]
+5. Who reads anything before it goes to a supplier or customer: [role]
+6. What to do if somebody pasted the wrong thing: tell [role] today, no trouble for saying so
+
+Keep it to one page. End with a line for a name and a date. List anything you had to guess.
+
+----------
+
+What doesn't match about this supplier?
+From the lesson "Is this supplier real?"
+
+I'm thinking of buying from a new supplier. Compare what I have and tell me what doesn't match. Don't tell me if they're real. You can't know that.
+
+What I'm buying: [product, quantity]
+1. From their website or marketplace page: [paste]
+2. From their license or inspection report: [paste the text]
+3. From their quote or emails: [paste, with the full address it came from]
+4. Name and country on the bank account: [ ]
+
+Make a table: company name, address, what they make, years in business, email address after the @, bank account name. Put each source side by side, word for word. Mark each row SAME, DIFFERENT or MISSING.
+
+Then:
+- List signs they're a trading company and not the factory. That's fine, I just want to know
+- Write eight short questions, most important first. Include one only the real maker could answer
+- Write a polite email asking for a sample and for two customers I can call
+- List anything that pushes me to hurry or pay another way
+
+Don't look anything up for me. Don't say "looks safe."
+
+----------
+
+Put these quotes side by side
+From the lesson "Compare quotes that don't match"
+
+Here are quotes for the same product from [number] suppliers. Names are taken off.
+
+What I asked for: [paste your request]
+Supplier A: [paste]
+Supplier B: [paste]
+Supplier C: [paste]
+
+Make a table with one column for each supplier and these rows: price, what the price is for (piece, pack, carton), smallest order, price at [my quantity], what's in the price (packaging, printing, testing), tooling or setup fees, samples, delivery term and place, days to make it, payment terms, currency, how long the quote is good.
+
+Copy the exact words from each quote. If it isn't there, write NOT STATED. Don't work out a price yourself. If two quotes use different units, say so and leave the sum to me.
+
+Then:
+1. List where a supplier quoted something different from what I asked for
+2. Write one short email to each supplier that asks only for what's missing
+3. Write one honest line I can use to ask each one for a better price, such as a bigger order or a later date
+
+Don't pick a winner. Don't tell me what the product should cost.
+
+----------
+
+What did I leave out of my landed cost?
+From the lesson "What it costs when it gets here"
+
+I import [product] from [country] to [city]. I buy [quantity] at a time. Delivery term on the quote: [for example FOB and the port].
+
+Costs I have so far: [paste the list with amounts]
+From a calculator: one piece costs me [ ] when it gets here, and I sell it for [ ].
+
+1. List costs importers like me often have that aren't on my list, most likely first. Say who usually sends that bill. Don't put a dollar amount on them
+2. Look at the delivery term. Which parts of the trip am I paying for that the quote doesn't include?
+3. List what could make this shipment cost more after it leaves, such as storage, an exam or a wrong form
+4. Write six questions for my customs broker. One must ask for the full duty rate today, with every added tariff, for this code and country
+5. Write three questions for the freight company about what their price leaves out
+
+Don't give me a duty rate or a tariff code. Don't redo my math.
+
+----------
+
+Help me look up this tariff code
+From the lesson "Find the tariff code"
+
+I need to find the US tariff code for a product. You are not giving me the final code. You're helping me search and ask good questions.
+
+Product: [what it is, in plain words]
+Made of: [each material and about how much of the weight]
+What it's for, and who uses it: [ ]
+How it's sold: [alone, in a set, with what]
+Powered or not: [ ]
+
+1. Ask me for any fact that could change the code, one question at a time, up to six
+2. List the words customs would use for this product. I'll search rulings.cbp.gov with them
+3. Name up to four headings, 4 digits only, that I should read. For each one, say what would make it right and what would rule it out
+4. Say which ONE fact matters most for choosing between them
+5. Write a short description for my customs broker, with facts only
+
+Don't give a 10-digit code. Don't give a duty rate. Don't make up a ruling number. If you're unsure, say so.
+
+----------
+
+Find the holes in my purchase order
+From the lesson "A purchase order with no blanks"
+
+PART ONE. Here is a purchase order I'm about to send: [paste]
+
+Read it like a tired supplier who will take the easy way if it isn't written down.
+1. List everything that's missing or can be read two ways. Check: item, size, color, material, quantity and unit, price and currency, packaging, labels, ship date or arrival date, delivery term and place, how it's shipped, payment terms, what counts as a bad piece, what happens if it's late, who to ask
+2. For each one, write the exact line I should add, with a [blank] for anything only I know
+3. Put the three most expensive ones first
+
+PART TWO. Here is their confirmation: [paste when you have it]
+Compare it with my order, line by line: item, quantity, price, dates, terms, address. Write SAME, CHANGED or MISSING, with the exact words from both. Then write a short, friendly email about each change.
+
+Don't add terms I didn't ask for. Don't call it legal advice. If a line belongs in front of a lawyer, say so.
+
+----------
+
+Do these three papers match?
+From the lesson "Three papers, one story"
+
+Attached are a purchase order, a commercial invoice and a packing list for one shipment to [country]. Compare them. Don't fix anything yourself.
+
+1. Make a table with these rows: seller, buyer, ship-to address, each item, quantity, unit, price for one, total, currency, country of origin, delivery term and place, number of boxes, weight, dates, order number. One column for each paper. Copy what each one says, word for word
+2. Mark each row MATCH, DIFFERENT or NOT ON THIS PAPER. If you can't read something, write CAN'T READ. Never guess a number
+3. List descriptions a stranger wouldn't understand, such as "parts" or "samples", and what fact is missing
+4. Check if freight and insurance are on their own lines
+5. Write one email to the supplier with each fix, numbered, and ask for corrected papers before the goods leave
+
+Don't tell me the value or the country to put down. Those have to be the true ones. Don't say it will clear customs.
+
+----------
+
+Argue with my order size
+From the lesson "How much to order"
+
+I'm about to order stock. Don't tell me how many to buy. Help me find out if my number is wrong.
+
+Product: [ ]. Sold last year: [ ]. Sold in each of the last six months: [list]. In stock now: [ ]. Already on order: [ ].
+From a calculator: cheapest order size [ ], supplier's minimum [ ], money tied up in one order [ ], and it lasts [ ] months.
+
+1. Look at the six months. Is it steady, going up, going down or seasonal? Show me the numbers that say so
+2. Ask me five questions, one at a time, about what could make next year different. Check: one big customer, a season, a new version, shelf life, a price rise, slow suppliers
+3. List three ways I'd end up with too many, and the first sign of each one
+4. List two ways I'd run out, and the first sign of each one
+5. Write a polite email asking the supplier for a smaller first order, two deliveries from one order, or a mix of colors to reach the minimum
+
+Don't make a forecast. Don't round my numbers.
+
+----------
+
+Write to my supplier about their score
+From the lesson "Keep them or drop them"
+
+Here are the facts about one supplier's last [number] orders: [paste the rows, no company name]
+Their score from my sheet: on time [ ]%, good pieces [ ]%, complete [ ]%, answers [ ]%.
+What I did that may have caused some of it: [late payment, changed the order, rushed it]
+What I want: [for example: ship dates they can keep]
+
+1. Tell me what the orders show, and what they don't. Ten orders isn't many
+2. Say if there's a pattern: one product, one month, one kind of mistake
+3. List what might be my fault. Be honest
+4. Write an email under 150 words. Start with something true that they do well. Then two facts with dates. Then one thing I want, with a number and a date. End with a question
+5. Write three questions for a call, in case the real reason is one I can't see
+
+No threats. No "we value our partnership". Simple words, because English may not be their first language. Don't change my numbers.

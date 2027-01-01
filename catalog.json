@@ -287,21 +287,32 @@
     },
     {
      "n": 12,
+     "slug": "claude-plugins",
+     "title": "Claude plugins",
+     "url": "https://automationsquad.ai/learn/claude/claude-plugins/",
+     "folder": "12-claude-plugins",
+     "goal": "You will be able to add a ready-made set of skills and app connections to Claude, and remove it if it doesn't help.",
+     "prompts": [
+      "See if a plugin is worth keeping"
+     ]
+    },
+    {
+     "n": 13,
      "slug": "projects-that-message",
      "title": "Claude projects that message each other",
      "url": "https://automationsquad.ai/learn/claude/projects-that-message/",
-     "folder": "12-projects-that-message",
+     "folder": "13-projects-that-message",
      "goal": "You will be able to split your work into projects and let one hand work to another.",
      "prompts": [
       "Instructions for a website project"
      ]
     },
     {
-     "n": 13,
+     "n": 14,
      "slug": "claude-3d-builds",
      "title": "Design a real object with Claude 3D Builds",
      "url": "https://automationsquad.ai/learn/claude/claude-3d-builds/",
-     "folder": "13-claude-3d-builds",
+     "folder": "14-claude-3d-builds",
      "goal": "You will be able to describe a part you need, check the design and get it ready to print.",
      "prompts": [
       "Describe the part you need",
@@ -309,11 +320,11 @@
      ]
     },
     {
-     "n": 14,
+     "n": 15,
      "slug": "canva-designs",
      "title": "Make Canva designs from Claude",
      "url": "https://automationsquad.ai/learn/claude/canva-designs/",
-     "folder": "14-canva-designs",
+     "folder": "15-canva-designs",
      "goal": "You will be able to ask Claude for a flyer, post or slide deck and finish it in Canva.",
      "prompts": [
       "A flyer with your real details",
@@ -321,22 +332,22 @@
      ]
     },
     {
-     "n": 15,
+     "n": 16,
      "slug": "privacy-and-deleting",
      "title": "Privacy, signing in and deleting",
      "url": "https://automationsquad.ai/learn/claude/privacy-and-deleting/",
-     "folder": "15-privacy-and-deleting",
+     "folder": "16-privacy-and-deleting",
      "goal": "You will be able to stop Claude training on your chats, lock your account, and delete a chat or everything.",
      "prompts": [
       "Ask Claude to find what you shouldn't keep"
      ]
     },
     {
-     "n": 16,
+     "n": 17,
      "slug": "not-working",
      "title": "Claude isn't working",
      "url": "https://automationsquad.ai/learn/claude/not-working/",
-     "folder": "16-not-working",
+     "folder": "17-not-working",
      "goal": "You will be able to read Claude's error message, and know whether to wait, fix something or start over.",
      "prompts": [
       "Move a stuck chat to a fresh one",
@@ -345,15 +356,26 @@
      ]
     },
     {
-     "n": 17,
+     "n": 18,
      "slug": "claude-in-chrome",
      "title": "Let Claude use a website for you",
      "url": "https://automationsquad.ai/learn/claude/claude-in-chrome/",
-     "folder": "17-claude-in-chrome",
+     "folder": "18-claude-in-chrome",
      "goal": "You will be able to have Claude read, click and fill in a web page while you watch, and keep the risky clicks yourself.",
      "prompts": [
       "Copy a messy page into a table",
       "Compare tabs I already have open"
+     ]
+    },
+    {
+     "n": 19,
+     "slug": "cancel-subscription",
+     "title": "Cancel, refund, gifts and Claude bills",
+     "url": "https://automationsquad.ai/learn/claude/cancel-subscription/",
+     "folder": "19-cancel-subscription",
+     "goal": "You will be able to cancel Claude in the right place, ask for a refund, use a gift and understand your bill.",
+     "prompts": [
+      "Decide if you should cancel or move down"
      ]
     }
    ]
@@ -3632,6 +3654,135 @@
    ]
   },
   {
+   "slug": "ai-for-supply-chain",
+   "name": "AI for supply chain",
+   "url": "https://automationsquad.ai/learn/ai-for-supply-chain/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from US customs law and guidance, the FBI, a university operations text, published studies and the other sources listed at the end of each lesson. The prompts and examples are ours, the companies and numbers in them are invented, and the prompts have not been run. It isn't customs, legal, tax or financial advice. A licensed customs broker can give you that.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-supply-chain/ai-for-supply-chain-files.zip",
+   "templates": [
+    "commercial-invoice.md",
+    "landed-cost.csv",
+    "packing-list.csv",
+    "purchase-order.md",
+    "quote-comparison.csv",
+    "quote-request.md",
+    "supplier-scorecard.csv"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "Your supply chain, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see every step from supplier to shelf and pick the first one for AI.",
+     "prompts": [
+      "Find my first supply chain job for AI"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "What to keep out",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to tell what's safe to paste and what AI should never decide.",
+     "prompts": [
+      "Write our one-page AI rule"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "check-a-supplier",
+     "title": "Is this supplier real?",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/check-a-supplier/",
+     "folder": "03-check-a-supplier",
+     "goal": "You will be able to check a new supplier before you send the first dollar.",
+     "prompts": [
+      "What doesn't match about this supplier?"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "compare-quotes",
+     "title": "Compare quotes that don't match",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/compare-quotes/",
+     "folder": "04-compare-quotes",
+     "goal": "You will be able to ask three suppliers the same thing and put the answers side by side.",
+     "prompts": [
+      "Put these quotes side by side"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "landed-cost",
+     "title": "What it costs when it gets here",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/landed-cost/",
+     "folder": "05-landed-cost",
+     "goal": "You will be able to know what one piece really costs by the time it's on your shelf.",
+     "prompts": [
+      "What did I leave out of my landed cost?"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "hts-code",
+     "title": "Find the tariff code",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/hts-code/",
+     "folder": "06-hts-code",
+     "goal": "You will be able to get to a short list of codes, then check them where it counts.",
+     "prompts": [
+      "Help me look up this tariff code"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "purchase-order",
+     "title": "A purchase order with no blanks",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/purchase-order/",
+     "folder": "07-purchase-order",
+     "goal": "You will be able to send an order nobody can read two ways.",
+     "prompts": [
+      "Find the holes in my purchase order"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "shipping-papers",
+     "title": "Three papers, one story",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/shipping-papers/",
+     "folder": "08-shipping-papers",
+     "goal": "You will be able to catch a wrong number on the invoice before customs does.",
+     "prompts": [
+      "Do these three papers match?"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "how-much-to-order",
+     "title": "How much to order",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/how-much-to-order/",
+     "folder": "09-how-much-to-order",
+     "goal": "You will be able to pick an order size on purpose, and see what the supplier's minimum costs you.",
+     "prompts": [
+      "Argue with my order size"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "supplier-scorecard",
+     "title": "Keep them or drop them",
+     "url": "https://automationsquad.ai/learn/ai-for-supply-chain/supplier-scorecard/",
+     "folder": "10-supplier-scorecard",
+     "goal": "You will be able to score a supplier on what happened, not on how nice they are.",
+     "prompts": [
+      "Write to my supplier about their score"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "ai-for-teachers",
    "name": "AI for teachers",
    "url": "https://automationsquad.ai/learn/ai-for-teachers/",
@@ -4036,10 +4187,22 @@
     },
     {
      "n": 4,
+     "slug": "make-it-yours",
+     "title": "Make ChatGPT sound like you want",
+     "url": "https://automationsquad.ai/learn/chatgpt/make-it-yours/",
+     "folder": "04-make-it-yours",
+     "goal": "You will be able to change ChatGPT's tone, give it standing rules, teach it your writing style and quiet the alerts.",
+     "prompts": [
+      "Find the five rules you need",
+      "Custom instructions you can start from"
+     ]
+    },
+    {
+     "n": 5,
      "slug": "projects-and-memory",
      "title": "ChatGPT Projects and memory",
      "url": "https://automationsquad.ai/learn/chatgpt/projects-and-memory/",
-     "folder": "04-projects-and-memory",
+     "folder": "05-projects-and-memory",
      "goal": "You will be able to keep each client or job in its own place, without details leaking between them.",
      "prompts": [
       "Instructions for one client",
@@ -4048,11 +4211,11 @@
      ]
     },
     {
-     "n": 5,
+     "n": 6,
      "slug": "chatgpt-for-work",
      "title": "Use ChatGPT for work",
      "url": "https://automationsquad.ai/learn/chatgpt/chatgpt-for-work/",
-     "folder": "05-chatgpt-for-work",
+     "folder": "06-chatgpt-for-work",
      "goal": "You will be able to hand ChatGPT a whole job, check the result, and put it on a schedule.",
      "prompts": [
       "Turn a sales call into a proposal",
@@ -4065,11 +4228,11 @@
      ]
     },
     {
-     "n": 6,
+     "n": 7,
      "slug": "plugins-and-apps",
      "title": "ChatGPT plugins and connected apps",
      "url": "https://automationsquad.ai/learn/chatgpt/plugins-and-apps/",
-     "folder": "06-plugins-and-apps",
+     "folder": "07-plugins-and-apps",
      "goal": "You will be able to connect an app safely, and rebuild a custom GPT that stopped working.",
      "prompts": [
       "Test a new plugin",
@@ -4077,11 +4240,11 @@
      ]
     },
     {
-     "n": 7,
+     "n": 8,
      "slug": "spreadsheets",
      "title": "ChatGPT with Excel and Google Sheets",
      "url": "https://automationsquad.ai/learn/chatgpt/spreadsheets/",
-     "folder": "07-spreadsheets",
+     "folder": "08-spreadsheets",
      "goal": "You will be able to clean a sheet or get a formula, and prove no number changed.",
      "prompts": [
       "Clean a table without losing rows",
@@ -4090,11 +4253,11 @@
      ]
     },
     {
-     "n": 8,
+     "n": 9,
      "slug": "slides",
      "title": "Make slides with ChatGPT",
      "url": "https://automationsquad.ai/learn/chatgpt/slides/",
-     "folder": "08-slides",
+     "folder": "09-slides",
      "goal": "You will be able to turn notes into a short deck you can edit and defend.",
      "prompts": [
       "Outline first",
@@ -4104,11 +4267,11 @@
      ]
     },
     {
-     "n": 9,
+     "n": 10,
      "slug": "deep-research",
      "title": "ChatGPT deep research",
      "url": "https://automationsquad.ai/learn/chatgpt/deep-research/",
-     "folder": "09-deep-research",
+     "folder": "10-deep-research",
      "goal": "You will be able to get a sourced report for a real decision, and check it in 20 minutes.",
      "prompts": [
       "Write a brief it can follow",
@@ -4118,22 +4281,22 @@
      ]
     },
     {
-     "n": 10,
+     "n": 11,
      "slug": "chatgpt-sites",
      "title": "ChatGPT Sites",
      "url": "https://automationsquad.ai/learn/chatgpt/chatgpt-sites/",
-     "folder": "10-chatgpt-sites",
+     "folder": "11-chatgpt-sites",
      "goal": "You will be able to put a small page online by describing it.",
      "prompts": [
       "Make a one-page website"
      ]
     },
     {
-     "n": 11,
+     "n": 12,
      "slug": "codex",
      "title": "Codex, the coding side of ChatGPT",
      "url": "https://automationsquad.ai/learn/chatgpt/codex/",
-     "folder": "11-codex",
+     "folder": "12-codex",
      "goal": "You will be able to build a small tool by describing it, with safe limits on what Codex can touch.",
      "prompts": [
       "Build a quote calculator",
@@ -4142,22 +4305,22 @@
      ]
     },
     {
-     "n": 12,
+     "n": 13,
      "slug": "voice-and-live-video",
      "title": "Talk to ChatGPT and show it things live",
      "url": "https://automationsquad.ai/learn/chatgpt/voice-and-live-video/",
-     "folder": "12-voice-and-live-video",
+     "folder": "13-voice-and-live-video",
      "goal": "You will be able to talk a task through with ChatGPT and point your camera or screen at the problem.",
      "prompts": [
       "Turn it into a patient helper"
      ]
     },
     {
-     "n": 13,
+     "n": 14,
      "slug": "videos-and-audio",
      "title": "Have ChatGPT watch a video or listen to a recording",
      "url": "https://automationsquad.ai/learn/chatgpt/videos-and-audio/",
-     "folder": "13-videos-and-audio",
+     "folder": "14-videos-and-audio",
      "goal": "You will be able to get a summary, a transcript or an answer from a video or a recording.",
      "prompts": [
       "Turn a recording into notes",
@@ -4165,11 +4328,11 @@
      ]
     },
     {
-     "n": 14,
+     "n": 15,
      "slug": "make-pictures",
      "title": "Make and edit pictures",
      "url": "https://automationsquad.ai/learn/chatgpt/make-pictures/",
-     "folder": "14-make-pictures",
+     "folder": "15-make-pictures",
      "goal": "You will be able to make a picture you can use, and fix one part without starting again.",
      "prompts": [
       "Order a picture like a pro",
@@ -4177,44 +4340,44 @@
      ]
     },
     {
-     "n": 15,
+     "n": 16,
      "slug": "privacy-and-deleting",
      "title": "Privacy, history and deleting",
      "url": "https://automationsquad.ai/learn/chatgpt/privacy-and-deleting/",
-     "folder": "15-privacy-and-deleting",
+     "folder": "16-privacy-and-deleting",
      "goal": "You will be able to decide what ChatGPT keeps, and delete a chat, your whole history or your account.",
      "prompts": [
       "Clean a text before you paste it"
      ]
     },
     {
-     "n": 16,
+     "n": 17,
      "slug": "slow-or-not-working",
      "title": "Fix a slow or stuck ChatGPT",
      "url": "https://automationsquad.ai/learn/chatgpt/slow-or-not-working/",
-     "folder": "16-slow-or-not-working",
+     "folder": "17-slow-or-not-working",
      "goal": "You will be able to find out in two minutes whether the problem is ChatGPT or you, and fix your side.",
      "prompts": [
       "Carry a long chat into a new one"
      ]
     },
     {
-     "n": 17,
+     "n": 18,
      "slug": "sign-in-and-password",
      "title": "Fix ChatGPT sign-in and change your password",
      "url": "https://automationsquad.ai/learn/chatgpt/sign-in-and-password/",
-     "folder": "17-sign-in-and-password",
+     "folder": "18-sign-in-and-password",
      "goal": "You will be able to get back into ChatGPT, change your password and add a second check.",
      "prompts": [
       "A message to OpenAI Support"
      ]
     },
     {
-     "n": 18,
+     "n": 19,
      "slug": "desktop-app",
      "title": "The ChatGPT app on your computer",
      "url": "https://automationsquad.ai/learn/chatgpt/desktop-app/",
-     "folder": "18-desktop-app",
+     "folder": "19-desktop-app",
      "goal": "You will be able to ask about the window in front of you without copying anything, and choose what ChatGPT may touch.",
      "prompts": [
       "Explain the window I just sent",
@@ -4222,11 +4385,11 @@
      ]
     },
     {
-     "n": 19,
+     "n": 20,
      "slug": "skydive",
      "title": "Control your computer with ChatGPT Skydive",
      "url": "https://automationsquad.ai/learn/chatgpt/skydive/",
-     "folder": "19-skydive",
+     "folder": "20-skydive",
      "goal": "You will be able to hand ChatGPT one small, safe job on your computer and stop it at any moment.",
      "prompts": [
       "A safe first job"
@@ -4273,10 +4436,22 @@
     },
     {
      "n": 3,
+     "slug": "check-the-code",
+     "title": "Check what Claude Code built",
+     "url": "https://automationsquad.ai/learn/claude-code/check-the-code/",
+     "folder": "03-check-the-code",
+     "goal": "You will be able to have a second pass look for bugs before anyone uses what you built.",
+     "prompts": [
+      "Write me a test list I can do by hand",
+      "Ask another AI for a second opinion"
+     ]
+    },
+    {
+     "n": 4,
      "slug": "subagents",
      "title": "Claude Code subagents",
      "url": "https://automationsquad.ai/learn/claude-code/subagents/",
-     "folder": "03-subagents",
+     "folder": "04-subagents",
      "goal": "You will be able to send a helper to do a side job without crowding your chat.",
      "prompts": [
       "A reviewer that can't change your work",
@@ -4286,11 +4461,11 @@
      ]
     },
     {
-     "n": 4,
+     "n": 5,
      "slug": "hooks",
      "title": "Claude Code hooks",
      "url": "https://automationsquad.ai/learn/claude-code/hooks/",
-     "folder": "04-hooks",
+     "folder": "05-hooks",
      "goal": "You will be able to make something happen every time, without relying on Claude to remember.",
      "prompts": [
       "Add a hook without losing your settings",
@@ -4300,11 +4475,11 @@
      ]
     },
     {
-     "n": 5,
+     "n": 6,
      "slug": "make-videos",
      "title": "Edit and make videos with Claude Code",
      "url": "https://automationsquad.ai/learn/claude-code/make-videos/",
-     "folder": "05-make-videos",
+     "folder": "06-make-videos",
      "goal": "You will be able to cut, caption and animate video by asking for it.",
      "prompts": [
       "Cut the long pauses",
@@ -4315,14 +4490,28 @@
      ]
     },
     {
-     "n": 6,
+     "n": 7,
      "slug": "what-it-costs",
      "title": "How much Claude Code costs",
      "url": "https://automationsquad.ai/learn/claude-code/what-it-costs/",
-     "folder": "06-what-it-costs",
+     "folder": "07-what-it-costs",
      "goal": "You will be able to pick the cheapest way to use Claude Code and keep the bill down.",
      "prompts": [
       "Plan first, so you pay once"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "uninstall-or-fix",
+     "title": "Uninstall Claude Code, or fix it",
+     "url": "https://automationsquad.ai/learn/claude-code/uninstall-or-fix/",
+     "folder": "08-uninstall-or-fix",
+     "goal": "You will be able to remove Claude Code completely, or get it running again when it won't start.",
+     "prompts": [
+      "Remove the official install on Mac or Linux",
+      "How do I uninstall it on Windows?",
+      "How do I delete the settings and history too?",
+      "\"command not found: claude\" right after installing"
      ]
     }
    ]
@@ -4407,32 +4596,55 @@
     },
     {
      "n": 7,
+     "slug": "researcher",
+     "title": "Research a question with Copilot",
+     "url": "https://automationsquad.ai/learn/copilot/researcher/",
+     "folder": "07-researcher",
+     "goal": "You will be able to get a report with sources from the web and your own work files, and check it before you share it.",
+     "prompts": [
+      "A report you can check"
+     ]
+    },
+    {
+     "n": 8,
      "slug": "agents-and-cowork",
      "title": "Copilot agents, Cowork and Copilot Studio",
      "url": "https://automationsquad.ai/learn/copilot/agents-and-cowork/",
-     "folder": "07-agents-and-cowork",
+     "folder": "08-agents-and-cowork",
      "goal": "You will be able to build a simple Copilot agent and know when Cowork or Copilot Studio fits better.",
      "prompts": [
       "Describe your first agent"
      ]
     },
     {
-     "n": 8,
+     "n": 9,
+     "slug": "scheduled-tasks",
+     "title": "Schedule a prompt in Copilot",
+     "url": "https://automationsquad.ai/learn/copilot/scheduled-tasks/",
+     "folder": "09-scheduled-tasks",
+     "goal": "You will be able to have Copilot run a prompt every morning or every Friday, and move your old schedules before they stop.",
+     "prompts": [
+      "A Monday morning look at your week",
+      "Prepare for the same meeting every week"
+     ]
+    },
+    {
+     "n": 10,
      "slug": "privacy-and-deleting",
      "title": "Copilot privacy and deleting your chats",
      "url": "https://automationsquad.ai/learn/copilot/privacy-and-deleting/",
-     "folder": "08-privacy-and-deleting",
+     "folder": "10-privacy-and-deleting",
      "goal": "You will be able to see what Copilot keeps, delete it and switch off what you don't want.",
      "prompts": [
       "Clean a text before you paste it"
      ]
     },
     {
-     "n": 9,
+     "n": 11,
      "slug": "turn-off-copilot",
      "title": "How to turn off Copilot",
      "url": "https://automationsquad.ai/learn/copilot/turn-off-copilot/",
-     "folder": "09-turn-off-copilot",
+     "folder": "11-turn-off-copilot",
      "goal": "You will be able to switch Copilot off in Word, Excel, Outlook, Windows and Edge.",
      "prompts": [
       "Ask IT to switch it off at work"
@@ -4608,10 +4820,21 @@
     },
     {
      "n": 14,
+     "slug": "cancel-subscription",
+     "title": "Change or cancel a Google AI plan",
+     "url": "https://automationsquad.ai/learn/gemini/cancel-subscription/",
+     "folder": "14-cancel-subscription",
+     "goal": "You will be able to cancel Google AI Plus, Pro or Ultra without getting locked out of your own Gmail.",
+     "prompts": [
+      "Plan a storage clean-up"
+     ]
+    },
+    {
+     "n": 15,
      "slug": "turn-off-gemini",
      "title": "How to turn off Gemini",
      "url": "https://automationsquad.ai/learn/gemini/turn-off-gemini/",
-     "folder": "14-turn-off-gemini",
+     "folder": "15-turn-off-gemini",
      "goal": "You will be able to switch Gemini off on your phone, in Chrome, in Gmail and in Docs.",
      "prompts": [
       "Ask your admin to switch it off"

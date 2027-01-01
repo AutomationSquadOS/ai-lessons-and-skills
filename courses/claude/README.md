@@ -1,6 +1,6 @@
 # Claude
 
-The files for the free Claude course at [automationsquad.ai/learn/claude/](https://automationsquad.ai/learn/claude/). 17 lessons, 31 prompts.
+The files for the free Claude course at [automationsquad.ai/learn/claude/](https://automationsquad.ai/learn/claude/). 19 lessons, 33 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
@@ -15,12 +15,14 @@ The files for the free Claude course at [automationsquad.ai/learn/claude/](https
 | 9 | [Type with your voice in any app](09-type-with-your-voice/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/type-with-your-voice/) |
 | 10 | [Claude Cowork](10-claude-cowork/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-cowork/) |
 | 11 | [Claude skills](11-claude-skills/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-skills/) |
-| 12 | [Claude projects that message each other](12-projects-that-message/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/projects-that-message/) |
-| 13 | [Design a real object with Claude 3D Builds](13-claude-3d-builds/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-3d-builds/) |
-| 14 | [Make Canva designs from Claude](14-canva-designs/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/canva-designs/) |
-| 15 | [Privacy, signing in and deleting](15-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/privacy-and-deleting/) |
-| 16 | [Claude isn't working](16-not-working/README.md) | 3 | [page](https://automationsquad.ai/learn/claude/not-working/) |
-| 17 | [Let Claude use a website for you](17-claude-in-chrome/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-in-chrome/) |
+| 12 | [Claude plugins](12-claude-plugins/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/claude-plugins/) |
+| 13 | [Claude projects that message each other](13-projects-that-message/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/projects-that-message/) |
+| 14 | [Design a real object with Claude 3D Builds](14-claude-3d-builds/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-3d-builds/) |
+| 15 | [Make Canva designs from Claude](15-canva-designs/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/canva-designs/) |
+| 16 | [Privacy, signing in and deleting](16-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/privacy-and-deleting/) |
+| 17 | [Claude isn't working](17-not-working/README.md) | 3 | [page](https://automationsquad.ai/learn/claude/not-working/) |
+| 18 | [Let Claude use a website for you](18-claude-in-chrome/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-in-chrome/) |
+| 19 | [Cancel, refund, gifts and Claude bills](19-cancel-subscription/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/cancel-subscription/) |
 
 ## Every prompt in one place
 

@@ -156,7 +156,7 @@ Start with the one that comes with the AI you already pay for.
 
 ### How do I update or uninstall it?
 
-Use the same tool you installed it with. For the official installer, set the [picker](https://automationsquad.ai/learn/claude-code/set-up-claude-code/#tool) to **Uninstall it**. Removing the program doesn't cancel your plan.
+Use the same tool you installed it with. For the official installer, set the [picker](https://automationsquad.ai/learn/claude-code/set-up-claude-code/#tool) to **Uninstall it**. Removing the program doesn't cancel your plan. [Uninstall Claude Code, or fix it](https://automationsquad.ai/learn/claude-code/uninstall-or-fix/) has every step, leftovers included.
 
 | Tool | Install | Update | Uninstall |
 | --- | --- | --- | --- |

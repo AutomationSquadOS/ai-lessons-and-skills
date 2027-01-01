@@ -15,7 +15,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #315aa9;outline-offset:4p
 @media print{button{display:none}article{box-shadow:none;break-inside:avoid}}
 </style></head><body><main>
 <h1>Claude Code prompt pack</h1>
-<p>22 prompts from the free course at <a href="https://automationsquad.ai/learn/claude-code/">automationsquad.ai</a>. Press Copy, fill in anything in [brackets], and paste it into your AI.</p>
+<p>28 prompts from the free course at <a href="https://automationsquad.ai/learn/claude-code/">automationsquad.ai</a>. Press Copy, fill in anything in [brackets], and paste it into your AI.</p>
 <h2>Set up Claude Code</h2>
 <article><div><h3>Build your first page</h3><button type="button">Copy</button></div><pre>Make a one-page website in this folder for my business.
 Business: [name, what you do, town]
@@ -51,6 +51,19 @@ Then save it as SPEC.md, with a list of checks that prove it works.
 Don't build anything yet.</pre></article>
 <article><div><h3>How do I make Claude keep going until it's done?</h3><button type="button">Copy</button></div><pre>/goal every page in /pages opens without an error and the phone number is a link on each one. Show me the list of pages you checked. Don't change any prices. Stop after 15 turns.</pre></article>
 <article><div><h3>Are my old instructions holding Claude back?</h3><button type="button">Copy</button></div><pre>/doctor prompt-audit</pre></article>
+<h2>Check what Claude Code built</h2>
+<article><div><h3>Write me a test list I can do by hand</h3><button type="button">Copy</button></div><pre>Look at what we built in this folder. I can't read code.
+Write a test list of at most 12 things I can do by clicking and typing.
+For each: what to do, what should happen, and what it means if it doesn't.
+Include: an empty form, a very long name, a wrong email address, the back button, a phone-sized screen, and pressing the button twice.
+Put anything that touches money, logins or other people's details at the top.
+Then name what I can't test by hand, and what you'd do about it.
+Don't change any files yet.</pre></article>
+<article><div><h3>Ask another AI for a second opinion</h3><button type="button">Copy</button></div><pre>Review this project as if you'd never seen it. Don't change any files.
+It is meant to: [what it does, in two sentences].
+Find up to 5 problems a real user would hit, worst first.
+For each: the steps to make it happen, the file, and how sure you are.
+If you find none, say so. Don't fill the list with style remarks.</pre></article>
 <h2>Claude Code subagents</h2>
 <article><div><h3>A reviewer that can't change your work</h3><button type="button">Copy</button></div><pre>---
 name: customer-eye
@@ -166,6 +179,15 @@ Don't change anything yet.
 4. Tell me what you'd need from me to avoid guessing.
 
 Wait for my OK before you edit.</pre></article>
+<h2>Uninstall Claude Code, or fix it</h2>
+<article><div><h3>Remove the official install on Mac or Linux</h3><button type="button">Copy</button></div><pre>rm -f ~/.local/bin/claude
+rm -rf ~/.local/share/claude</pre></article>
+<article><div><h3>How do I uninstall it on Windows?</h3><button type="button">Copy</button></div><pre>Remove-Item -Path "$env:USERPROFILE\.local\bin\claude.exe" -Force
+Remove-Item -Path "$env:USERPROFILE\.local\share\claude" -Recurse -Force</pre></article>
+<article><div><h3>How do I delete the settings and history too?</h3><button type="button">Copy</button></div><pre>rm -rf ~/.claude
+rm ~/.claude.json</pre></article>
+<article><div><h3>"command not found: claude" right after installing</h3><button type="button">Copy</button></div><pre>echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc
+source ~/.zshrc</pre></article>
 <p>This course was written with AI help, using Claude, which Anthropic makes. The facts come from the makers' help pages and named reports, listed at the end of each lesson. The prompts and examples are ours, and we have not run them. Facts checked December 26, 2026.</p>
 </main><script>
 document.addEventListener("click", async (e) => {

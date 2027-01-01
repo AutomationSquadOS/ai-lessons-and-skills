@@ -98,7 +98,7 @@ We put Google's separate pages into one table. "Check" means its pages disagree 
 
 ### Is there a student offer?
 
-Eligible US students can get 12 months of Pro free if they sign up by December 31, 2026. It then costs $19.99 a month, so set a reminder to cancel.
+There was one: 12 months of Pro free for eligible US students who signed up by December 31, 2026. Look at [gemini.google/students](https://gemini.google/students/) for a new one. If you have it, it costs $19.99 a month after the free year, so set a reminder to [cancel](https://automationsquad.ai/learn/gemini/cancel-subscription/).
 
 ### Is Business Starter enough?
 

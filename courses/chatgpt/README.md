@@ -1,28 +1,29 @@
 # ChatGPT
 
-The files for the free ChatGPT course at [automationsquad.ai/learn/chatgpt/](https://automationsquad.ai/learn/chatgpt/). 19 lessons, 41 prompts.
+The files for the free ChatGPT course at [automationsquad.ai/learn/chatgpt/](https://automationsquad.ai/learn/chatgpt/). 20 lessons, 43 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
 | 1 | [Getting started with ChatGPT](01-getting-started/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/getting-started/) |
 | 2 | [ChatGPT plans and limits](02-plans-and-limits/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/plans-and-limits/) |
 | 3 | [Cancel your ChatGPT subscription](03-cancel-subscription/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/cancel-subscription/) |
-| 4 | [ChatGPT Projects and memory](04-projects-and-memory/README.md) | 3 | [page](https://automationsquad.ai/learn/chatgpt/projects-and-memory/) |
-| 5 | [Use ChatGPT for work](05-chatgpt-for-work/README.md) | 7 | [page](https://automationsquad.ai/learn/chatgpt/chatgpt-for-work/) |
-| 6 | [ChatGPT plugins and connected apps](06-plugins-and-apps/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/plugins-and-apps/) |
-| 7 | [ChatGPT with Excel and Google Sheets](07-spreadsheets/README.md) | 3 | [page](https://automationsquad.ai/learn/chatgpt/spreadsheets/) |
-| 8 | [Make slides with ChatGPT](08-slides/README.md) | 4 | [page](https://automationsquad.ai/learn/chatgpt/slides/) |
-| 9 | [ChatGPT deep research](09-deep-research/README.md) | 4 | [page](https://automationsquad.ai/learn/chatgpt/deep-research/) |
-| 10 | [ChatGPT Sites](10-chatgpt-sites/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/chatgpt-sites/) |
-| 11 | [Codex, the coding side of ChatGPT](11-codex/README.md) | 3 | [page](https://automationsquad.ai/learn/chatgpt/codex/) |
-| 12 | [Talk to ChatGPT and show it things live](12-voice-and-live-video/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/voice-and-live-video/) |
-| 13 | [Have ChatGPT watch a video or listen to a recording](13-videos-and-audio/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/videos-and-audio/) |
-| 14 | [Make and edit pictures](14-make-pictures/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/make-pictures/) |
-| 15 | [Privacy, history and deleting](15-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/privacy-and-deleting/) |
-| 16 | [Fix a slow or stuck ChatGPT](16-slow-or-not-working/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/slow-or-not-working/) |
-| 17 | [Fix ChatGPT sign-in and change your password](17-sign-in-and-password/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/sign-in-and-password/) |
-| 18 | [The ChatGPT app on your computer](18-desktop-app/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/desktop-app/) |
-| 19 | [Control your computer with ChatGPT Skydive](19-skydive/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/skydive/) |
+| 4 | [Make ChatGPT sound like you want](04-make-it-yours/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/make-it-yours/) |
+| 5 | [ChatGPT Projects and memory](05-projects-and-memory/README.md) | 3 | [page](https://automationsquad.ai/learn/chatgpt/projects-and-memory/) |
+| 6 | [Use ChatGPT for work](06-chatgpt-for-work/README.md) | 7 | [page](https://automationsquad.ai/learn/chatgpt/chatgpt-for-work/) |
+| 7 | [ChatGPT plugins and connected apps](07-plugins-and-apps/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/plugins-and-apps/) |
+| 8 | [ChatGPT with Excel and Google Sheets](08-spreadsheets/README.md) | 3 | [page](https://automationsquad.ai/learn/chatgpt/spreadsheets/) |
+| 9 | [Make slides with ChatGPT](09-slides/README.md) | 4 | [page](https://automationsquad.ai/learn/chatgpt/slides/) |
+| 10 | [ChatGPT deep research](10-deep-research/README.md) | 4 | [page](https://automationsquad.ai/learn/chatgpt/deep-research/) |
+| 11 | [ChatGPT Sites](11-chatgpt-sites/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/chatgpt-sites/) |
+| 12 | [Codex, the coding side of ChatGPT](12-codex/README.md) | 3 | [page](https://automationsquad.ai/learn/chatgpt/codex/) |
+| 13 | [Talk to ChatGPT and show it things live](13-voice-and-live-video/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/voice-and-live-video/) |
+| 14 | [Have ChatGPT watch a video or listen to a recording](14-videos-and-audio/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/videos-and-audio/) |
+| 15 | [Make and edit pictures](15-make-pictures/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/make-pictures/) |
+| 16 | [Privacy, history and deleting](16-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/privacy-and-deleting/) |
+| 17 | [Fix a slow or stuck ChatGPT](17-slow-or-not-working/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/slow-or-not-working/) |
+| 18 | [Fix ChatGPT sign-in and change your password](18-sign-in-and-password/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/sign-in-and-password/) |
+| 19 | [The ChatGPT app on your computer](19-desktop-app/README.md) | 2 | [page](https://automationsquad.ai/learn/chatgpt/desktop-app/) |
+| 20 | [Control your computer with ChatGPT Skydive](20-skydive/README.md) | 1 | [page](https://automationsquad.ai/learn/chatgpt/skydive/) |
 
 ## Every prompt in one place
 

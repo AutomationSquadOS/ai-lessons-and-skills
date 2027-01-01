@@ -37,6 +37,31 @@ Please confirm the amount and send me a case number.
 
 ----------
 
+Find the five rules you need
+From the lesson "Make ChatGPT sound like you want"
+
+Here are answers from you that I didn't like, and what bothered me:
+1. [paste] - [too long / too cheerful / didn't answer / made something up]
+2. [paste] - [what bothered you]
+Who I am: [job, and what I use you for most]
+Write custom instructions for me. Five rules at most, each one line.
+Each rule must be something you could check, such as "Answer first, reasons after". Nothing vague like "be helpful".
+Don't put in private details about me.
+Then rewrite answer 1 by those rules, so I can see the difference.
+
+----------
+
+Custom instructions you can start from
+From the lesson "Make ChatGPT sound like you want"
+
+Answer first, then the reason in one or two sentences.
+Plain words. If you need a technical term, explain it in brackets.
+If you're not sure, say "not sure" and tell me how to check.
+Ask me one question first if my request could mean two things.
+I'm in [country], so use [pounds / dollars] and [metric / US] units.
+
+----------
+
 Instructions for one client
 From the lesson "ChatGPT Projects and memory"
 

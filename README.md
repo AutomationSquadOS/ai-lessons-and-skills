@@ -28,7 +28,7 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 | Course | Lessons | Prompts | Facts checked |
 |---|---|---|---|
 | [Grok Bot](courses/grok-bot/README.md) | 10 | 26 | December 26, 2026 |
-| [Claude](courses/claude/README.md) | 17 | 31 | December 25, 2026 |
+| [Claude](courses/claude/README.md) | 19 | 33 | December 25, 2026 |
 | [AI agents](courses/ai-agents/README.md) | 15 | 38 | December 26, 2026 |
 | [AI basics](courses/ai-basics/README.md) | 13 | 20 | December 26, 2026 |
 | [AI for accountants](courses/ai-for-accountants/README.md) | 6 | 15 | December 29, 2026 |
@@ -63,14 +63,15 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 | [AI for sales](courses/ai-for-sales/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for small business](courses/ai-for-small-business/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for students](courses/ai-for-students/README.md) | 6 | 12 | December 29, 2026 |
+| [AI for supply chain](courses/ai-for-supply-chain/README.md) | 10 | 10 | January 1, 2027 |
 | [AI for teachers](courses/ai-for-teachers/README.md) | 7 | 17 | December 29, 2026 |
 | [AI for therapists](courses/ai-for-therapists/README.md) | 6 | 9 | December 29, 2026 |
 | [AI for writers](courses/ai-for-writers/README.md) | 6 | 12 | December 29, 2026 |
 | [AI video](courses/ai-video/README.md) | 7 | 19 | December 26, 2026 |
-| [ChatGPT](courses/chatgpt/README.md) | 19 | 41 | December 26, 2026 |
-| [Claude Code](courses/claude-code/README.md) | 6 | 22 | December 26, 2026 |
-| [Microsoft Copilot](courses/copilot/README.md) | 9 | 12 | December 29, 2026 |
-| [Gemini](courses/gemini/README.md) | 14 | 28 | December 26, 2026 |
+| [ChatGPT](courses/chatgpt/README.md) | 20 | 43 | December 26, 2026 |
+| [Claude Code](courses/claude-code/README.md) | 8 | 28 | December 26, 2026 |
+| [Microsoft Copilot](courses/copilot/README.md) | 11 | 15 | December 29, 2026 |
+| [Gemini](courses/gemini/README.md) | 15 | 29 | December 26, 2026 |
 | [Grok](courses/grok/README.md) | 5 | 12 | December 26, 2026 |
 <!-- courses:end -->
 
@@ -108,7 +109,7 @@ To check it yourself: `git clone` this repository, then `npm ci && npm test`.
 
 ## Dataset
 
-[`dataset/`](dataset/) holds the same lessons and prompts as two JSON Lines files, with a dataset card, for anyone who wants them as data.
+[`dataset/`](dataset/) holds the same lessons and prompts as JSON Lines files, one per course, with a dataset card, for anyone who wants them as data.
 
 ## Privacy
 
@@ -119,7 +120,7 @@ To check it yourself: `git clone` this repository, then `npm ci && npm test`.
 
 ## How this stays current
 
-The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) reads the site's sitemap and each course's public download, and rewrites `courses/`, `dataset/` and `catalog.json`. A [daily job](.github/workflows/rebuild.yml) runs it and commits only when something changed. To fix a lesson, open an issue; the fix is made on the site and arrives here on the next run.
+The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) reads the site's sitemap and each course's public download, and rewrites `courses/`, `dataset/` and `catalog.json`. A [daily job](.github/workflows/rebuild.yml) runs it and commits only when something changed. [`plugin/`](plugin/automation-squad-skills/) is a copy of the skills alone, made by [`tools/plugin.py`](tools/plugin.py) for the Claude plugin directory. To fix a lesson, open an issue; the fix is made on the site and arrives here on the next run.
 
 ## What was not verified
 

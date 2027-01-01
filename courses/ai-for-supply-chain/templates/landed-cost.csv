@@ -1,0 +1,23 @@
+Product:,,Shipment:,,
+Code from our broker:,,Country it is made in:,,
+Duty rate today with every added tariff:,,Who told us and when:,,
+Cost,What we planned,What it really cost,Who bills it,Notes
+The goods,,,Supplier,
+Inland freight and port fees over there,,,Supplier or freight company,
+International freight,,,Freight company,
+Insurance,,,Freight company,
+Duty,,,Customs or broker,
+Merchandise processing fee,,,Customs or broker,
+Harbor maintenance fee (by sea),,,Customs or broker,
+Customs broker,,,Broker,
+Customs bond,,,Broker,
+"Exam, storage or late container fees",,,Broker or port,
+Truck to our door,,,Trucking company,
+Unloading,,,Warehouse,
+Bank and currency fees,,,Bank,
+Tests and inspection,,,Lab,
+TOTAL,=SUM(B5:B18),=SUM(C5:C18),,
+Good pieces that arrived,,,,Leave out the broken ones
+Cost for one piece,"=IF(B20>0,B19/B20,"""")","=IF(C20>0,C19/C20,"""")",,
+
+From the free course at https://automationsquad.ai/learn/ai-for-supply-chain/

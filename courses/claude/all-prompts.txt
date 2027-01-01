@@ -256,6 +256,20 @@ Check who tells customers about late parts. Dana to call today.
 
 ----------
 
+See if a plugin is worth keeping
+From the lesson "Claude plugins"
+
+I did the same job twice. Answer A used a plugin. Answer B didn't.
+The job: [what you asked for]
+Who reads it: [boss / customer / just me]
+Answer A: [paste]
+Answer B: [paste]
+Compare them in a table: facts that are wrong or missing, steps I'd have to redo, length, and how close each is to what I asked for.
+Quote the words behind each point.
+Then tell me whether A is better enough to keep the plugin, in two sentences. "No real difference" is a fine answer.
+
+----------
+
 Instructions for a website project
 From the lesson "Claude projects that message each other"
 
@@ -395,3 +409,18 @@ Compare them on [price for two nights with taxes, distance to the station, cance
 Put it in a table with a link for each fact.
 Then name the one you'd choose for [two adults who arrive late], in two sentences.
 Don't book or reserve anything.
+
+----------
+
+Decide if you should cancel or move down
+From the lesson "Cancel, refund, gifts and Claude bills"
+
+Help me decide what to do with my Claude plan. Be blunt.
+Plan and price: [Pro, $20 a month]
+Billed: [monthly / yearly], next charge on [date]
+How often I hit a limit in the last month: [never / once / weekly]
+What I used it for last week: [list]
+Other AI plans I pay for: [list]
+Sort my jobs into: fine on a free plan, needs a paid plan, could move to another AI I already pay for.
+Then pick one: keep it, move to a cheaper plan, or cancel. Say what I'd lose.
+Don't guess a limit or a price. If you're not sure, tell me what to look up.
