@@ -111,6 +111,7 @@ The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) read
 - **Lessons.** Facts come from the makers' help pages and named reports, checked on the date shown for each course. Most prompts have not been run. Each course README says which ones were. Prices, plan names and menus change often.
 - **Skills.** `handoff` and `pickup` have been used in Claude Code. `hub-topical-map` was run on three sites and `internal-linking` on static sites, with no ranking results yet. `x-tips-post` reflects one writer's posts. None has been tested in agents other than Claude.
 - **MCP server.** Its tests pass on Node 22 on Linux. It has not been tried inside ChatGPT, Gemini, Grok or Copilot, or on Windows.
+- **Gemini CLI.** `gemini-extension.json` is included so the repository can be installed as a Gemini CLI extension. That install has not been tried.
 - **Plugin install line.** The plugin passes `claude plugin validate`. The one-line install was not run against this repository before it went public.
 
 We are not affiliated with Anthropic, OpenAI, Google, xAI or Microsoft.

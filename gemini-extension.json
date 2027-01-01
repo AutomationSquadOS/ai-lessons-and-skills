@@ -1,0 +1,11 @@
+{
+  "name": "automation-squad-lessons",
+  "version": "0.1.0",
+  "description": "Automation Squad's free AI lessons, prompts and skills as read-only tools. Runs on your machine and sends nothing anywhere.",
+  "mcpServers": {
+    "automation-squad-lessons": {
+      "command": "npx",
+      "args": ["-y", "github:AutomationSquadOS/ai-lessons-and-skills"]
+    }
+  }
+}
