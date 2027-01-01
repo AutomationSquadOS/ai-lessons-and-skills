@@ -9,6 +9,7 @@ One folder per course, one folder per lesson. Built by `tools/build.py` from aut
 | [AI agents](ai-agents/README.md) | 15 | 38 | December 26, 2026 |
 | [AI basics](ai-basics/README.md) | 13 | 20 | December 26, 2026 |
 | [AI for accountants](ai-for-accountants/README.md) | 6 | 15 | December 29, 2026 |
+| [AI for agriculture](ai-for-agriculture/README.md) | 9 | 9 | January 1, 2027 |
 | [AI for architects](ai-for-architects/README.md) | 6 | 11 | December 29, 2026 |
 | [AI for churches](ai-for-churches/README.md) | 6 | 10 | December 29, 2026 |
 | [AI for construction](ai-for-construction/README.md) | 6 | 13 | December 29, 2026 |

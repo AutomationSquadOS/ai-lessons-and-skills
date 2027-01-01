@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild courses/ and catalog.json from the public lesson files on automationsquad.ai.
+"""Rebuild courses/, dataset/ and catalog.json from the public lesson files on automationsquad.ai.
 
     python3 tools/build.py            rebuild everything
     python3 tools/build.py --check    rebuild into a temp folder and fail if the repo is out of date
@@ -7,7 +7,7 @@
 Standard library only. It reads two public things and nothing else:
   1. the sitemap, to find every course and lesson page
   2. each course's download, /learn-files/<course>/<course>-files.zip
-Nothing is copied by hand. Do not edit courses/ or catalog.json; change the lesson on the site.
+Nothing is copied by hand. Do not edit courses/, dataset/ or catalog.json; change the lesson on the site.
 """
 import argparse, io, json, re, shutil, sys, tempfile, urllib.error, urllib.request, zipfile
 from pathlib import Path
@@ -73,11 +73,12 @@ def build_course(slug, files, live, out):
     made = tail[-2] if checked else tail[-1]
     cdir = out / "courses" / slug
     cdir.mkdir(parents=True)
-    by_lesson = {}
+    by_lesson, texts = {}, []
     for block in files.get("all-prompts.txt", b"").decode().split("\n----------\n"):
         m = re.match(r"\s*(.+)\nFrom the lesson \"(.+)\"\n", block)
         if m:
             by_lesson.setdefault(m.group(2), []).append(m.group(1).strip())
+            texts.append(dict(lesson_title=m.group(2), prompt_title=m.group(1).strip(), prompt=block[m.end():].strip()))
     lessons = []
     for path in sorted((p for p in files if p.startswith("lessons/")), key=lambda p: int(re.match(r"lessons/(\d+)-", p).group(1))):
         n, lslug = re.match(r"lessons/(\d+)-(.+)\.txt$", path).groups()
@@ -107,6 +108,11 @@ def build_course(slug, files, live, out):
             f"Copied by code from the [lesson page]({url}). To suggest a fix, open an issue. "
             f"Lesson text is licensed [CC BY 4.0](../../../LICENSE-lessons.md): reuse it, keep the credit and the link.\n")
         lessons.append(dict(n=int(n), slug=lslug, title=title, url=url, folder=folder, goal=goal, prompts=prompts))
+        DATA["lessons"].append(dict(course=slug, course_name=name, lesson_number=int(n), lesson=lslug, title=title, teaches=goal,
+                                    url=url, facts_checked=checked.replace("Facts checked ", "").rstrip("."), text=body_md.strip()))
+    urls = {l["title"]: l["url"] for l in lessons}
+    for t in texts:
+        DATA["prompts"].append(dict(course=slug, course_name=name, **t, lesson_url=urls.get(t["lesson_title"], f"{SITE}/learn/{slug}/")))
     for path, data in files.items():
         if path.startswith("lessons/") or path == "READ-ME-FIRST.txt":
             continue
@@ -133,6 +139,52 @@ def build_course(slug, files, live, out):
                 zip=f"{SITE}/learn-files/{slug}/{slug}-files.zip", templates=templates, lessons=lessons)
 
 
+DATA = {"lessons": [], "prompts": []}
+CARD = """---
+license: cc-by-4.0
+language:
+- en
+pretty_name: Automation Squad free AI lessons and prompts
+tags:
+- prompts
+- tutorials
+- ai-assistants
+- chatgpt
+- claude
+- gemini
+- grok
+size_categories:
+- n<1K
+configs:
+- config_name: prompts
+  data_files: prompts/*.jsonl
+  default: true
+- config_name: lessons
+  data_files: lessons/*.jsonl
+---
+
+# Automation Squad free AI lessons and prompts
+
+{n_prompts} ready-to-paste prompts and {n_lessons} step-by-step lessons from the free courses at
+[automationsquad.ai/learn](https://automationsquad.ai/learn/), covering {n_courses} courses on Grok Bot, Claude, ChatGPT, Gemini, Copilot and AI at work.
+
+- `prompts/`: one file per course, one prompt per row, with its course, lesson and lesson page.
+- `lessons/`: one file per course, one lesson per row as Markdown, with what it teaches, the date its facts were checked and its page.
+
+Built by code from the public lesson files. Source and build script:
+[github.com/AutomationSquadOS/ai-lessons-and-skills](https://github.com/AutomationSquadOS/ai-lessons-and-skills).
+
+## What was not verified
+
+Facts come from the makers' help pages and named reports, checked on the date in `facts_checked`. Most prompts have not been run.
+Prices, plan names and menus change often. The lessons were written with AI help.
+
+## License
+
+CC BY 4.0. Credit "Automation Squad, automationsquad.ai" and link the lesson page.
+"""
+
+
 def build(out):
     found = sitemap()
     order = [c for c in FIRST if c in found] + sorted(c for c in found if c not in FIRST)
@@ -151,6 +203,14 @@ def build(out):
     (out / "courses" / "README.md").write_text(
         "# Courses\n\nOne folder per course, one folder per lesson. Built by `tools/build.py` from automationsquad.ai. Do not edit by hand.\n\n"
         + table.replace("](courses/", "](") + "\n")
+    ds = out / "dataset"
+    ds.mkdir()
+    for key in ("lessons", "prompts"):
+        (ds / key).mkdir()          # one file per course keeps every file small
+        for c in catalog:
+            rows = [r for r in DATA[key] if r["course"] == c["slug"]]
+            (ds / key / f"{c['slug']}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
+    (ds / "README.md").write_text(CARD.format(n_prompts=len(DATA["prompts"]), n_lessons=len(DATA["lessons"]), n_courses=len(catalog)))
     (out / "catalog.json").write_text(json.dumps(dict(site=SITE, courses=catalog), indent=1, ensure_ascii=False) + "\n")
     for p in sorted(out.rglob("*")):
         if p.is_file() and p.suffix in TEXT:
@@ -176,6 +236,8 @@ def main():
     shutil.rmtree(ROOT / "courses", ignore_errors=True)
     shutil.copytree(tmp / "courses", ROOT / "courses")
     shutil.copy(tmp / "catalog.json", ROOT / "catalog.json")
+    shutil.rmtree(ROOT / "dataset", ignore_errors=True)
+    shutil.copytree(tmp / "dataset", ROOT / "dataset")
     (ROOT / "README.md").write_text(new_readme)
     lessons = sum(len(c["lessons"]) for c in catalog)
     print(f"{len(catalog)} courses, {lessons} lessons, {sum(len(l['prompts']) for c in catalog for l in c['lessons'])} prompts")

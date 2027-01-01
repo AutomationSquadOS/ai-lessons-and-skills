@@ -22,7 +22,7 @@ jobs:
       - run: npm ci && npm test
       - name: Commit if anything changed
         run: |
-          git add -A courses catalog.json README.md
+          git add -A courses dataset catalog.json README.md
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git -c user.name="lesson-files-builder" -c user.email="actions@users.noreply.github.com" commit -m "Rebuild lesson files from automationsquad.ai"
           git push

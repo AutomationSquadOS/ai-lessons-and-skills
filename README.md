@@ -32,6 +32,7 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 | [AI agents](courses/ai-agents/README.md) | 15 | 38 | December 26, 2026 |
 | [AI basics](courses/ai-basics/README.md) | 13 | 20 | December 26, 2026 |
 | [AI for accountants](courses/ai-for-accountants/README.md) | 6 | 15 | December 29, 2026 |
+| [AI for agriculture](courses/ai-for-agriculture/README.md) | 9 | 9 | January 1, 2027 |
 | [AI for architects](courses/ai-for-architects/README.md) | 6 | 11 | December 29, 2026 |
 | [AI for churches](courses/ai-for-churches/README.md) | 6 | 10 | December 29, 2026 |
 | [AI for construction](courses/ai-for-construction/README.md) | 6 | 13 | December 29, 2026 |
@@ -102,9 +103,13 @@ Claude Code: `claude mcp add automation-squad-lessons -- npx -y github:Automatio
 
 To check it yourself: `git clone` this repository, then `npm ci && npm test`.
 
+## Dataset
+
+[`dataset/`](dataset/) holds the same lessons and prompts as two JSON Lines files, with a dataset card, for anyone who wants them as data.
+
 ## How this stays current
 
-The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) reads the site's sitemap and each course's public download, and rewrites `courses/` and `catalog.json`. A [daily job](.github/workflows/rebuild.yml) runs it and commits only when something changed. To fix a lesson, open an issue; the fix is made on the site and arrives here on the next run.
+The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) reads the site's sitemap and each course's public download, and rewrites `courses/`, `dataset/` and `catalog.json`. A [daily job](.github/workflows/rebuild.yml) runs it and commits only when something changed. To fix a lesson, open an issue; the fix is made on the site and arrives here on the next run.
 
 ## What was not verified
 

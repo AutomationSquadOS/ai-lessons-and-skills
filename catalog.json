@@ -807,6 +807,121 @@
    ]
   },
   {
+   "slug": "ai-for-agriculture",
+   "name": "AI for agriculture",
+   "url": "https://automationsquad.ai/learn/ai-for-agriculture/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from the USDA, Purdue, Cornell, UC Davis, the University of Illinois and the other sources listed at the end of each lesson. The prompts and examples are ours, the farms and numbers in them are invented, and the prompts have not been run. It isn't agronomy, veterinary, legal or financial advice.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-agriculture/ai-for-agriculture-files.zip",
+   "templates": [
+    "crop-costs.csv",
+    "farm-business-plan.md",
+    "program-check.md",
+    "spray-record.csv"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "Your farm, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see every job on your farm and pick the one AI should help with first.",
+     "prompts": [
+      "Find my farm's first job for AI"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "What never to ask it",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to tell which farm questions AI can help with, and which ones need the label or a person.",
+     "prompts": [
+      "Help me ask a real expert"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "whats-wrong-with-my-plant",
+     "title": "What's wrong with this plant?",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/whats-wrong-with-my-plant/",
+     "folder": "03-whats-wrong-with-my-plant",
+     "goal": "You will be able to use a photo to ask better questions, without trusting a guess.",
+     "prompts": [
+      "What could this be, and how do I check?"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "break-even-price",
+     "title": "What a crop must sell for",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/break-even-price/",
+     "folder": "04-break-even-price",
+     "goal": "You will be able to know the price you need before somebody offers you one.",
+     "prompts": [
+      "What did I leave out of this crop?"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "market-day",
+     "title": "Is Saturday worth it?",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/market-day/",
+     "folder": "05-market-day",
+     "goal": "You will be able to see what a farmers market really pays you for an hour.",
+     "prompts": [
+      "Should I keep this market?"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "spray-records",
+     "title": "Records without the feed sack",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/spray-records/",
+     "folder": "06-spray-records",
+     "goal": "You will be able to turn a voice note into a clean record the same day.",
+     "prompts": [
+      "Turn my voice note into a record"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "farm-business-plan",
+     "title": "A farm plan in plain words",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/farm-business-plan/",
+     "folder": "07-farm-business-plan",
+     "goal": "You will be able to write a farm business plan a lender can read, from your own answers.",
+     "prompts": [
+      "Interview me for my farm plan"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "usda-grants",
+     "title": "Is this program for you?",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/usda-grants/",
+     "folder": "08-usda-grants",
+     "goal": "You will be able to check if a USDA program fits before you spend a week on the form.",
+     "prompts": [
+      "Find the catch in this program"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "csa-newsletter",
+     "title": "What's in the box",
+     "url": "https://automationsquad.ai/learn/ai-for-agriculture/csa-newsletter/",
+     "folder": "09-csa-newsletter",
+     "goal": "You will be able to send your customers a short note each week that helps them cook it.",
+     "prompts": [
+      "Write this week's box email"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "ai-for-architects",
    "name": "AI for architects",
    "url": "https://automationsquad.ai/learn/ai-for-architects/",
