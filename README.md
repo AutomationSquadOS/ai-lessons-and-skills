@@ -63,6 +63,7 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 | [AI for retail](courses/ai-for-retail/README.md) | 9 | 9 | January 1, 2027 |
 | [AI for sales](courses/ai-for-sales/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for small business](courses/ai-for-small-business/README.md) | 6 | 12 | December 29, 2026 |
+| [AI for startups](courses/ai-for-startups/README.md) | 11 | 11 | January 1, 2027 |
 | [AI for students](courses/ai-for-students/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for supply chain](courses/ai-for-supply-chain/README.md) | 10 | 10 | January 1, 2027 |
 | [AI for teachers](courses/ai-for-teachers/README.md) | 7 | 17 | December 29, 2026 |

@@ -40,6 +40,7 @@ One folder per course, one folder per lesson. Built by `tools/build.py` from aut
 | [AI for retail](ai-for-retail/README.md) | 9 | 9 | January 1, 2027 |
 | [AI for sales](ai-for-sales/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for small business](ai-for-small-business/README.md) | 6 | 12 | December 29, 2026 |
+| [AI for startups](ai-for-startups/README.md) | 11 | 11 | January 1, 2027 |
 | [AI for students](ai-for-students/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for supply chain](ai-for-supply-chain/README.md) | 10 | 10 | January 1, 2027 |
 | [AI for teachers](ai-for-teachers/README.md) | 7 | 17 | December 29, 2026 |

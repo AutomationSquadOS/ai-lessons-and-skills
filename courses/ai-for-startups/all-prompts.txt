@@ -1,0 +1,260 @@
+Try to kill my startup idea
+From the lesson "Your startup, job by job"
+
+I have a startup idea. Your job is to find out how it dies. Don't compliment it.
+
+The idea: [who it's for, what it does, how we'd get paid]
+What I know for sure: [things I've seen or been told by real people, or "nothing yet"]
+
+First ask me up to five short questions, one at a time. Wait for each answer.
+
+Then write:
+1. The idea back to me in one plain sentence, so I can see if you got it
+2. The five most likely ways it fails, worst first. For each: why, and what I'd see in the next 30 days if it's true
+3. Everything I said that's a guess and not a fact
+4. The ONE guess that kills the company if it's wrong
+5. A test for that guess I can do this week for under $100, with a result that would make me stop
+
+Don't make up market numbers, companies or quotes. If you'd need to look something up, say what to look up.
+
+Don't end with encouragement.
+
+----------
+
+One AI rule for a tiny team
+From the lesson "What to keep out"
+
+Write a one-page rule about using AI, for a startup with [number] people. Plain words. No legal language.
+
+What we do: [one sentence]
+Tools we use now: [list]
+What we hold that isn't ours: [customer data, a partner's files under NDA, or "nothing yet"]
+Anything we may patent: [yes or no, and no details]
+
+The page has five short parts:
+1. NEVER goes in
+2. FINE to use
+3. ASK FIRST, and who to ask
+4. Which account to use, and why not a personal one
+5. If somebody slips: tell [name] the same day, no blame
+
+End with three questions we should ask a lawyer before our first customer signs.
+
+Don't quote laws. If you need something I didn't say, put [FILL IN].
+
+----------
+
+Fix my interview questions
+From the lesson "Talk to five people"
+
+I'm about to interview people who may have this problem: [problem]. They are: [who].
+
+My questions:
+[paste]
+
+Check each one and make a table: the question, OK or PROBLEM, why, a better version.
+
+It's a PROBLEM if it:
+- mentions my idea
+- asks about the future ("would you", "how much would you pay")
+- can be answered with yes or no
+- has the answer inside it
+- is really two questions
+
+Rewrite them to ask about the last time it happened. Keep the total to six or fewer.
+
+Then give me:
+1. A short message that asks for 20 minutes and doesn't pitch
+2. Three ways to say "tell me more" without leading
+3. Four answers that sound like good news but aren't, and what to ask next
+
+Don't pretend to be a customer. Don't guess what they'll say.
+
+----------
+
+Build a competitor table I can trust
+From the lesson "Who else does this?"
+
+Search the web and help me fill in a competitor table.
+
+The problem: [problem]
+Who has it: [who, where]
+Rivals I know: [names]
+
+Find up to eight ways these people deal with it today. Include at least: two products that do the same thing, one bigger product that could add it, and one way to do it by hand.
+
+For each, a row: name, what it does in under 12 words, who it's for, price, how they get customers, one thing users complain about, the link for each fact, the date on the page.
+
+Rules:
+- If you can't find a fact, write NOT FOUND. Don't guess a price
+- Copy the complaint in the user's own words, with the link
+- If you're not sure a company still exists, say so
+- Don't say we're better
+
+Then tell me:
+1. What they all do the same way
+2. What nobody does, and the boring reason that might be true
+3. Which one would hurt us most if it copied us on Monday
+
+----------
+
+Attack my market number
+From the lesson "How big is it, really?"
+
+Check my market size like an investor who has heard a thousand of these. Don't redo the math.
+
+Who has the problem: [who], count: [number], from: [link and year]
+Share we can serve now: [ ]%, because: [reason]
+Price per customer per month: $[ ], because: [what they pay today, or "a guess"]
+New customers we talk to each month: [ ]
+How many say yes: [ ]%, from: [real sales, or "a guess"]
+My results: TAM $[ ], SAM $[ ], SOM after three years $[ ]
+
+1. Mark each number FACT, FAIR GUESS or HOPE, with one reason
+2. Say which one changes the answer most if it's wrong
+3. Tell me where to find a better source for the count. Name the kind of source and what to search. Don't give me the number yourself unless you can link to it
+4. Write the three questions an investor would ask about this slide
+5. Write it as two spoken sentences, with no letters like TAM
+
+Don't make the market bigger. If it's small, say what kind of company it would be a good size for.
+
+----------
+
+Find the two boxes that disagree
+From the lesson "The plan on one page"
+
+Here's my lean canvas. I filled it in myself. Don't rewrite it.
+
+Customers: [ ]
+Problem, and how they cope now: [ ]
+Promise: [ ]
+Solution: [ ]
+Channels: [ ]
+Money in: [ ]
+Money out: [ ]
+The number we watch: [ ]
+Unfair advantage: [ ]
+
+1. Find boxes that don't fit together. For example, a $10 price with a salesperson, or a customer who isn't the one who pays
+2. For each box: TESTED if I said how I know, or GUESS if I didn't
+3. Put the guesses in order, most dangerous first
+4. For the top one, give me a test that takes a week or less
+5. Ask me three questions where my words are too vague to be wrong
+
+If "unfair advantage" says passion, first to market or AI, tell me that isn't one.
+
+Keep it under 300 words.
+
+----------
+
+Make my pitch clear enough to repeat
+From the lesson "Say it in two sentences"
+
+Here's how I explain my startup when I talk: [paste]
+
+Who it's for: [ ]
+What they do today without us: [ ]
+Proof so far, with numbers, or "none yet": [ ]
+What I want from the listener: [ ]
+
+First, list every word my aunt wouldn't know or that could describe a hundred other companies, such as platform, solution, leverage, seamless, AI-powered.
+
+Then write:
+1. TWO SENTENCES: who it's for, what happens, what changes
+2. 30 SECONDS, about 75 words: the problem as one small scene, what we do, the proof, what I'm asking for
+3. ONE MINUTE, about 150 words, for an investor: add how big, how we get paid, and why us
+
+Rules: only facts I gave you. If there's no proof, leave it out and don't hide it. No "imagine a world", no "Uber for". Short words.
+
+Last, guess what somebody would repeat to a friend after hearing the short one. If that isn't what we do, fix it and show me again.
+
+----------
+
+Read my deck like an investor about to say no
+From the lesson "A deck they finish reading"
+
+You're an investor who reads 100 decks a week. You have four minutes and you'd like a reason to stop. Here's mine, slide by slide:
+
+[paste]
+
+We're raising: $[ ] to get to [what, by when]
+
+1. What do we do? One sentence, from the deck only. If you can't tell by slide two, say so
+2. Say the exact slide where you'd stop reading, and why
+3. A table: slide, what I learned, what's missing, cut or keep
+4. Every claim with no number or source behind it
+5. Every number that doesn't match another slide
+6. The ten questions you'd ask in the meeting, hardest first. Mark the ones I can't answer from what's here
+7. Rewrite the 12 titles as full sentences that tell the story, using only my facts
+
+Don't make up traction, customers or market numbers. Don't say it's strong. Don't tell me I'll get funded.
+
+----------
+
+Write this month's update from my numbers
+From the lesson "How many months are left?"
+
+Write a short monthly update for [investors, advisors, us]. Use only my numbers. Don't do any math.
+
+Month: [ ]
+Cash in the bank: $[ ]
+Net burn this month: $[ ]
+Months left: [ ]
+Revenue: $[ ], last month $[ ]
+The one number we watch: [name], [this month], [last month]
+Went well: [ ]
+Went badly: [ ]
+What we learned from customers: [ ]
+What we need help with: [ ]
+
+Use this order:
+1. One sentence: how it's going
+2. The numbers, same ones every month, with last month beside them
+3. ASKS: up to three. Each one names a person, company or skill, so it's easy to say yes
+4. Good, bad, learned. Two lines each. Bad comes with what we're doing about it
+
+Under 250 words. No "excited", "thrilled" or "crushing it". If bad is empty, ask me what I left out.
+
+Then, for me only: does any number look odd next to last month?
+
+----------
+
+Get me ready for the startup lawyer
+From the lesson "What you'd still own"
+
+Help me get ready for a one-hour call with a startup lawyer. I'm a first-time founder. Don't give legal advice and don't do any math.
+
+The offer: $[ ] on a [post-money SAFE, other, not sure], cap $[ ], discount [ ]%, other terms: [list]
+What we've promised already: [SAFEs, options, advisors, family]
+Founders and split: [ ]
+From the calculator: I'd own [ ]% after these, and [ ]% after a round like [ ]
+
+1. Explain each term in the offer in one plain sentence, and who it's good for
+2. List anything that isn't in Y Combinator's standard SAFE, so I can ask why it's there
+3. Write the ten questions to ask the lawyer, most expensive mistake first
+4. Write three polite questions to ask the investor
+5. List the papers to bring
+
+If you're not sure what a term means, say NOT SURE and put it on the lawyer's list. Don't tell me if it's a good deal.
+
+----------
+
+Answer the credit application in plain words
+From the lesson "Free credits worth asking for"
+
+Help me fill in an application for startup credits. Use only my facts.
+
+Program: [name and link]
+The questions on the form: [paste]
+What we do: [two sentences]
+Stage: [idea, building, first customers], founded [month, year], raised [amount or "nothing"]
+What we'd use the credits for: [list]
+What we spend on this now: $[ ] a month
+Website: [ ]
+
+1. Check my facts against the rules I pasted. List any we don't meet. Don't help me get around them
+2. Write each answer in under 80 words. Say what we're building, who it's for, and what the credits would pay for in the next six months
+3. Mark anything that sounds bigger than it is
+4. List what I need ready before I press send
+
+Then write a note for my calendar: when the credits end, and what I should check a month before. If I didn't give you the date, write [LOOK UP THE END DATE].

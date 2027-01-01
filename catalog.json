@@ -3715,6 +3715,147 @@
    ]
   },
   {
+   "slug": "ai-for-startups",
+   "name": "AI for startups",
+   "url": "https://automationsquad.ai/learn/ai-for-startups/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from Y Combinator, Carta, CB Insights, DocSend, the IRS, the companies' own credit pages and the other sources listed at the end of each lesson. The prompts and examples are ours, the startup in them is invented, and the prompts have not been run. It isn't legal, tax or investment advice. Have a startup lawyer read anything about shares before you sign.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-startups/ai-for-startups-files.zip",
+   "templates": [
+    "cap-table.csv",
+    "competitor-table.csv",
+    "elevator-pitch.md",
+    "interview-notes.csv",
+    "investor-update.md",
+    "lean-canvas.md",
+    "pitch-deck-outline.md",
+    "runway-sheet.csv"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "Your startup, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see every job in a young startup, and get a straight answer about your idea.",
+     "prompts": [
+      "Try to kill my startup idea"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "What to keep out",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to tell what's safe to paste before you give away something you can't take back.",
+     "prompts": [
+      "One AI rule for a tiny team"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "customer-interviews",
+     "title": "Talk to five people",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/customer-interviews/",
+     "folder": "03-customer-interviews",
+     "goal": "You will be able to ask questions that get the truth, not a polite yes.",
+     "prompts": [
+      "Fix my interview questions"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "competitors",
+     "title": "Who else does this?",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/competitors/",
+     "folder": "04-competitors",
+     "goal": "You will be able to fill in a competitor table where every cell has a link.",
+     "prompts": [
+      "Build a competitor table I can trust"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "market-size",
+     "title": "How big is it, really?",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/market-size/",
+     "folder": "05-market-size",
+     "goal": "You will be able to size your market by counting customers, and defend the number.",
+     "prompts": [
+      "Attack my market number"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "lean-canvas",
+     "title": "The plan on one page",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/lean-canvas/",
+     "folder": "06-lean-canvas",
+     "goal": "You will be able to put the whole business on one page in 20 minutes.",
+     "prompts": [
+      "Find the two boxes that disagree"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "elevator-pitch",
+     "title": "Say it in two sentences",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/elevator-pitch/",
+     "folder": "07-elevator-pitch",
+     "goal": "You will be able to tell anyone what you do, and have them repeat it back.",
+     "prompts": [
+      "Make my pitch clear enough to repeat"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "pitch-deck",
+     "title": "A deck they finish reading",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/pitch-deck/",
+     "folder": "08-pitch-deck",
+     "goal": "You will be able to put 12 slides in an order investors know, and find the hard questions first.",
+     "prompts": [
+      "Read my deck like an investor about to say no"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "runway",
+     "title": "How many months are left?",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/runway/",
+     "folder": "09-runway",
+     "goal": "You will be able to see the month the money runs out, and if growth saves you first.",
+     "prompts": [
+      "Write this month's update from my numbers"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "safe-dilution",
+     "title": "What you'd still own",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/safe-dilution/",
+     "folder": "10-safe-dilution",
+     "goal": "You will be able to see what a SAFE and the next round do to your share before you sign.",
+     "prompts": [
+      "Get me ready for the startup lawyer"
+     ]
+    },
+    {
+     "n": 11,
+     "slug": "startup-credits",
+     "title": "Free credits worth asking for",
+     "url": "https://automationsquad.ai/learn/ai-for-startups/startup-credits/",
+     "folder": "11-startup-credits",
+     "goal": "You will be able to see which AI and cloud credits you can really get, with or without an investor.",
+     "prompts": [
+      "Answer the credit application in plain words"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "ai-for-students",
    "name": "AI for students",
    "url": "https://automationsquad.ai/learn/ai-for-students/",
