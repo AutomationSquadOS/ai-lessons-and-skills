@@ -8,7 +8,15 @@ Nothing here is a quiz or a class. Each lesson is a guide you can come back to.
 
 **A lesson.** Open a course below, pick a lesson, and attach its `guide.txt` to any AI chat. Say "start". The AI walks you through it one step at a time.
 
-**The skills, in Claude Code:**
+**The skills, in the Claude app.** They are listed in Claude's plugin directory:
+
+1. Open [Automation Squad Skills in the directory](https://claude.ai/customize/plugins/id/242be218-0c62-4898-9af5-9bee34feefe6%40anthropic-plugin-directory?via=directory) and sign in to Claude.
+2. Add the plugin.
+3. Start a chat and ask, for example, "Plan the hub pages for a website about home coffee roasting."
+
+The directory holds a [smaller edition](plugin/automation-squad-skills/) without scripts.
+
+**The full skills, in Claude Code:**
 
 ```
 /plugin install automation-squad-skills --marketplace AutomationSquadOS/ai-lessons-and-skills
@@ -135,6 +143,7 @@ The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) read
 - **MCP server.** Its tests pass on Node 22 on Linux. It has not been tried inside ChatGPT, Gemini, Grok or Copilot, or on Windows.
 - **Gemini CLI.** `gemini-extension.json` is included so the repository can be installed as a Gemini CLI extension. That install has not been tried.
 - **Plugin install line.** The plugin passes `claude plugin validate`. The one-line install has not been run by a second person yet.
+- **Directory install.** The plugin went live in Claude's directory on January 1, 2027. We have not installed it from there on a second account yet, and its shorter `handoff` and `pickup` have not been tried in a real project.
 - **Top-level `plugin.json` and `mcp.json`.** Added for directories that read them there. No directory has accepted them yet.
 - **Bundle.** The `.mcpb` file was unpacked and its server run by hand. It has not been opened in Claude Desktop or another app.
 
