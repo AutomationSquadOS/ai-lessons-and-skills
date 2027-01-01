@@ -13,8 +13,10 @@
     {
       "registryType": "mcpb",
       "identifier": "https://github.com/AutomationSquadOS/ai-lessons-and-skills/releases/download/v0.1.0/automation-squad-lessons.mcpb",
-      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "transport": { "type": "stdio" }
+      "fileSha256": "291ac9c1ee72083893531872e7ff9a4e295f75ad4f343b0257f6a8f4ad480f14",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
