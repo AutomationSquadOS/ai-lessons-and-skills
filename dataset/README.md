@@ -23,8 +23,8 @@ configs:
 
 # Automation Squad free AI lessons and prompts
 
-664 ready-to-paste prompts and 337 step-by-step lessons from the free courses at
-[automationsquad.ai/learn](https://automationsquad.ai/learn/), covering 44 courses on Grok Bot, Claude, ChatGPT, Gemini, Copilot and AI at work.
+673 ready-to-paste prompts and 346 step-by-step lessons from the free courses at
+[automationsquad.ai/learn](https://automationsquad.ai/learn/), covering 45 courses on Grok Bot, Claude, ChatGPT, Gemini, Copilot and AI at work.
 
 - `prompts/`: one file per course, one prompt per row, with its course, lesson and lesson page.
 - `lessons/`: one file per course, one lesson per row as Markdown, with what it teaches, the date its facts were checked and its page.

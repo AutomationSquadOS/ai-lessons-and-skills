@@ -1,0 +1,30 @@
+{
+  "manifest_version": "0.3",
+  "name": "automation-squad-lessons",
+  "display_name": "Automation Squad Lessons",
+  "version": "0.1.0",
+  "description": "Free AI lessons, prompts and skills from automationsquad.ai as read-only tools. Runs on your machine and sends nothing anywhere.",
+  "long_description": "Gives your AI app six read-only tools over Automation Squad's free courses on Grok Bot, Claude, ChatGPT, Gemini, Copilot and AI at work: list courses, list lessons, get a lesson as a step-by-step guide, search lessons, list skills and get a skill. Everything is read from files inside this bundle. No network calls, no account, nothing collected. Lessons: https://automationsquad.ai/learn/",
+  "author": { "name": "Automation Squad", "url": "https://automationsquad.ai" },
+  "homepage": "https://automationsquad.ai/learn/",
+  "documentation": "https://github.com/AutomationSquadOS/ai-lessons-and-skills#mcp-server",
+  "support": "https://github.com/AutomationSquadOS/ai-lessons-and-skills/issues",
+  "repository": { "type": "git", "url": "https://github.com/AutomationSquadOS/ai-lessons-and-skills" },
+  "icon": "icon.png",
+  "license": "MIT",
+  "keywords": ["lessons", "prompts", "tutorials", "skills", "ai"],
+  "server": {
+    "type": "node",
+    "entry_point": "mcp/server.mjs",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/mcp/server.mjs"] }
+  },
+  "tools": [
+    { "name": "list_courses", "description": "List every free course" },
+    { "name": "list_lessons", "description": "List the lessons in one course" },
+    { "name": "get_lesson", "description": "Get one lesson as a step-by-step guide" },
+    { "name": "search_lessons", "description": "Find lessons by words, on this machine only" },
+    { "name": "list_skills", "description": "List the agent skills" },
+    { "name": "get_skill", "description": "Get one skill's full text" }
+  ],
+  "compatibility": { "runtimes": { "node": ">=18.0.0" } }
+}

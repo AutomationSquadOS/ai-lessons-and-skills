@@ -2127,6 +2127,122 @@
    ]
   },
   {
+   "slug": "ai-for-logistics",
+   "name": "AI for logistics",
+   "url": "https://automationsquad.ai/learn/ai-for-logistics/",
+   "checked": "January 1, 2027",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from the FMCSA, the American Transportation Research Institute, state tax offices and the other sources listed at the end of each lesson. The prompts and examples are ours, the companies and numbers in them are invented, and the prompts have not been run. It isn't legal, tax, safety or financial advice.",
+   "zip": "https://automationsquad.ai/learn-files/ai-for-logistics/ai-for-logistics-files.zip",
+   "templates": [
+    "bill-of-lading.md",
+    "cost-per-mile.csv",
+    "detention-log.csv",
+    "trip-record.csv",
+    "trucking-business-plan.md"
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "slug": "getting-started",
+     "title": "Your trucks, job by job",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/getting-started/",
+     "folder": "01-getting-started",
+     "goal": "You will be able to see every job in a small trucking company and pick the first one for AI.",
+     "prompts": [
+      "Find my company's first job for AI"
+     ]
+    },
+    {
+     "n": 2,
+     "slug": "keep-out-of-ai",
+     "title": "What to keep out",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/keep-out-of-ai/",
+     "folder": "02-keep-out-of-ai",
+     "goal": "You will be able to tell which questions are fine for AI and which ones need the rule book.",
+     "prompts": [
+      "Write our one-page AI rule"
+     ]
+    },
+    {
+     "n": 3,
+     "slug": "cost-per-mile",
+     "title": "What a mile costs you",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/cost-per-mile/",
+     "folder": "03-cost-per-mile",
+     "goal": "You will be able to know your own cost per mile, with the empty miles counted.",
+     "prompts": [
+      "What did I leave out of my cost per mile?"
+     ]
+    },
+    {
+     "n": 4,
+     "slug": "is-the-load-worth-it",
+     "title": "Take it or pass?",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/is-the-load-worth-it/",
+     "folder": "04-is-the-load-worth-it",
+     "goal": "You will be able to see what a load leaves you before you say yes.",
+     "prompts": [
+      "What should I ask about this load?"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "check-the-broker",
+     "title": "Is this broker real?",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/check-the-broker/",
+     "folder": "05-check-the-broker",
+     "goal": "You will be able to check a broker or carrier before you hand over a load or a truck.",
+     "prompts": [
+      "What doesn't match here?"
+     ]
+    },
+    {
+     "n": 6,
+     "slug": "rate-confirmation",
+     "title": "Read it before you roll",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/rate-confirmation/",
+     "folder": "06-rate-confirmation",
+     "goal": "You will be able to find the lines in a rate confirmation that cost you money.",
+     "prompts": [
+      "Find what this rate confirmation costs me"
+     ]
+    },
+    {
+     "n": 7,
+     "slug": "bill-of-lading",
+     "title": "The paper that proves it",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/bill-of-lading/",
+     "folder": "07-bill-of-lading",
+     "goal": "You will be able to fill in a bill of lading and catch what's wrong before you leave the dock.",
+     "prompts": [
+      "Compare the bill of lading and the rate con"
+     ]
+    },
+    {
+     "n": 8,
+     "slug": "ifta",
+     "title": "Fuel tax without the shoebox",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/ifta/",
+     "folder": "08-ifta",
+     "goal": "You will be able to work out your IFTA fuel tax and find the missing miles first.",
+     "prompts": [
+      "Find the gaps in my trip records"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "trucking-business-plan",
+     "title": "A plan before the payment",
+     "url": "https://automationsquad.ai/learn/ai-for-logistics/trucking-business-plan/",
+     "folder": "09-trucking-business-plan",
+     "goal": "You will be able to write a trucking business plan that faces the slow months.",
+     "prompts": [
+      "Interview me for my trucking plan"
+     ]
+    }
+   ]
+  },
+  {
    "slug": "ai-for-manufacturing",
    "name": "AI for manufacturing",
    "url": "https://automationsquad.ai/learn/ai-for-manufacturing/",

@@ -1,0 +1,169 @@
+Find my company's first job for AI
+From the lesson "Your trucks, job by job"
+
+I run a small [trucking, delivery, freight] company. Trucks: [number]. What we haul: [list]. Where: [states or local]. Where loads come from: [brokers, load boards, direct customers]. Who does the office work: [me, one person].
+
+Help me find the first office job to do with AI. Ask me one question at a time, up to seven, and wait for each answer. Cover: pricing, checking brokers, paperwork, getting paid, fuel tax, customers, and hiring.
+
+Then make a table: the job, how many times a week, what happens if it's wrong, and how I'd check AI's work.
+
+Pick ONE to start with and say why. Leave out anything a driver would do while driving. Leave out hours of service, hazmat, permits and weight limits, because I need the real rule for those.
+
+Don't name products to buy. Don't tell me how much I'd save. If none of this is worth doing, say so.
+
+----------
+
+Write our one-page AI rule
+From the lesson "What to keep out"
+
+Write a one-page rule about using AI for a small trucking company. Plain words a tired person can read. No legal language.
+
+About us: [trucks, drivers, office people]. AI tools people use: [list, or "I don't know"].
+
+It must say:
+1. Nobody types or reads a chat while driving, and stopped in traffic counts as driving
+2. What never goes in: license and medical papers, test results, bank and fuel card numbers, logins, a customer's prices
+3. What's fine: emails, rate confirmations with names and numbers taken out, sorting receipts
+4. AI never decides hours, hazmat, weight or permits. Say who to call: [name or role]
+5. Who checks anything before it goes to a customer: [role]
+6. What to do if somebody pasted the wrong thing: tell [role] today, no trouble for saying so
+
+Keep it to one page. End with a line for a name and a date. List anything you had to guess.
+
+----------
+
+What did I leave out of my cost per mile?
+From the lesson "What a mile costs you"
+
+Here are my trucking costs for one month: [paste the list with amounts]
+
+My truck: [year, paid off or not]. Miles last month: [ ], empty miles: [ ]. What I haul: [ ].
+From a calculator, my cost is [ ] a mile.
+
+1. List costs an owner like me often has that aren't on my list. Most likely first. Don't put a dollar amount on them
+2. Point out anything that comes once a year and should be split over 12 months
+3. Ask if I paid myself, and if that money also covers my own taxes and health insurance
+4. Ask me about the next big repair, and if I'm saving for it
+5. Ask me three questions about the number I'm least sure of
+
+Don't redo my math. Don't guess fuel prices or rates, and don't tell me what other carriers charge.
+
+----------
+
+What should I ask about this load?
+From the lesson "Take it or pass?"
+
+I'm looking at a load. Help me ask the right questions before I say yes. Don't tell me to take it.
+
+The posting: [paste it, without names or phone numbers]
+From a calculator: [ ] left after costs, [ ] an hour, and the lowest pay I can take is [ ]
+My truck: [type, length, anything special]. Where I need to be after: [ ]
+
+1. List what the posting doesn't say that could cost me money or time. Check: appointment times, who loads, weight, tarps or straps, pallet swaps, detention, layover, lumper fees, tracking apps, how and when they pay
+2. Turn those into at most seven short questions, most costly first
+3. Write one polite line that asks for more money. Give a true reason from what I told you, such as the empty miles
+4. Write one line for turning it down and staying on good terms
+5. Tell me if anything in the posting looks odd
+
+Don't make up a market rate. If I need one, tell me to look it up.
+
+----------
+
+What doesn't match here?
+From the lesson "Is this broker real?"
+
+Compare these and tell me what doesn't match. Don't tell me if the company is real. You can't know that.
+
+1. Their email: [paste it, with the full address it came from]
+2. Their rate confirmation or carrier packet: [paste the text]
+3. What I copied from the SAFER site myself: [name, address, phone, USDOT number, status]
+
+Make a table: company name, email address after the @, phone, street address, USDOT or MC number, who pays me. Put what each source says side by side, word for word. Mark each row SAME, DIFFERENT or MISSING. Look hard for one swapped letter or an extra dash.
+
+Then:
+- List anything that pushes me to hurry, pay first, change a name or switch phones
+- Write a 20-second script for calling the number on SAFER
+- Write two questions for the shipper's dock
+
+Don't look anything up for me. Don't say "looks safe."
+
+----------
+
+Find what this rate confirmation costs me
+From the lesson "Read it before you roll"
+
+Attached is a rate confirmation. I'm the carrier. Read all of it, including the small print.
+
+Make a table with these rows: pay, pickup and delivery times, detention (when it starts, how much, what I must do to get it), layover, truck ordered not used, lumper, tracking, late fees and other fines, who pays for damage, when and how I'm paid, papers I must send and by when, and anything about my right to see the broker's records.
+
+For each row: what it says in plain words, the exact words in quotes, and the page. If it isn't there, write NOT IN HERE. Don't fill in what's normal.
+
+Then:
+1. The three lines most likely to cost me money on this trip
+2. Anything that disagrees with this: agreed pay [ ], pickup [ ], delivery [ ]
+3. A short, friendly email asking for up to three changes before I sign
+4. A list of times and photos I need to get on this trip
+
+This isn't legal advice, so say which line I should show a lawyer, if any.
+
+----------
+
+Compare the bill of lading and the rate con
+From the lesson "The paper that proves it"
+
+Attached: 1) a bill of lading, 2) the rate confirmation for the same load.
+
+First, say how many pages you can see in each one and if any part is hard to read.
+
+Then make a table: shipper, receiver, pickup place, delivery place, date, number of pieces or pallets, what it is, weight, reference numbers, seal number, special instructions. Show what each paper says, word for word. Mark each row SAME, DIFFERENT or MISSING.
+
+Rules:
+- If you can't read something, write CAN'T READ. Don't guess a number
+- If there's a list of items, tell me how many lines you found on each page, so I can count them too
+- Don't fix spelling or round weights
+
+End with what to sort out before the truck moves, in order. If anything mentions hazardous material, put it first and tell me to check the real rule.
+
+----------
+
+Find the gaps in my trip records
+From the lesson "Fuel tax without the shoebox"
+
+Here are my trip records and fuel receipts for one quarter: [paste both tables]
+
+Don't work out the tax. Look for problems I should fix first.
+
+1. Trips where the end odometer doesn't match the next start. Show both numbers
+2. Trips where the state miles don't add up to the total. Show the two numbers and let me check the sum
+3. States I bought fuel in but have no miles for
+4. Trips between two states that don't touch, with no miles in the middle
+5. Receipts missing a date, seller, gallons, fuel type, price or truck
+6. Dates with fuel but no trip
+
+List each problem with the row it came from, most serious first. Then give me the questions I need to ask a driver, one line each.
+
+If a number is missing, don't fill it in. Don't tell me a tax rate.
+
+----------
+
+Interview me for my trucking plan
+From the lesson "A plan before the payment"
+
+Help me write a short business plan for a trucking company. Interview me first. One question at a time, plain words, and wait for my answer.
+
+Ask about, in this order:
+1. What I'll haul, where, and why I'm the one to do it
+2. Who will pay me. Names I already have, and what they said
+3. My cost per mile and where each number came from
+4. The truck: buy, lease or already mine, and what happens when it breaks
+5. Cash: what I have, what goes out before the first payment comes in, and how long I last if they pay in 45 days
+6. What could stop me: a slow season, a claim, getting sick
+
+Then write it under those six headings. Rules:
+- Use my words. Don't make it sound bigger than it is
+- Put every number in one table, marked QUOTE, RECORD or GUESS
+- Where I don't know, write NEED TO FIND OUT
+- Don't add rates, market sizes or fuel prices of your own
+- Don't tell me which permits I need. List them as questions for the FMCSA and my state
+
+Last, be the bank. Ask the five questions you'd ask first.

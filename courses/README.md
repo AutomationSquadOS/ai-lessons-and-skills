@@ -24,6 +24,7 @@ One folder per course, one folder per lesson. Built by `tools/build.py` from aut
 | [AI for HR and recruiting](ai-for-hr/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for insurance agents](ai-for-insurance-agents/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for lawyers](ai-for-lawyers/README.md) | 6 | 15 | December 29, 2026 |
+| [AI for logistics](ai-for-logistics/README.md) | 9 | 9 | January 1, 2027 |
 | [AI for manufacturing](ai-for-manufacturing/README.md) | 9 | 10 | January 1, 2027 |
 | [AI for marketing](ai-for-marketing/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for nonprofits](ai-for-nonprofits/README.md) | 9 | 12 | December 31, 2026 |

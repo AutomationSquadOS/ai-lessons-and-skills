@@ -1,0 +1,31 @@
+PART 1: MILES. One line for each state on each trip.
+Trip starts,Trip ends,Truck number,From,To,Route,Odometer start,Odometer end,Trip total miles,State,Miles in this state,Driver
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+
+PART 2: FUEL. One line for each receipt. Keep the receipt.
+Date,Seller and address,State,Gallons,Fuel type,Price a gallon or total,Truck number,Name on the receipt
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+
+"Keep these for four years after the return was due or filed, whichever is later. Check the list with your home state."
+
+From the free course at https://automationsquad.ai/learn/ai-for-logistics/

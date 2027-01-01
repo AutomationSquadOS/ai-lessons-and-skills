@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AutomationSquadOS/ai-lessons-and-skills",
+  "title": "Automation Squad Lessons",
+  "description": "Free AI lessons, prompts and skills from automationsquad.ai as read-only, local tools.",
+  "version": "0.1.0",
+  "websiteUrl": "https://automationsquad.ai/learn/",
+  "repository": {
+    "url": "https://github.com/AutomationSquadOS/ai-lessons-and-skills",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/AutomationSquadOS/ai-lessons-and-skills/releases/download/v0.1.0/automation-squad-lessons.mcpb",
+      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

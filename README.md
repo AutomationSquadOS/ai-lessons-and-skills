@@ -47,6 +47,7 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 | [AI for HR and recruiting](courses/ai-for-hr/README.md) | 6 | 13 | December 29, 2026 |
 | [AI for insurance agents](courses/ai-for-insurance-agents/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for lawyers](courses/ai-for-lawyers/README.md) | 6 | 15 | December 29, 2026 |
+| [AI for logistics](courses/ai-for-logistics/README.md) | 9 | 9 | January 1, 2027 |
 | [AI for manufacturing](courses/ai-for-manufacturing/README.md) | 9 | 10 | January 1, 2027 |
 | [AI for marketing](courses/ai-for-marketing/README.md) | 6 | 12 | December 29, 2026 |
 | [AI for nonprofits](courses/ai-for-nonprofits/README.md) | 9 | 12 | December 31, 2026 |
@@ -101,11 +102,20 @@ Other ways to install:
 
 Claude Code: `claude mcp add automation-squad-lessons -- npx -y github:AutomationSquadOS/ai-lessons-and-skills`
 
+Apps that open MCP bundles: download `automation-squad-lessons.mcpb` from the [latest release](https://github.com/AutomationSquadOS/ai-lessons-and-skills/releases/latest) and open it.
+
 To check it yourself: `git clone` this repository, then `npm ci && npm test`.
 
 ## Dataset
 
 [`dataset/`](dataset/) holds the same lessons and prompts as two JSON Lines files, with a dataset card, for anyone who wants them as data.
+
+## Privacy
+
+- The lessons, skills and dataset are plain files. Reading them sends us nothing.
+- The MCP server runs on your machine, makes no network calls and keeps no logs. What you type stays with you and your AI app.
+- We collect nothing through this repository. GitHub's own [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers visits to github.com.
+- Site privacy policy: https://automationsquad.ai/privacy/
 
 ## How this stays current
 
@@ -117,7 +127,9 @@ The lesson files are not copied by hand. [`tools/build.py`](tools/build.py) read
 - **Skills.** `handoff` and `pickup` have been used in Claude Code. `hub-topical-map` was run on three sites and `internal-linking` on static sites, with no ranking results yet. `x-tips-post` reflects one writer's posts. None has been tested in agents other than Claude.
 - **MCP server.** Its tests pass on Node 22 on Linux. It has not been tried inside ChatGPT, Gemini, Grok or Copilot, or on Windows.
 - **Gemini CLI.** `gemini-extension.json` is included so the repository can be installed as a Gemini CLI extension. That install has not been tried.
-- **Plugin install line.** The plugin passes `claude plugin validate`. The one-line install was not run against this repository before it went public.
+- **Plugin install line.** The plugin passes `claude plugin validate`. The one-line install has not been run by a second person yet.
+- **Top-level `plugin.json` and `mcp.json`.** Added for directories that read them there. No directory has accepted them yet.
+- **Bundle.** The `.mcpb` file was unpacked and its server run by hand. It has not been opened in Claude Desktop or another app.
 
 We are not affiliated with Anthropic, OpenAI, Google, xAI or Microsoft.
 
