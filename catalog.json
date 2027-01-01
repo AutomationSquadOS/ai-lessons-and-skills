@@ -6,7 +6,7 @@
    "name": "Grok Bot",
    "url": "https://automationsquad.ai/learn/grok-bot/",
    "checked": "December 26, 2026",
-   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from the maker's help pages and named reports, listed at the end of each lesson. On December 27, 2026, Claude ran the prompts in lessons 1, 6, 7 and 8 once in the Grok Bot Mac app, with made-up data. Lessons 2 to 5 have not been run.",
+   "verified": "This course was written with AI help, using Claude, which Anthropic makes. The facts come from the maker's help pages and named reports, listed at the end of each lesson. On December 27, 2026, Claude ran the prompts in lessons 1, 6, 7 and 8 once in the Grok Bot Mac app, with made-up data. Lessons 2 to 5, 9 and 10 have not been run.",
    "zip": "https://automationsquad.ai/learn-files/grok-bot/grok-bot-files.zip",
    "templates": [
     "bot-role-card.txt",
@@ -115,6 +115,31 @@
      "goal": "You will be able to set limits on a bot, and stop it fast.",
      "prompts": [
       "Give your bot standing rules"
+     ]
+    },
+    {
+     "n": 9,
+     "slug": "pages",
+     "title": "Make a page or a small app",
+     "url": "https://automationsquad.ai/learn/grok-bot/pages/",
+     "folder": "09-pages",
+     "goal": "You will be able to turn your bot's work into a page you can share, and keep it up to date by itself.",
+     "prompts": [
+      "A one-screen page for a small business",
+      "Can a page have buttons?",
+      "When do I need an app?"
+     ]
+    },
+    {
+     "n": 10,
+     "slug": "x-slack-and-teams",
+     "title": "Use your bot from X, Slack or Teams",
+     "url": "https://automationsquad.ai/learn/grok-bot/x-slack-and-teams/",
+     "folder": "10-x-slack-and-teams",
+     "goal": "You will be able to hand your bot a job from a post on X, a Slack thread or a Teams channel.",
+     "prompts": [
+      "Turn a thread on X into notes",
+      "A job for a Slack or Teams thread"
      ]
     }
    ]
@@ -293,6 +318,42 @@
      "prompts": [
       "A flyer with your real details",
       "Can I make a week of posts at once?"
+     ]
+    },
+    {
+     "n": 15,
+     "slug": "privacy-and-deleting",
+     "title": "Privacy, signing in and deleting",
+     "url": "https://automationsquad.ai/learn/claude/privacy-and-deleting/",
+     "folder": "15-privacy-and-deleting",
+     "goal": "You will be able to stop Claude training on your chats, lock your account, and delete a chat or everything.",
+     "prompts": [
+      "Ask Claude to find what you shouldn't keep"
+     ]
+    },
+    {
+     "n": 16,
+     "slug": "not-working",
+     "title": "Claude isn't working",
+     "url": "https://automationsquad.ai/learn/claude/not-working/",
+     "folder": "16-not-working",
+     "goal": "You will be able to read Claude's error message, and know whether to wait, fix something or start over.",
+     "prompts": [
+      "Move a stuck chat to a fresh one",
+      "Why does Claude give wrong answers?",
+      "The answer is too short, or misses the point"
+     ]
+    },
+    {
+     "n": 17,
+     "slug": "claude-in-chrome",
+     "title": "Let Claude use a website for you",
+     "url": "https://automationsquad.ai/learn/claude/claude-in-chrome/",
+     "folder": "17-claude-in-chrome",
+     "goal": "You will be able to have Claude read, click and fill in a web page while you watch, and keep the risky clicks yourself.",
+     "prompts": [
+      "Copy a messy page into a table",
+      "Compare tabs I already have open"
      ]
     }
    ]
@@ -4280,10 +4341,46 @@
     },
     {
      "n": 11,
+     "slug": "videos-and-music",
+     "title": "Make videos, songs and storybooks",
+     "url": "https://automationsquad.ai/learn/gemini/videos-and-music/",
+     "folder": "11-videos-and-music",
+     "goal": "You will be able to make a short video, a song or a picture book in Gemini, and know which one needs a paid plan.",
+     "prompts": [
+      "A bedtime story with your child in it",
+      "A short video for a shop or a page",
+      "A song with words"
+     ]
+    },
+    {
+     "n": 12,
+     "slug": "what-gemini-remembers",
+     "title": "What Gemini remembers about you",
+     "url": "https://automationsquad.ai/learn/gemini/what-gemini-remembers/",
+     "folder": "12-what-gemini-remembers",
+     "goal": "You will be able to teach Gemini how you like your answers, and remove anything it should forget.",
+     "prompts": [
+      "Write your instructions by being interviewed",
+      "Good instructions to start from"
+     ]
+    },
+    {
+     "n": 13,
+     "slug": "privacy-and-deleting",
+     "title": "Find, share, save and delete chats",
+     "url": "https://automationsquad.ai/learn/gemini/privacy-and-deleting/",
+     "folder": "13-privacy-and-deleting",
+     "goal": "You will be able to find an old Gemini chat, share or save it, and delete it properly, public link included.",
+     "prompts": [
+      "Turn a long chat into one page you can keep"
+     ]
+    },
+    {
+     "n": 14,
      "slug": "turn-off-gemini",
      "title": "How to turn off Gemini",
      "url": "https://automationsquad.ai/learn/gemini/turn-off-gemini/",
-     "folder": "11-turn-off-gemini",
+     "folder": "14-turn-off-gemini",
      "goal": "You will be able to switch Gemini off on your phone, in Chrome, in Gmail and in Docs.",
      "prompts": [
       "Ask your admin to switch it off"
@@ -4349,6 +4446,17 @@
      "goal": "You will be able to build a small tool in Grok Build with the safest settings on.",
      "prompts": [
       "Build an invoice due date checker"
+     ]
+    },
+    {
+     "n": 5,
+     "slug": "manage-your-plan",
+     "title": "Change, cancel or cap your Grok plan",
+     "url": "https://automationsquad.ai/learn/grok/manage-your-plan/",
+     "folder": "05-manage-your-plan",
+     "goal": "You will be able to find who bills you for Grok, cancel in the right place, and put a ceiling on extra charges.",
+     "prompts": [
+      "Find out if you're paying twice"
      ]
     }
    ]

@@ -1,6 +1,6 @@
 # Grok
 
-The files for the free Grok course at [automationsquad.ai/learn/grok/](https://automationsquad.ai/learn/grok/). 4 lessons, 11 prompts.
+The files for the free Grok course at [automationsquad.ai/learn/grok/](https://automationsquad.ai/learn/grok/). 5 lessons, 12 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
@@ -8,6 +8,7 @@ The files for the free Grok course at [automationsquad.ai/learn/grok/](https://a
 | 2 | [Connect Gmail, Drive and other apps](02-connect-your-apps/README.md) | 2 | [page](https://automationsquad.ai/learn/grok/connect-your-apps/) |
 | 3 | [Grok Imagine: pictures and video](03-grok-imagine/README.md) | 4 | [page](https://automationsquad.ai/learn/grok/grok-imagine/) |
 | 4 | [Grok Build, once called Cursor](04-grok-build/README.md) | 1 | [page](https://automationsquad.ai/learn/grok/grok-build/) |
+| 5 | [Change, cancel or cap your Grok plan](05-manage-your-plan/README.md) | 1 | [page](https://automationsquad.ai/learn/grok/manage-your-plan/) |
 
 ## Every prompt in one place
 

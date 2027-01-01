@@ -94,7 +94,7 @@ Don't invent facts about my business. Put [blank] where you need something from 
 
 ### What does Grok cost?
 
-Since October 12, 2026, one plan covers Grok and X together. Pay $8 for the X checkmark and more chat. Pay $30 if you need video or [Grok Bot](https://automationsquad.ai/learn/grok-bot/).
+Since October 12, 2026, one plan covers Grok and X together. Pay $8 for the X checkmark and more chat. Pay $30 if you need video or [Grok Bot](https://automationsquad.ai/learn/grok-bot/). To leave or change one, see [change, cancel or cap your plan](https://automationsquad.ai/learn/grok/manage-your-plan/).
 
 | Plan | Price | Usage | Grok | On X |
 | --- | --- | --- | --- | --- |

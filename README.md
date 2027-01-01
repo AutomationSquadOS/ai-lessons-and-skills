@@ -27,8 +27,8 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 <!-- courses:start -->
 | Course | Lessons | Prompts | Facts checked |
 |---|---|---|---|
-| [Grok Bot](courses/grok-bot/README.md) | 8 | 21 | December 26, 2026 |
-| [Claude](courses/claude/README.md) | 14 | 25 | December 25, 2026 |
+| [Grok Bot](courses/grok-bot/README.md) | 10 | 26 | December 26, 2026 |
+| [Claude](courses/claude/README.md) | 17 | 31 | December 25, 2026 |
 | [AI agents](courses/ai-agents/README.md) | 15 | 38 | December 26, 2026 |
 | [AI basics](courses/ai-basics/README.md) | 13 | 20 | December 26, 2026 |
 | [AI for accountants](courses/ai-for-accountants/README.md) | 6 | 15 | December 29, 2026 |
@@ -68,8 +68,8 @@ Every lesson folder links back to its page on the site. Start with Grok Bot or C
 | [ChatGPT](courses/chatgpt/README.md) | 19 | 41 | December 26, 2026 |
 | [Claude Code](courses/claude-code/README.md) | 6 | 22 | December 26, 2026 |
 | [Microsoft Copilot](courses/copilot/README.md) | 9 | 12 | December 29, 2026 |
-| [Gemini](courses/gemini/README.md) | 11 | 22 | December 26, 2026 |
-| [Grok](courses/grok/README.md) | 4 | 11 | December 26, 2026 |
+| [Gemini](courses/gemini/README.md) | 14 | 28 | December 26, 2026 |
+| [Grok](courses/grok/README.md) | 5 | 12 | December 26, 2026 |
 <!-- courses:end -->
 
 Each course folder also has `all-prompts.txt`, an offline `prompt-pack.html` with copy buttons, and any templates.

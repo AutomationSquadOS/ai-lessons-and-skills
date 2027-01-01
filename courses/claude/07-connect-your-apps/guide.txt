@@ -77,7 +77,7 @@ Afterwards tell me where to find it. If it didn't save, say so.
 
 ### Is the browser extension safe?
 
-Anthropic says it is still risky even with its safety checks, because Claude acts on live websites. Keep it away from banking and payroll. See [agents that use a browser](https://automationsquad.ai/learn/ai-agents/browser-agents/).
+Anthropic says it is still risky even with its safety checks, because Claude acts on live websites. Keep it away from banking and payroll. [Let Claude use a website for you](https://automationsquad.ai/learn/claude/claude-in-chrome/) shows a safe first job.
 
 ### Are connected files used for training?
 

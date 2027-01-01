@@ -99,6 +99,8 @@ Maybe. From December 15 to 27, 2026, Anthropic ran a fraud test inside the Claud
 
 ### What do the privacy settings do?
 
+The short version is below. [Privacy, signing in and deleting](https://automationsquad.ai/learn/claude/privacy-and-deleting/) has every step, two-step sign-in included.
+
 - A deleted chat leaves Anthropic's back-end storage within 30 days. If training was on, de-identified data may be kept for up to five years
 - Deleting a chat doesn't delete the memories made from it. Remove those separately
 - An incognito chat skips history, memory and training, but is still kept for 30 days by default
@@ -129,6 +131,8 @@ Anthropic says it didn't read chats, documents or anything you typed, that the c
 - **Limits can feel tight.** In March 2026, TechRadar reported that people arriving from ChatGPT were surprised by how soon they ran out
 
 ### How do I fix common problems?
+
+For error messages, sign-in trouble or an outage, go to [Claude isn't working](https://automationsquad.ai/learn/claude/not-working/).
 
 | What you see | Likely reason | Try this |
 | --- | --- | --- |

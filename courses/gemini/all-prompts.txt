@@ -254,6 +254,79 @@ Then tell me what you tried, what broke, and whether you really ran the game or 
 
 ----------
 
+A bedtime story with your child in it
+From the lesson "Make videos, songs and storybooks"
+
+Create a storybook about [Mia], who is [5] and scared of [the dentist].
+A friendly [fox] goes with her.
+Each page: two short sentences a [5]-year-old understands.
+Show what really happens at a check-up, in order, with no surprises and no pain.
+End with her feeling proud.
+Pictures: soft watercolor, the same dress and hair on every page.
+
+----------
+
+A short video for a shop or a page
+From the lesson "Make videos, songs and storybooks"
+
+Make a 10-second video, upright, for a phone.
+Morning in a small [bakery]. A tray of [croissants] comes out of the oven, steam rising.
+The camera starts close on the tray, then pulls back to the counter.
+Warm light. Sound: the oven door, quiet street noise, no music, nobody speaking.
+No text on the screen and no faces.
+
+----------
+
+A song with words
+From the lesson "Make videos, songs and storybooks"
+
+Write a cheerful country song for my [dad's 70th birthday].
+He [fishes every Sunday, burns every barbecue, and calls everyone "chief"].
+Two verses and a chorus that is easy to sing along to.
+Acoustic guitar and a light drum. A warm male voice.
+Don't copy a real singer or a song that exists.
+
+----------
+
+Write your instructions by being interviewed
+From the lesson "What Gemini remembers about you"
+
+Help me write standing instructions for you.
+Ask me these, one at a time:
+1. What do I use you for most?
+2. How long should an answer be?
+3. What annoys me in AI answers?
+4. What should you always ask me before you start?
+Then write up to six instructions, one sentence each, starting with a verb.
+Leave out my name, my address, my health and anything about my family.
+Show them as a list I can copy.
+
+----------
+
+Good instructions to start from
+From the lesson "What Gemini remembers about you"
+
+Answer first, then explain.
+Keep it under 150 words unless I ask for more.
+Use US dollars, miles and Fahrenheit.
+If you are not sure, say so and tell me how to check.
+Ask before you assume which city or which year I mean.
+
+----------
+
+Turn a long chat into one page you can keep
+From the lesson "Find, share, save and delete chats"
+
+Turn this whole chat into a one-page note I can keep.
+1. The question I started with
+2. The answer we ended on
+3. Facts and numbers, each with its source link, or "no source"
+4. What I still have to do, with dates
+Leave out private details such as addresses, account numbers and other people's names.
+Use headings and short lines. Add nothing we didn't talk about.
+
+----------
+
 Ask your admin to switch it off
 From the lesson "How to turn off Gemini"
 

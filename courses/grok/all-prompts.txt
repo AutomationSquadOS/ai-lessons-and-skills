@@ -128,3 +128,17 @@ Check it before you say it is done:
 - March 1, 2027 with 30 days must give March 31, 2027.
 - January 15, 2027 with 45 days must give March 1, 2027.
 Tell me how to check it myself.
+
+----------
+
+Find out if you're paying twice
+From the lesson "Change, cancel or cap your Grok plan"
+
+Search my email for the last 6 months for receipts from:
+Grok, xAI, SpaceXSI, X Premium, SuperGrok, Cursor, Grok Build, and for these names on Apple and Google Play receipts.
+Make a table: date, who charged me, plan name, amount, monthly or yearly.
+Then tell me:
+1. Which plans still look active
+2. If two of them cover the same thing
+3. The next date I could be charged
+Quote the line you took each amount from. Don't email anyone and don't cancel anything.

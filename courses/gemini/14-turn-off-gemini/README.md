@@ -1,7 +1,7 @@
 # How to turn off Gemini
 
 **Lesson page:** [automationsquad.ai/learn/gemini/turn-off-gemini/](https://automationsquad.ai/learn/gemini/turn-off-gemini/)  
-**Course:** [Gemini](../README.md), lesson 11
+**Course:** [Gemini](../README.md), lesson 14
 
 **Use it in one minute:** attach [`guide.txt`](guide.txt) to any AI chat and say "start". It walks you through this lesson one step at a time.
 

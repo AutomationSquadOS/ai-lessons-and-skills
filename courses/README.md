@@ -4,8 +4,8 @@ One folder per course, one folder per lesson. Built by `tools/build.py` from aut
 
 | Course | Lessons | Prompts | Facts checked |
 |---|---|---|---|
-| [Grok Bot](grok-bot/README.md) | 8 | 21 | December 26, 2026 |
-| [Claude](claude/README.md) | 14 | 25 | December 25, 2026 |
+| [Grok Bot](grok-bot/README.md) | 10 | 26 | December 26, 2026 |
+| [Claude](claude/README.md) | 17 | 31 | December 25, 2026 |
 | [AI agents](ai-agents/README.md) | 15 | 38 | December 26, 2026 |
 | [AI basics](ai-basics/README.md) | 13 | 20 | December 26, 2026 |
 | [AI for accountants](ai-for-accountants/README.md) | 6 | 15 | December 29, 2026 |
@@ -45,5 +45,5 @@ One folder per course, one folder per lesson. Built by `tools/build.py` from aut
 | [ChatGPT](chatgpt/README.md) | 19 | 41 | December 26, 2026 |
 | [Claude Code](claude-code/README.md) | 6 | 22 | December 26, 2026 |
 | [Microsoft Copilot](copilot/README.md) | 9 | 12 | December 29, 2026 |
-| [Gemini](gemini/README.md) | 11 | 22 | December 26, 2026 |
-| [Grok](grok/README.md) | 4 | 11 | December 26, 2026 |
+| [Gemini](gemini/README.md) | 14 | 28 | December 26, 2026 |
+| [Grok](grok/README.md) | 5 | 12 | December 26, 2026 |

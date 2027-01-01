@@ -1,6 +1,6 @@
 # Gemini
 
-The files for the free Gemini course at [automationsquad.ai/learn/gemini/](https://automationsquad.ai/learn/gemini/). 11 lessons, 22 prompts.
+The files for the free Gemini course at [automationsquad.ai/learn/gemini/](https://automationsquad.ai/learn/gemini/). 14 lessons, 28 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
@@ -14,7 +14,10 @@ The files for the free Gemini course at [automationsquad.ai/learn/gemini/](https
 | 8 | [Google AI Studio](08-google-ai-studio/README.md) | 2 | [page](https://automationsquad.ai/learn/gemini/google-ai-studio/) |
 | 9 | [Google Antigravity, the free agent](09-antigravity/README.md) | 1 | [page](https://automationsquad.ai/learn/gemini/antigravity/) |
 | 10 | [Make a game by describing it](10-make-a-game/README.md) | 3 | [page](https://automationsquad.ai/learn/gemini/make-a-game/) |
-| 11 | [How to turn off Gemini](11-turn-off-gemini/README.md) | 1 | [page](https://automationsquad.ai/learn/gemini/turn-off-gemini/) |
+| 11 | [Make videos, songs and storybooks](11-videos-and-music/README.md) | 3 | [page](https://automationsquad.ai/learn/gemini/videos-and-music/) |
+| 12 | [What Gemini remembers about you](12-what-gemini-remembers/README.md) | 2 | [page](https://automationsquad.ai/learn/gemini/what-gemini-remembers/) |
+| 13 | [Find, share, save and delete chats](13-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/gemini/privacy-and-deleting/) |
+| 14 | [How to turn off Gemini](14-turn-off-gemini/README.md) | 1 | [page](https://automationsquad.ai/learn/gemini/turn-off-gemini/) |
 
 ## Every prompt in one place
 

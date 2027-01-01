@@ -64,7 +64,7 @@ Can't find a button from a guide? It may need another plan or country. Use the [
 
 ### Is Gemini private?
 
-On a personal account, treat a chat as something a stranger might read. Google says people review some chats and tells you not to enter confidential information.
+On a personal account, treat a chat as something a stranger might read. Google says people review some chats and tells you not to enter confidential information. [Find, share, save and delete chats](https://automationsquad.ai/learn/gemini/privacy-and-deleting/) has the switches.
 
 | What | Personal account | Workspace account |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ Gems became skills on adult personal accounts on December 17, 2026. A skill is a
 
 ### Can it make images and video?
 
-Every plan can make images. Video in the Gemini app needs a paid plan. Google's separate Flow tool gives free users 50 credits a day. See the [AI video course](https://automationsquad.ai/learn/ai-video/).
+Every plan can make images. Video in the Gemini app needs a paid plan. Google's separate Flow tool gives free users 50 credits a day. [Make videos, songs and storybooks](https://automationsquad.ai/learn/gemini/videos-and-music/) has prompts for the app.
 
 ### How do I use Deep Research?
 

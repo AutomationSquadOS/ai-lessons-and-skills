@@ -1,6 +1,6 @@
 # Claude
 
-The files for the free Claude course at [automationsquad.ai/learn/claude/](https://automationsquad.ai/learn/claude/). 14 lessons, 25 prompts.
+The files for the free Claude course at [automationsquad.ai/learn/claude/](https://automationsquad.ai/learn/claude/). 17 lessons, 31 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
@@ -18,6 +18,9 @@ The files for the free Claude course at [automationsquad.ai/learn/claude/](https
 | 12 | [Claude projects that message each other](12-projects-that-message/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/projects-that-message/) |
 | 13 | [Design a real object with Claude 3D Builds](13-claude-3d-builds/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-3d-builds/) |
 | 14 | [Make Canva designs from Claude](14-canva-designs/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/canva-designs/) |
+| 15 | [Privacy, signing in and deleting](15-privacy-and-deleting/README.md) | 1 | [page](https://automationsquad.ai/learn/claude/privacy-and-deleting/) |
+| 16 | [Claude isn't working](16-not-working/README.md) | 3 | [page](https://automationsquad.ai/learn/claude/not-working/) |
+| 17 | [Let Claude use a website for you](17-claude-in-chrome/README.md) | 2 | [page](https://automationsquad.ai/learn/claude/claude-in-chrome/) |
 
 ## Every prompt in one place
 

@@ -1,6 +1,6 @@
 # Grok Bot
 
-The files for the free Grok Bot course at [automationsquad.ai/learn/grok-bot/](https://automationsquad.ai/learn/grok-bot/). 8 lessons, 21 prompts.
+The files for the free Grok Bot course at [automationsquad.ai/learn/grok-bot/](https://automationsquad.ai/learn/grok-bot/). 10 lessons, 26 prompts.
 
 | # | Lesson | Prompts | On the site |
 |---|---|---|---|
@@ -12,6 +12,8 @@ The files for the free Grok Bot course at [automationsquad.ai/learn/grok-bot/](h
 | 6 | [Several bots together](06-several-bots-together/README.md) | 4 | [page](https://automationsquad.ai/learn/grok-bot/several-bots-together/) |
 | 7 | [Grok Bot cost and limits](07-cost-and-limits/README.md) | 1 | [page](https://automationsquad.ai/learn/grok-bot/cost-and-limits/) |
 | 8 | [Grok Bot safety](08-grok-bot-safety/README.md) | 1 | [page](https://automationsquad.ai/learn/grok-bot/grok-bot-safety/) |
+| 9 | [Make a page or a small app](09-pages/README.md) | 3 | [page](https://automationsquad.ai/learn/grok-bot/pages/) |
+| 10 | [Use your bot from X, Slack or Teams](10-x-slack-and-teams/README.md) | 2 | [page](https://automationsquad.ai/learn/grok-bot/x-slack-and-teams/) |
 
 ## Every prompt in one place
 
@@ -29,6 +31,6 @@ The files for the free Grok Bot course at [automationsquad.ai/learn/grok-bot/](h
 
 ## What was checked, and what was not
 
-This course was written with AI help, using Claude, which Anthropic makes. The facts come from the maker's help pages and named reports, listed at the end of each lesson. On December 27, 2026, Claude ran the prompts in lessons 1, 6, 7 and 8 once in the Grok Bot Mac app, with made-up data. Lessons 2 to 5 have not been run. Facts checked December 26, 2026.
+This course was written with AI help, using Claude, which Anthropic makes. The facts come from the maker's help pages and named reports, listed at the end of each lesson. On December 27, 2026, Claude ran the prompts in lessons 1, 6, 7 and 8 once in the Grok Bot Mac app, with made-up data. Lessons 2 to 5, 9 and 10 have not been run. Facts checked December 26, 2026.
 
 These files are copied by code from the site, so they match the lesson pages. Prices, plan names and menus change often. If your screen looks different, trust your screen and the maker's own help page.
